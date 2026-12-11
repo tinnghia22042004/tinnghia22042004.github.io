@@ -6,7 +6,7 @@ import { Link } from 'react-router'
 import { personalWork, projects, projectsAndEvents, services, site, stats, workExperience } from '../../data/site'
 import { Ring, Sparkle, Squiggle, Stamp, Starburst, Tape } from '../components/Decor'
 import { Comet, Nebula, Planet, Rocket, Stars as StarCluster, StickerTag, Ufo } from '../components/Galaxy'
-import { Lines, Parallax, Reveal } from '../components/motion'
+import { Lines, Reveal } from '../components/motion'
 import { ProjectBlock } from '../components/ProjectBlock'
 import { cx } from '../lib/cx'
 
@@ -210,7 +210,7 @@ export function Home() {
           </div>
           <div className="mx-auto w-full max-w-[340px] sm:max-w-[380px]">
             <Reveal>
-              <Parallax src="/images/bac-tu.jpg" alt="Lưu Tín Nghĩa at a TikTok event" className="aspect-[9/16] rounded-image" strength={0} />
+              <img src="/images/bac-tu.jpg" alt="Lưu Tín Nghĩa at a TikTok event" className="image-frame h-auto w-full rounded-image" loading="lazy" />
             </Reveal>
           </div>
         </div>
