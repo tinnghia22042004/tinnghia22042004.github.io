@@ -106,7 +106,7 @@ export const projects: Project[] = [
       {
         title: 'Education content for SINGO',
         note: 'TikTok Shop education videos for sellers, made for the SINGO channel. Scripts, frames and graphics in the SINGO red and off-white style, 9:16.',
-        outcomes: ['End-to-end ownership: idea, script, shoot, edit and frame design', 'Consistent 9:16 SINGO look across the series', 'Clear selling points for TikTok Shop sellers'],
+        outcomes: ['TikTok @singo.vn: 60.5K likes in total', 'TikTok @singo.vn: 2,460 followers', 'End-to-end ownership: idea, script, shoot, edit and frame design'],
         reels: [
           { src: '/images/singo/singo-edu-ads-2.mp4', poster: '/images/singo/singo-edu-ads-2.jpg', label: 'Ads Pioneer Talk' },
           { src: '/images/singo/singo-edu-ads-kb10.mp4', poster: '/images/singo/singo-edu-ads-kb10.jpg', label: 'Ads Troubleshooting' },
@@ -148,7 +148,7 @@ export const projects: Project[] = [
       {
         title: 'ShopCare videos',
         note: 'Content for the ShopCare channel, the shopping app by GoStream, filmed with creator Thanh T in the SINGO live room. The app appears naturally in the video, with no direct ad.',
-        outcomes: ['App shown naturally, about one fifth of each video', 'No hard ad: comments carry the call to action', 'Made with creator Thanh T in the SINGO live room'],
+        outcomes: ['TikTok @shopcare.vn: 5,337 likes in total', 'TikTok @shopcare.vn: 4,247 followers', 'App shown naturally, about one fifth of each video'],
         reels: [
           { src: '/images/singo/shopcare-auto-ghim.mp4', poster: '/images/singo/shopcare-auto-ghim.jpg', label: 'Auto-Pin in Live' },
           { src: '/images/singo/shopcare-autoghim-fixx.mp4', poster: '/images/singo/shopcare-autoghim-fixx.jpg', label: 'Pin the Right Product' },
@@ -264,11 +264,14 @@ export const projects: Project[] = [
     summary:
       'Vice Head of the Media Department: stage lighting, LED visuals, sound, and four custom visuals for the show.',
     role: ['Media department lead', 'Technical setup', 'Visual design'],
-    deliverables: ['Stage and LED plans', 'Sound setup plan', '4 custom visuals'],
+    deliverables: ['Stage and LED plans', 'Sound setup plan', '4 custom visuals', 'Official page: 10K followers, 9.2K likes'],
+    link: 'https://www.facebook.com/TraiXuanNguyenHuuCau',
+    linkLabel: 'Official Facebook page',
     body: [
       'I led the media team: stage lighting, LED visuals, sound and four custom visuals.',
       'As Vice Head of Media, I developed the technical setup plans for stage lighting, LED visuals and sound systems.',
       'I checked and compiled the video and audio files for live playback during the event, and designed four custom visuals for the show and the guest presentations.',
+      'The official page, Hội trại xuân truyền thống trường THPT Nguyễn Hữu Cầu, has 10K followers and 9.2K likes in total today.',
     ],
     gallery: ['/images/stage.png'],
     size: 'small',
