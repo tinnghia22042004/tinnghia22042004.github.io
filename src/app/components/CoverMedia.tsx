@@ -130,14 +130,19 @@ export function CoverMedia({
 
       {/* Mobile: one large center phone with two smaller phones peeking at the sides. */}
       <div className="relative flex items-start justify-center sm:hidden">
-        {sides.map((reel, i) => (
-          <div key={reel.src} className={`relative z-0 mt-4 shrink-0 ${i === 0 ? '-mr-8' : '-ml-8'}`}>
-            <CoverVideo reel={reel} index={reels.indexOf(reel)} className="w-[148px] shrink-0" />
+        {sides[0] && (
+          <div className="relative z-0 mt-4 shrink-0 -mr-11">
+            <CoverVideo reel={sides[0]} index={reels.indexOf(sides[0])} className="w-[104px] shrink-0" />
           </div>
-        ))}
+        )}
         <div className="relative z-10 shrink-0">
-          <CoverVideo reel={center} index={reels.indexOf(center)} className="w-[216px] shrink-0" />
+          <CoverVideo reel={center} index={reels.indexOf(center)} className="w-[190px] shrink-0" />
         </div>
+        {sides[1] && (
+          <div className="relative z-0 mt-4 shrink-0 -ml-11">
+            <CoverVideo reel={sides[1]} index={reels.indexOf(sides[1])} className="w-[104px] shrink-0" />
+          </div>
+        )}
       </div>
 
       {/* Desktop: the three phones stand side by side. */}
