@@ -8,7 +8,7 @@ import { Sparkle } from './Decor'
 const FRAME_COLORS = ['#ff4fae', '#7a5cff', '#ffd23f'] as const
 const ROTATIONS = ['-rotate-2', 'rotate-1', 'rotate-2'] as const
 
-function CoverVideo({ reel, index }: { reel: Reel; index: number }) {
+function CoverVideo({ reel, index, className = '' }: { reel: Reel; index: number; className?: string }) {
   const video = useRef<HTMLVideoElement>(null)
   const inView = useInView(video, { margin: '0px 0px -10% 0px' })
 
@@ -24,7 +24,7 @@ function CoverVideo({ reel, index }: { reel: Reel; index: number }) {
   const isCenter = index === 1
 
   return (
-    <figure className={`group/v relative w-full max-w-[240px] sm:max-w-[260px] ${rotate}`}>
+    <figure className={`group/v relative w-full max-w-[240px] sm:max-w-[260px] ${rotate} ${className}`}>
       {/* offset shadow blob — cute sticker edge */}
       <span
         aria-hidden
@@ -111,8 +111,12 @@ export function CoverMedia({
     )
   }
 
+  const reels = project.coverReels
+  const center = reels[Math.floor(reels.length / 2)]
+  const sides = reels.filter(r => r !== center)
+
   return (
-    <div className={`starfield relative flex items-start justify-center gap-3 overflow-visible px-2 py-6 sm:gap-5 sm:py-8 ${className}`}>
+    <div className={`starfield relative overflow-visible px-2 py-6 sm:py-8 ${className}`}>
       {/* background galaxy bits */}
       <Planet className="pointer-events-none absolute left-0 top-2 size-14 animate-float opacity-90 sm:size-20" />
       <Stars className="pointer-events-none absolute right-1 top-3 w-12 animate-twinkle sm:w-16" color="#ffd23f" />
@@ -124,11 +128,26 @@ export function CoverMedia({
         className="pointer-events-none absolute right-[10%] top-[44%] hidden size-3 rounded-full bg-lilac animate-twinkle sm:block"
       />
 
-      {project.coverReels.map((reel, i) => (
-        <div key={reel.src} className={i === 1 ? 'relative z-10 mt-4 sm:mt-6' : 'relative z-0'}>
-          <CoverVideo reel={reel} index={i} />
+      {/* Mobile: one large center phone with two smaller phones peeking at the sides. */}
+      <div className="relative flex items-start justify-center sm:hidden">
+        {sides.map((reel, i) => (
+          <div key={reel.src} className={`relative z-0 ${i === 0 ? '-mr-7 mt-3' : '-ml-7 mt-3'}`}>
+            <CoverVideo reel={reel} index={reels.indexOf(reel)} className="max-w-[168px]" />
+          </div>
+        ))}
+        <div className="relative z-10">
+          <CoverVideo reel={center} index={reels.indexOf(center)} className="max-w-[230px]" />
         </div>
-      ))}
+      </div>
+
+      {/* Desktop: the three phones stand side by side. */}
+      <div className="relative hidden items-start justify-center gap-5 sm:flex">
+        {reels.map((reel, i) => (
+          <div key={reel.src} className={i === 1 ? 'relative z-10 mt-4 sm:mt-6' : 'relative z-0'}>
+            <CoverVideo reel={reel} index={i} />
+          </div>
+        ))}
+      </div>
     </div>
   )
 }
