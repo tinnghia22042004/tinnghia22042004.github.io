@@ -221,11 +221,11 @@ export const projects: Project[] = [
     summary:
       'Vice Head of the Production Department for a charity concert, leading ten people and every frame of media the event produced.',
     role: ['Team lead', 'Production planning', 'Video direction', 'Photography'],
-    deliverables: ['10+ videos', '1,000+ event photographs', 'Media production plan'],
+        deliverables: ['10+ videos (my CV)', '~200 photos edited (my CV)', 'Media production plan'],
     body: [
       'I led ten people and all the media for a charity concert.',
       'As Vice Head of Production, I set the roles, the task assignments and the daily rhythm of a team that had to cover an entire show.',
-      'I developed the detailed plans and the ideation for media production, then directed and took part in more than 10 videos and over 1,000 event photographs, so the coverage was both high quality and wide.',
+      'I developed the detailed plans and the ideation for media production, then directed and took part in 10+ videos. My CV also records about 200 photos edited for the programme. So the coverage was both high quality and wide.',
       'The event received a Certificate of Appreciation from the Ho Chi Minh City Association for Victims of Agent Orange/Dioxin.',
     ],
     gallery: ['/images/khuc-hat-singer.png', '/images/certificate.png'],
