@@ -1,0 +1,214 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/inter';
+@import '@fontsource-variable/playfair-display';
+
+@theme {
+  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: 'Playfair Display Variable', 'Iowan Old Style', Georgia, serif;
+
+  --color-bg: #0a0918;
+  --color-surface: #15122b;
+  --color-surface-2: #1d1938;
+  --color-line: #2b2650;
+  --color-line-strong: #4a4382;
+  --color-fg: #f6f1e6;
+  --color-muted: #b0aac9;
+  --color-faint: #7c76a0;
+  --color-accent: #9fe7dc;
+  --color-pink: #ff4fae;
+  --color-yellow: #ffd23f;
+  --color-violet: #7a5cff;
+  --color-lilac: #c9b6ff;
+  --color-sky: #6fd8ff;
+  --color-ink: #171241;
+  --color-paper: #e9e4f7;
+
+  --radius-control: 14px;
+  --radius-card: 24px;
+  --radius-image: 8px;
+
+  --animate-marquee: marquee 32s linear infinite;
+  --animate-spin-slow: spin-slow 26s linear infinite;
+  --animate-float: float 8s ease-in-out infinite;
+  --animate-twinkle: twinkle 3.8s ease-in-out infinite;
+  --animate-drift: drift 16s ease-in-out infinite;
+  --animate-wobble: wobble 7s ease-in-out infinite;
+
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+  @keyframes spin-slow {
+    to { transform: rotate(360deg); }
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0) rotate(-3deg); }
+    50% { transform: translateY(-10px) rotate(3deg); }
+  }
+  @keyframes twinkle {
+    0%, 100% { opacity: 0.35; transform: scale(0.9); }
+    50% { opacity: 1; transform: scale(1.12); }
+  }
+  @keyframes drift {
+    0%, 100% { transform: translate3d(0, 0, 0) rotate(-5deg); }
+    50% { transform: translate3d(8px, -16px, 0) rotate(5deg); }
+  }
+  @keyframes wobble {
+    0%, 100% { transform: rotate(-7deg); }
+    50% { transform: rotate(7deg); }
+  }
+}
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    border-color: var(--color-line);
+  }
+  html {
+    background: var(--color-bg);
+    color-scheme: dark;
+    overscroll-behavior-y: none;
+    scroll-behavior: smooth;
+  }
+  body {
+    background: var(--color-bg);
+    color: var(--color-fg);
+    font-family: var(--font-sans);
+    font-size: 15px;
+    letter-spacing: -0.008em;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    overflow-x: clip;
+  }
+  /* Cartoon galaxy: soft nebula clouds and a field of small stars behind all content. */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background-color: var(--color-bg);
+    background-image:
+      radial-gradient(48% 40% at 82% 4%, rgb(122 92 255 / 0.36), transparent 72%),
+      radial-gradient(42% 36% at 6% 18%, rgb(255 79 174 / 0.16), transparent 72%),
+      radial-gradient(50% 42% at 62% 74%, rgb(111 216 255 / 0.12), transparent 72%),
+      radial-gradient(40% 34% at 24% 96%, rgb(159 231 220 / 0.1), transparent 72%),
+      radial-gradient(1.6px 1.6px at 12% 22%, rgb(255 255 255 / 0.7) 50%, transparent 50%),
+      radial-gradient(1.2px 1.2px at 68% 14%, rgb(201 182 255 / 0.75) 50%, transparent 50%),
+      radial-gradient(1.4px 1.4px at 42% 72%, rgb(255 255 255 / 0.6) 50%, transparent 50%),
+      radial-gradient(1px 1px at 88% 58%, rgb(159 231 220 / 0.7) 50%, transparent 50%),
+      radial-gradient(1.3px 1.3px at 26% 88%, rgb(255 210 63 / 0.6) 50%, transparent 50%),
+      radial-gradient(1px 1px at 74% 40%, rgb(255 255 255 / 0.45) 50%, transparent 50%);
+    background-size:
+      100% 100%,
+      100% 100%,
+      100% 100%,
+      100% 100%,
+      220px 220px,
+      300px 300px,
+      380px 380px,
+      260px 260px,
+      340px 340px,
+      200px 200px;
+  }
+  button,
+  input,
+  textarea {
+    font: inherit;
+    letter-spacing: inherit;
+    color: inherit;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px;
+  }
+  ::selection {
+    background: var(--color-accent);
+    color: #0a0918;
+  }
+  img {
+    user-select: none;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Big editorial serif, close to the look of the PDF cover. */
+@utility font-display {
+  font-family: var(--font-display);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 0.92;
+}
+
+@utility text-balance {
+  text-wrap: balance;
+}
+@utility text-pretty {
+  text-wrap: pretty;
+}
+
+/* Underline that draws in from the left on hover. */
+@utility link-draw {
+  background-image: linear-gradient(currentColor, currentColor);
+  background-repeat: no-repeat;
+  background-size: 0% 1px;
+  background-position: 0 100%;
+  transition: background-size 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+  &:hover {
+    background-size: 100% 1px;
+  }
+}
+
+@utility image-frame {
+  background: var(--color-surface-2);
+  overflow: hidden;
+}
+
+@utility sticker {
+  position: absolute;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Galaxy light behind the hero. Violet on the right, pink on the left, mint low. */
+@utility hero-glow {
+  background:
+    radial-gradient(55% 50% at 78% 6%, rgb(122 92 255 / 0.42), transparent 72%),
+    radial-gradient(46% 44% at 8% 28%, rgb(255 79 174 / 0.18), transparent 72%),
+    radial-gradient(55% 45% at 52% 88%, rgb(159 231 220 / 0.14), transparent 72%),
+    radial-gradient(40% 30% at 34% 58%, rgb(111 216 255 / 0.1), transparent 72%);
+}
+
+/* A denser star patch, for sections that need more sky. */
+@utility starfield {
+  background-image:
+    radial-gradient(1.6px 1.6px at 18% 28%, rgb(255 255 255 / 0.85) 50%, transparent 50%),
+    radial-gradient(1.2px 1.2px at 62% 12%, rgb(201 182 255 / 0.9) 50%, transparent 50%),
+    radial-gradient(1.8px 1.8px at 44% 68%, rgb(255 255 255 / 0.7) 50%, transparent 50%),
+    radial-gradient(1px 1px at 84% 52%, rgb(159 231 220 / 0.85) 50%, transparent 50%),
+    radial-gradient(1.4px 1.4px at 28% 86%, rgb(255 210 63 / 0.75) 50%, transparent 50%);
+  background-size: 220px 220px, 300px 300px, 380px 380px, 260px 260px, 340px 340px;
+}
+
+/* Pale lavender panel, used for the personal work block. */
+@utility paper-glow {
+  background:
+    radial-gradient(40% 40% at 88% 6%, rgb(201 182 255 / 0.55), transparent 70%),
+    radial-gradient(36% 36% at 6% 92%, rgb(255 208 232 / 0.45), transparent 70%),
+    var(--color-paper);
+}
+
+@utility grain {
+  opacity: 0.14;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.3 0 0 0 0 0.3 0 0 0 0 0.3 0 0 0 0.6 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}

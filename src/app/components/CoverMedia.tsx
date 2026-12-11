@@ -1,0 +1,134 @@
+import { useInView } from 'motion/react'
+import { useEffect, useRef } from 'react'
+
+import type { Project, Reel } from '../../data/site'
+import { Planet, Rocket, Stars, Comet } from './Galaxy'
+import { Sparkle } from './Decor'
+
+const FRAME_COLORS = ['#ff4fae', '#7a5cff', '#ffd23f'] as const
+const ROTATIONS = ['-rotate-2', 'rotate-1', 'rotate-2'] as const
+
+function CoverVideo({ reel, index }: { reel: Reel; index: number }) {
+  const video = useRef<HTMLVideoElement>(null)
+  const inView = useInView(video, { margin: '0px 0px -10% 0px' })
+
+  useEffect(() => {
+    const v = video.current
+    if (!v) return
+    if (inView) v.play().catch(() => {})
+    else v.pause()
+  }, [inView])
+
+  const frame = FRAME_COLORS[index % FRAME_COLORS.length]
+  const rotate = ROTATIONS[index % ROTATIONS.length]
+  const isCenter = index === 1
+
+  return (
+    <figure className={`group/v relative w-full max-w-[240px] sm:max-w-[260px] ${rotate}`}>
+      {/* offset shadow blob — cute sticker edge */}
+      <span
+        aria-hidden
+        className="absolute inset-0 translate-x-2 translate-y-2 rounded-[22px] opacity-90 sm:translate-x-3 sm:translate-y-3"
+        style={{ background: frame }}
+      />
+      {/* white offset ring */}
+      <span
+        aria-hidden
+        className="absolute inset-0 rounded-[22px] bg-white/10 ring-1 ring-white/25 backdrop-blur-[2px]"
+      />
+      <div
+        className="relative overflow-hidden rounded-[20px] border-[3px] bg-bg shadow-[0_18px_40px_rgba(0,0,0,0.45)] transition-transform duration-500 group-hover/v:-translate-y-1.5"
+        style={{ borderColor: frame }}
+      >
+        <div className="relative aspect-[9/16] w-full overflow-hidden bg-surface">
+          <video
+            ref={video}
+            src={reel.src}
+            poster={reel.poster}
+            muted
+            loop
+            playsInline
+            preload="metadata"
+            aria-label={reel.label}
+            className="size-full object-cover"
+          />
+          {/* gloss shine */}
+          <span
+            aria-hidden
+            className="pointer-events-none absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-white/25 to-transparent"
+          />
+          {/* label tag */}
+          <figcaption className="absolute inset-x-2 bottom-2 flex justify-center">
+            <span className="inline-flex max-w-full items-center gap-1 rounded-full border border-bg/20 bg-fg px-2.5 py-1 text-[9px] font-semibold uppercase tracking-[0.1em] text-ink shadow-sm sm:text-[10px]">
+              <Sparkle className="size-2.5 shrink-0" color={frame} />
+              <span className="truncate">{reel.label}</span>
+            </span>
+          </figcaption>
+        </div>
+      </div>
+      {/* corner sparkles */}
+      <Sparkle
+        className={`pointer-events-none absolute -top-3 ${isCenter ? '-right-3' : '-left-3'} size-6 animate-twinkle sm:size-7`}
+        color={frame}
+      />
+      {isCenter && (
+        <span
+          aria-hidden
+          className="pointer-events-none absolute -bottom-3 -left-3 size-4 rounded-full border-2 border-yellow bg-pink sm:size-5"
+        />
+      )}
+    </figure>
+  )
+}
+
+/**
+ * Cover of a project. With cover reels it shows a cute galaxy collage:
+ * rotated video cards with coloured sticker frames, sparkles and planets.
+ * Without reels it falls back to the still cover image.
+ */
+export function CoverMedia({
+  project,
+  className = '',
+}: {
+  project: Project
+  className?: string
+}) {
+  if (!project.coverReels || project.coverReels.length === 0) {
+    return (
+      <div className={`overflow-hidden rounded-image ${className}`}>
+        <img src={project.cover} alt={project.title} className="size-full object-cover" loading="lazy" />
+      </div>
+    )
+  }
+
+  const many = project.coverReels.length > 1
+
+  if (!many) {
+    return (
+      <div className={`flex items-center justify-center ${className}`}>
+        <CoverVideo reel={project.coverReels[0]} index={0} />
+      </div>
+    )
+  }
+
+  return (
+    <div className={`starfield relative flex items-start justify-center gap-3 overflow-visible px-2 py-6 sm:gap-5 sm:py-8 ${className}`}>
+      {/* background galaxy bits */}
+      <Planet className="pointer-events-none absolute left-0 top-2 size-14 animate-float opacity-90 sm:size-20" />
+      <Stars className="pointer-events-none absolute right-1 top-3 w-12 animate-twinkle sm:w-16" color="#ffd23f" />
+      <Comet className="pointer-events-none absolute bottom-4 left-6 hidden h-6 w-28 animate-drift sm:block" />
+      <Rocket className="pointer-events-none absolute -right-1 bottom-6 hidden w-10 animate-float sm:block sm:w-14" />
+      <Sparkle className="pointer-events-none absolute left-[8%] top-[46%] hidden size-5 animate-twinkle sm:block" color="#9fe7dc" />
+      <span
+        aria-hidden
+        className="pointer-events-none absolute right-[10%] top-[44%] hidden size-3 rounded-full bg-lilac animate-twinkle sm:block"
+      />
+
+      {project.coverReels.map((reel, i) => (
+        <div key={reel.src} className={i === 1 ? 'relative z-10 mt-4 sm:mt-6' : 'relative z-0'}>
+          <CoverVideo reel={reel} index={i} />
+        </div>
+      ))}
+    </div>
+  )
+}

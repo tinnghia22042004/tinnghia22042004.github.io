@@ -1,0 +1,355 @@
+// Everything about Tín Nghĩa lives here. The pages read from this file.
+
+export const site = {
+  name: 'Tín Nghĩa',
+  fullName: 'Lưu Tín Nghĩa',
+  role: 'PR, social media and content production',
+  location: 'Saigon',
+  timezone: 'Asia/Ho_Chi_Minh',
+  email: 'tinnghia.work@gmail.com',
+  phone: '0964317356',
+  address: 'Dong Thanh Commune, Ho Chi Minh City',
+  available: true,
+  intro:
+    'A dynamic young individual passionate about continuous self-development. I believe that the more I cultivate my own value, the more I can contribute and be truly valued by my company.',
+  marquee: ['Social media', 'PR branding', 'Content production', 'Photo and video', 'Event media', 'Photography'],
+}
+
+export type ProjectKind = 'Work experience' | 'Project' | 'Event'
+
+export interface Reel {
+  src: string
+  poster: string
+  label: string
+}
+
+/** A labelled set of reels, e.g. ShopCare, client brands, agency channel. */
+export interface ReelGroup {
+  title: string
+  note: string
+  reels: Reel[]
+}
+
+export interface Project {
+  slug: string
+  title: string
+  kind: ProjectKind
+  client: string
+  category: string
+  /** Shown to the reader: a month range when it is known, a year when it is not. */
+  period: string
+  cover: string
+  /** Two vertical reels used as the cover, side by side. `cover` stays as the fallback. */
+  coverReels?: Reel[]
+  tint: string
+  summary: string
+  role: string[]
+  deliverables: string[]
+  link?: string
+  linkLabel?: string
+  reelGroups?: ReelGroup[]
+  body: string[]
+  gallery: string[]
+  size: 'large' | 'small'
+}
+
+/**
+ * Newest first. The two paid roles come first (work experience), then the
+ * projects and events, then personal work further down the page.
+ */
+export const projects: Project[] = [
+  {
+    slug: 'singo-agency',
+    title: 'SINGO Agency',
+    kind: 'Work experience',
+    client: 'SINGO Agency',
+    category: 'Social content',
+    period: '09/2025 – 11/2026',
+    cover: '/images/singo/singo-edu-ads-2.jpg',
+    coverReels: [
+      { src: '/images/singo/singo-edu-ads-2.mp4', poster: '/images/singo/singo-edu-ads-2.jpg', label: 'SINGO edu: Ads' },
+      { src: '/images/singo/singo-edu-tsp-14.mp4', poster: '/images/singo/singo-edu-tsp-14.jpg', label: 'SINGO edu: TSP 14' },
+      { src: '/images/singo/shopcare-live-thuan-tien.mp4', poster: '/images/singo/shopcare-live-thuan-tien.jpg', label: 'ShopCare: Live thuận tiện' },
+    ],
+    tint: '#e9e3d5',
+    summary:
+      'Three main streams at SINGO: education content for the SINGO channel, commercial videos for clients, and videos for ShopCare.',
+    role: [
+      'Video scripts',
+      'Content ideation',
+      'Social media planning',
+      'Filming and editing',
+      'Graphic and frame design',
+      'Fanpage and TikTok posts',
+      'PR articles',
+      'Event coverage',
+    ],
+    deliverables: [
+      'TikTok Shop education videos',
+      'ShopCare app content',
+      'Client brand videos',
+      'Fanpage and TikTok posts',
+      'Press and PR articles',
+    ],
+    body: [
+      'A year in the SINGO media team, making TikTok Shop content and brand videos.',
+      'I wrote the scripts, planned the posting calendar, shot and cut the video, and designed the graphics and frames that go with each post.',
+      'Most of the education output was for the SINGO TikTok channel, aimed at people who sell on TikTok Shop. Topics ran from TikTok Mall and SFP fees to fake KOL scams, verified profiles and the holiday mode. The frame was 9:16 at 1080x1920, with the SINGO red and the off-white background. I write the scripts, plan the calendar, shoot and cut the video, and design the graphics and frames.',
+      'The commercial videos are made for client shops: shoes, kids sandals, sauce, home decor, food, beauty and fashion. Each one puts the product in frame and keeps one clear selling point.',
+      'ShopCare is the shopping app developed by GoStream. I made content for the ShopCare channel with creator Thanh T, shot in the SINGO live room. The app came in naturally, about one fifth of the video, with no direct ad: comments carried the call to action instead.',
+      'Below, the work sits in the three main groups: education content for SINGO, commercial client videos, and ShopCare videos.',
+    ],
+    reelGroups: [
+      {
+        title: 'Education content for SINGO',
+        note: 'TikTok Shop education videos for sellers, made for the SINGO channel. Scripts, frames and graphics in the SINGO red and off-white style, 9:16.',
+        reels: [
+          { src: '/images/singo/singo-edu-ads-2.mp4', poster: '/images/singo/singo-edu-ads-2.jpg', label: 'Education: Ads 2' },
+          { src: '/images/singo/singo-edu-ads-kb10.mp4', poster: '/images/singo/singo-edu-ads-kb10.jpg', label: 'Education: Ads KB10' },
+          { src: '/images/singo/singo-edu-ads-7.mp4', poster: '/images/singo/singo-edu-ads-7.jpg', label: 'Education: Ads 7' },
+          { src: '/images/singo/singo-edu-anh-hoa.mp4', poster: '/images/singo/singo-edu-anh-hoa.jpg', label: 'Education: Anh Hòa – Team Ads' },
+          { src: '/images/singo/singo-edu-quynh-shopee-live.mp4', poster: '/images/singo/singo-edu-quynh-shopee-live.jpg', label: 'Shopee Live: Chị Quỳnh' },
+          { src: '/images/singo/singo-edu-shopee-live-kenh.mp4', poster: '/images/singo/singo-edu-shopee-live-kenh.jpg', label: 'Shopee Live: kênh' },
+          { src: '/images/singo/singo-edu-tsp-14.mp4', poster: '/images/singo/singo-edu-tsp-14.jpg', label: 'Education: TSP 14' },
+          { src: '/images/singo/singo-edu-tsp-04.mp4', poster: '/images/singo/singo-edu-tsp-04.jpg', label: 'Education: TSP 04' },
+          { src: '/images/singo/singo-edu-tsp-3.mp4', poster: '/images/singo/singo-edu-tsp-3.jpg', label: 'Education: TSP 3' },
+          { src: '/images/singo/singo-edu-tsp-6.mp4', poster: '/images/singo/singo-edu-tsp-6.jpg', label: 'Education: TSP 6' },
+          { src: '/images/singo/singo-edu-tich-xanh.mp4', poster: '/images/singo/singo-edu-tich-xanh.jpg', label: 'Education: đổi thông tin tích xanh' },
+        ],
+      },
+      {
+        title: 'Commercial videos for clients',
+        note: 'Finished commercial videos made for client shops: shoes, kids sandals, sauce, home decor, food, beauty and fashion. Each one puts the product in frame and keeps one clear selling point.',
+        reels: [
+          { src: '/images/singo/singo-drive-gao.mp4', poster: '/images/singo/singo-drive-gao.jpg', label: 'Gạo Shoes 2026' },
+          { src: '/images/singo/singo-drive-mario.mp4', poster: '/images/singo/singo-drive-mario.jpg', label: 'Kids sandals' },
+          { src: '/images/singo/singo-drive-tom-yum.mp4', poster: '/images/singo/singo-drive-tom-yum.jpg', label: 'Tinh Nguyên sauce' },
+          { src: '/images/singo/singo-drive-hobby.mp4', poster: '/images/singo/singo-drive-hobby.jpg', label: 'Hobby Home Decor' },
+          { src: '/images/singo/singo-drive-nam-xanh.mp4', poster: '/images/singo/singo-drive-nam-xanh.jpg', label: 'Nam Xanh talking head' },
+          { src: '/images/singo/singo-drive-sandani.mp4', poster: '/images/singo/singo-drive-sandani.jpg', label: 'Sandani' },
+          { src: '/images/singo/singo-client-an-nhien.mp4', poster: '/images/singo/singo-client-an-nhien.jpg', label: 'An Nhiên: lúa mạch' },
+          { src: '/images/singo/singo-client-kody.mp4', poster: '/images/singo/singo-client-kody.jpg', label: 'KODY: đồ ngủ lụa' },
+          { src: '/images/singo/singo-client-le-tuoi.mp4', poster: '/images/singo/singo-client-le-tuoi.jpg', label: 'Lê Tươi: serum No1' },
+          { src: '/images/singo/singo-client-thuan-chay.mp4', poster: '/images/singo/singo-client-thuan-chay.jpg', label: 'Thuần Chay: nước cốt' },
+          { src: '/images/singo/singo-client-taki.mp4', poster: '/images/singo/singo-client-taki.jpg', label: 'Taki: kem nền' },
+          { src: '/images/singo/singo-reel-butterfly.mp4', poster: '/images/singo/singo-reel-butterfly.jpg', label: 'Glamorous Butterfly' },
+          { src: '/images/singo/singo-reel-caselove.mp4', poster: '/images/singo/singo-reel-caselove.jpg', label: 'CaseLove' },
+          { src: '/images/singo/singo-reel-cap-sac.mp4', poster: '/images/singo/singo-reel-cap-sac.jpg', label: '20W charger' },
+          { src: '/images/singo/singo-reel-xoi-bo-cau.mp4', poster: '/images/singo/singo-reel-xoi-bo-cau.jpg', label: 'Nhất Long Quán: xôi bồ câu' },
+          { src: '/images/singo/singo-reel-xoi-cua.mp4', poster: '/images/singo/singo-reel-xoi-cua.jpg', label: 'Nhất Long Quán: xôi cua' },
+          { src: '/images/singo/singo-reel-tong-hop.mp4', poster: '/images/singo/singo-reel-tong-hop.jpg', label: 'Nhất Long Quán: menu reel' },
+        ],
+      },
+      {
+        title: 'ShopCare videos',
+        note: 'Content for the ShopCare channel, the shopping app by GoStream, filmed with creator Thanh T in the SINGO live room. The app appears naturally in the video, with no direct ad.',
+        reels: [
+          { src: '/images/singo/shopcare-auto-ghim.mp4', poster: '/images/singo/shopcare-auto-ghim.jpg', label: 'ShopCare: Auto ghim' },
+          { src: '/images/singo/shopcare-autoghim-fixx.mp4', poster: '/images/singo/shopcare-autoghim-fixx.jpg', label: 'ShopCare: Autoghim fix' },
+          { src: '/images/singo/shopcare-kiem-tiet-kiem.mp4', poster: '/images/singo/shopcare-kiem-tiet-kiem.jpg', label: 'ShopCare: kiếm thêm hay tiết kiệm' },
+          { src: '/images/singo/shopcare-live-thuan-tien.mp4', poster: '/images/singo/shopcare-live-thuan-tien.jpg', label: 'ShopCare: Live thuận tiện' },
+          { src: '/images/singo/shopcare-fix.mp4', poster: '/images/singo/shopcare-fix.jpg', label: 'ShopCare' },
+          { src: '/images/singo/shopcare-hoa-hong.mp4', poster: '/images/singo/shopcare-hoa-hong.jpg', label: 'ShopCare: Thay đổi mức hoa hồng' },
+          { src: '/images/singo/shopcare-autoghim-2.mp4', poster: '/images/singo/shopcare-autoghim-2.jpg', label: 'ShopCare: Autoghim 2' },
+          { src: '/images/singo/shopcare-4-luu-y.mp4', poster: '/images/singo/shopcare-4-luu-y.jpg', label: 'ShopCare: 4 lưu ý' },
+          { src: '/images/singo/shopcare-thanh-t.mp4', poster: '/images/singo/shopcare-thanh-t.jpg', label: 'ShopCare: Thanh T' },
+          { src: '/images/singo/shopcare-chi-tu.mp4', poster: '/images/singo/shopcare-chi-tu.jpg', label: 'ShopCare: Chị Tự' },
+        ],
+      },
+    ],
+    gallery: [],
+    size: 'large',
+  },
+  {
+    slug: 'ceo-personal-branding',
+    title: 'CEO Personal Branding',
+    kind: 'Work experience',
+    client: 'Phan Thanh Furniture',
+    category: 'Personal PR',
+    period: '05/2025 – 07/2025',
+    cover: '/images/ceo.png',
+    tint: '#1b1b1b',
+    summary:
+      'A TikTok series that made CEO Phan Thành Chí a known interior design voice, not just a company name.',
+    role: ['Content ideas', 'Content direction', 'Filming', 'Editing', 'Team coordination'],
+    deliverables: ['9 TikTok videos', '~1,000 likes', '~1,000 views per video', 'One month of work'],
+    body: [
+      'One month, nine TikTok videos. I made the CEO of Phan Thanh a known voice on interior design.',
+      'I set the ideas and the direction, filmed and edited each video, and kept the team on schedule. Nine videos in one month, nearly 1,000 likes in total, about 1,000 views per video.',
+    ],
+    gallery: ['/images/ceo-tiktok.png'],
+    size: 'small',
+  },
+  {
+    slug: 'cham-phay',
+    title: 'Chấm Phẩy',
+    kind: 'Project',
+    client: 'Chấm Phẩy',
+    category: 'Social posts',
+    period: '2025',
+    cover: '/images/cham-phay-cover.png',
+    tint: '#e4e0d8',
+    summary: 'A mini social project: content ideas and media assets for a run of posts.',
+    role: ['Content ideation', 'Media assets'],
+    deliverables: ['Post visuals', 'Copy support', 'Social assets'],
+    body: [
+      'Content ideas and post visuals for a short social run.',
+      'The posts gathered more than 600 reactions and 100 shares, a good result for a mini campaign with a limited run.',
+    ],
+    gallery: ['/images/cham-phay-post.png', '/images/cham-phay.png'],
+    size: 'small',
+  },
+  {
+    slug: 'khu-hat-binh-minh',
+    title: 'Khúc Hát Bình Minh',
+    kind: 'Event',
+    client: 'Khúc Hát Bình Minh',
+    category: 'Event production',
+    period: '06/2024 – 09/2024',
+    cover: '/images/khuc-hat.png',
+    tint: '#1d1d1d',
+    summary:
+      'Vice Head of the Production Department for a charity concert, leading ten people and every frame of media the event produced.',
+    role: ['Team lead', 'Production planning', 'Video direction', 'Photography'],
+    deliverables: ['10+ videos', '1,000+ event photographs', 'Media production plan'],
+    body: [
+      'I led ten people and all the media for a charity concert.',
+      'As Vice Head of Production, I set the roles, the task assignments and the daily rhythm of a team that had to cover an entire show.',
+      'I developed the detailed plans and the ideation for media production, then directed and took part in more than 10 videos and over 1,000 event photographs, so the coverage was both high quality and wide.',
+      'The event received a Certificate of Appreciation from the Ho Chi Minh City Association for Victims of Agent Orange/Dioxin.',
+    ],
+    gallery: ['/images/khuc-hat-singer.png', '/images/certificate.png'],
+    size: 'large',
+  },
+  {
+    slug: 'thu-thach-kim-cuong',
+    title: 'Thử Thách Kim Cương',
+    kind: 'Event',
+    client: 'Thử Thách Kim Cương',
+    category: 'Event and content',
+    period: '2024',
+    cover: '/images/new-normal-poster.png',
+    tint: '#1b1b1b',
+    summary:
+      'Creative concepts for product promotional photo albums and videos, plus logistics on the day. Awarded the “Potential Team” prize.',
+    role: ['Creative concepts', 'Content production', 'Logistics'],
+    deliverables: ['Promotional photo album', 'Promotional videos', 'On-site support'],
+    body: [
+      'Product promo albums and videos for a team contest. We took the “Potential Team” prize.',
+      'I helped develop the creative concepts for the product promotional photo albums and videos, then joined the competition with the team and handled the logistics on the ground.',
+      'Our entry was New Normal, a fashion campaign built on the hashtag #newnormal. The posts reached more than 600 reactions and 15,000 views.',
+    ],
+    gallery: ['/images/new-normal.png', '/images/new-normal-group.png'],
+    size: 'small',
+  },
+  {
+    slug: 'khac-xuan',
+    title: 'Khắc Xuân',
+    kind: 'Event',
+    client: 'Khắc Xuân',
+    category: 'Event media',
+    period: '11/2022 – 02/2023',
+    cover: '/images/event.png',
+    tint: '#1c1a19',
+    summary:
+      'Vice Head of the Media Department: stage lighting, LED visuals, sound, and four custom visuals for the show.',
+    role: ['Media department lead', 'Technical setup', 'Visual design'],
+    deliverables: ['Stage and LED plans', 'Sound setup plan', '4 custom visuals'],
+    body: [
+      'I led the media team: stage lighting, LED visuals, sound and four custom visuals.',
+      'As Vice Head of Media, I developed the technical setup plans for stage lighting, LED visuals and sound systems.',
+      'I checked and compiled the video and audio files for live playback during the event, and designed four custom visuals for the show and the guest presentations.',
+    ],
+    gallery: ['/images/stage.png'],
+    size: 'small',
+  },
+]
+
+export const workExperience = projects.filter((p) => p.kind === 'Work experience')
+export const projectsAndEvents = projects.filter((p) => p.kind !== 'Work experience')
+
+export const bySlug = (slug: string) => projects.find((p) => p.slug === slug)
+
+export const services = [
+  {
+    title: 'Social media',
+    body: 'Content planning, post production and community-facing assets for brands that live on TikTok, Facebook and Instagram.',
+  },
+  {
+    title: 'PR and personal branding',
+    body: 'Building a person or a company into a name people recognise, with a clear message and a steady content rhythm.',
+  },
+  {
+    title: 'Content production',
+    body: 'Ideation, scripts and the media assets themselves, made with the tools I use every day: CapCut, Premiere Pro, Photoshop and Canva.',
+  },
+  {
+    title: 'Photo and video',
+    body: 'Event coverage, campaign shoots and short-form video, from the shot list to the final cut.',
+  },
+  {
+    title: 'Event media',
+    body: 'Stage lighting, LED visuals, sound plans and live playback, planned with the production team before the doors open.',
+  },
+]
+
+export const stats = [
+  { value: '1,000+', label: 'event photographs' },
+  { value: '10+', label: 'videos directed' },
+  { value: '15k', label: 'views on one campaign' },
+  { value: '600+', label: 'reactions per post' },
+]
+
+/** Newest first, same order as the work above. */
+export const experience = [
+  {
+    period: '09/2025 to 11/2026',
+    title: 'SINGO Agency',
+    kind: 'Work experience',
+    detail: 'Social Media Executive',
+  },
+  {
+    period: '05/2025 to 07/2025',
+    title: 'Phan Thanh Furniture',
+    kind: 'Work experience',
+    detail: 'Personal PR Branding Intern',
+  },
+  {
+    period: '06/2024 to 09/2024',
+    title: 'Khúc Hát Bình Minh',
+    kind: 'Event',
+    detail: 'Vice Head of Production Department',
+  },
+  {
+    period: '11/2022 to 02/2023',
+    title: 'Khắc Xuân',
+    kind: 'Event',
+    detail: 'Vice Head of Media Department',
+  },
+]
+
+export const education = {
+  degree: 'Bachelor of Public Relations',
+  school: 'VLU',
+  period: '2022 to 2026',
+  note: 'Partial full-program scholarship',
+}
+
+export const tools = ['CapCut', 'Canva', 'Premiere Pro', 'Photoshop', 'Google Docs', 'Google Sheets', 'ChatGPT', 'Claude']
+
+/** Personal work sits after the client work. Highland Coffee is a personal project. */
+export const personalWork = {
+  highland: {
+    title: 'Highland Coffee',
+    note: 'A personal design project. Not part of any client or event.',
+    images: ['/images/highland-1.png', '/images/highland-2.png', '/images/highland-3.png'],
+  },
+  photos: [
+    '/images/photo-1.png',
+    '/images/photo-2.png',
+    '/images/photo-3.png',
+    '/images/highland-4.png',
+    '/images/highland-5.png',
+    '/images/highland-6.png',
+  ],
+}
