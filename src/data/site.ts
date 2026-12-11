@@ -151,7 +151,6 @@ export const projects: Project[] = [
           { src: '/images/singo/shopcare-fix.mp4', poster: '/images/singo/shopcare-fix.jpg', label: 'Solo Selling' },
           { src: '/images/singo/shopcare-hoa-hong.mp4', poster: '/images/singo/shopcare-hoa-hong.jpg', label: '100M Revenue Story' },
           { src: '/images/singo/shopcare-autoghim-2.mp4', poster: '/images/singo/shopcare-autoghim-2.jpg', label: 'Auto-Pin Guide' },
-          { src: '/images/singo/shopcare-4-luu-y.mp4', poster: '/images/singo/shopcare-4-luu-y.jpg', label: 'Flash Sale Deal Notes' },
           { src: '/images/singo/shopcare-thanh-t.mp4', poster: '/images/singo/shopcare-thanh-t.jpg', label: 'Live Chat Q&A' },
           { src: '/images/singo/shopcare-chi-tu.mp4', poster: '/images/singo/shopcare-chi-tu.jpg', label: 'Seller Workflow Tips' },
         ],
