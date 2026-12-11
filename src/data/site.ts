@@ -306,11 +306,12 @@ export const services = [
   },
 ]
 
+/** Public totals read on the channels and posts themselves (Dec 2026). No guessed per-video numbers. */
 export const stats = [
-  { value: '1,000+', label: 'event photographs' },
-  { value: '10+', label: 'videos directed' },
-  { value: '15k', label: 'views on one campaign' },
-  { value: '600+', label: 'reactions per post' },
+  { value: '60.5K', label: 'likes on TikTok @singo.vn' },
+  { value: '5,337', label: 'likes on TikTok @shopcare.vn' },
+  { value: '620', label: 'reactions on the Chấm Phẩy Facebook album' },
+  { value: '10K', label: 'followers on the Hội Trại Xuân official page' },
 ]
 
 /** Newest first, same order as the work above. */
