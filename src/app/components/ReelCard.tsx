@@ -1,4 +1,3 @@
-import { useInView } from 'motion/react'
 import { Pause, Play } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
 
@@ -8,25 +7,53 @@ import { Sparkle } from './Decor'
 const FRAME_COLORS = ['#ff4fae', '#7a5cff', '#ffd23f', '#6fd8ff', '#9fe7dc'] as const
 const ROTATIONS = ['-rotate-[0.6deg]', 'rotate-[0.4deg]', '-rotate-[0.3deg]', 'rotate-[0.6deg]'] as const
 
+type ReelFocus = CustomEvent<{ src: string }>
+
 /**
- * A vertical reel with a cute galaxy sticker frame. It plays muted and on
- * loop while it is on screen. The short title sits on the frame itself.
+ * A vertical reel with a cute galaxy sticker frame.
+ * Only one reel plays at a time: the one most centred on screen.
+ * Scrolling or tapping another reel pauses the rest. The short title
+ * sits on the frame itself.
  */
 export function ReelCard({ reel, index = 0 }: { reel: Reel; index?: number }) {
   const wrap = useRef<HTMLDivElement>(null)
   const video = useRef<HTMLVideoElement>(null)
-  const inView = useInView(wrap, { margin: '0px 0px -12% 0px' })
   const [paused, setPaused] = useState(false)
+  const [focused, setFocused] = useState(false)
 
   const frame = FRAME_COLORS[index % FRAME_COLORS.length]
   const rotate = ROTATIONS[index % ROTATIONS.length]
 
+  // Claim focus when this card fills most of the middle of the viewport.
+  useEffect(() => {
+    const el = wrap.current
+    if (!el) return
+    const obs = new IntersectionObserver(
+      (entries) => {
+        for (const e of entries) {
+          if (e.isIntersecting && e.intersectionRatio >= 0.55) {
+            window.dispatchEvent(new CustomEvent('reel:focus', { detail: { src: reel.src } }) as ReelFocus)
+          }
+        }
+      },
+      { threshold: [0, 0.55, 0.8] },
+    )
+    obs.observe(el)
+    return () => obs.disconnect()
+  }, [reel.src])
+
+  useEffect(() => {
+    const onFocus = (e: Event) => setFocused((e as ReelFocus).detail.src === reel.src)
+    window.addEventListener('reel:focus', onFocus)
+    return () => window.removeEventListener('reel:focus', onFocus)
+  }, [reel.src])
+
   useEffect(() => {
     const v = video.current
     if (!v) return
-    if (inView && !paused) v.play().catch(() => {})
+    if (focused && !paused) v.play().catch(() => {})
     else v.pause()
-  }, [inView, paused])
+  }, [focused, paused])
 
   return (
     <div ref={wrap} className={`group/v relative ${rotate}`}>
@@ -62,7 +89,10 @@ export function ReelCard({ reel, index = 0 }: { reel: Reel; index?: number }) {
           </span>
           <button
             type="button"
-            onClick={() => setPaused((p) => !p)}
+            onClick={() => {
+              setPaused((p) => !p)
+              window.dispatchEvent(new CustomEvent('reel:focus', { detail: { src: reel.src } }) as ReelFocus)
+            }}
             aria-label={paused ? `Play ${reel.label}` : `Pause ${reel.label}`}
             className="absolute bottom-9 right-2 grid size-8 place-items-center rounded-full bg-bg/70 text-fg backdrop-blur-sm transition-colors hover:bg-pink hover:text-bg"
           >

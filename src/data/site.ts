@@ -7,6 +7,7 @@ export const site = {
   location: 'Saigon',
   timezone: 'Asia/Ho_Chi_Minh',
   email: 'tinnghia.work@gmail.com',
+  cv: '/Luu-Tin-Nghia-CV.pdf',
   phone: '0964317356',
   address: 'Dong Thanh Commune, Ho Chi Minh City',
   available: true,
@@ -94,7 +95,7 @@ export const projects: Project[] = [
     body: [
       'A year in the SINGO media team, making TikTok Shop content and brand videos.',
       'I wrote the scripts, planned the posting calendar, shot and cut the video, and designed the graphics and frames that go with each post.',
-      'Most of the education output was for the SINGO TikTok channel, aimed at people who sell on TikTok Shop. Topics ran from TikTok Mall and SFP fees to fake KOL scams, verified profiles and the holiday mode. The frame was 9:16 at 1080x1920, with the SINGO red and the off-white background. I write the scripts, plan the calendar, shoot and cut the video, and design the graphics and frames.',
+      'Most of the education output was for the SINGO TikTok channel, aimed at people who sell on TikTok Shop. The frame was 9:16 at 1080x1920, with the SINGO red and the off-white background.',
       'The commercial videos are made for client shops: shoes, kids sandals, sauce, home decor, food, beauty and fashion. Each one puts the product in frame and keeps one clear selling point.',
       'ShopCare is the shopping app developed by GoStream. I made content for the ShopCare channel with creator Thanh T, shot in the SINGO live room. The app came in naturally, about one fifth of the video, with no direct ad: comments carried the call to action instead.',
       'Below, the work sits in the three main groups: education content for SINGO, commercial client videos, and ShopCare videos.',
@@ -310,7 +311,7 @@ export const experience = [
     period: '09/2025 to 11/2026',
     title: 'SINGO Agency',
     kind: 'Work experience',
-    detail: 'Social Media Executive',
+    detail: 'Media Executive',
   },
   {
     period: '05/2025 to 07/2025',

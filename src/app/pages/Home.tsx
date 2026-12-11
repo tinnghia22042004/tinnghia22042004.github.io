@@ -1,5 +1,5 @@
 import { AnimatePresence, motion } from 'motion/react'
-import { ArrowUpRight, Mail, MapPin, Phone, Plus } from 'lucide-react'
+import { ArrowUpRight, Download, Mail, MapPin, Phone, Plus } from 'lucide-react'
 import { useState } from 'react'
 import { Link } from 'react-router'
 
@@ -103,6 +103,14 @@ export function Home() {
                 >
                   <Mail className="size-4" />
                   Email me
+                </a>
+                <a
+                  href={site.cv}
+                  download
+                  className="inline-flex h-11 items-center gap-2 rounded-full border border-line-strong px-5 text-[14px] transition-colors hover:border-accent hover:text-accent"
+                >
+                  <Download className="size-4" />
+                  Download CV
                 </a>
                 <span className="inline-flex h-11 items-center gap-2 rounded-full border border-line px-5 text-[14px] text-muted">
                   <MapPin className="size-4" />

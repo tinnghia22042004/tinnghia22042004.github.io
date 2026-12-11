@@ -1,4 +1,4 @@
-import { ArrowUpRight, Mail, MapPin, Phone } from 'lucide-react'
+import { ArrowUpRight, Download, Mail, MapPin, Phone } from 'lucide-react'
 
 import { education, experience, site, tools } from '../../data/site'
 import { Comet, Planet, Stars, StickerTag } from '../components/Galaxy'
@@ -16,7 +16,7 @@ export function About() {
       <Lines
         as="h1"
         className="font-display text-balance text-[clamp(44px,8vw,120px)] text-accent"
-        lines={['PR intern,', 'content maker,', 'team player']}
+        lines={['Media Executive,', 'content maker,', 'team player']}
       />
 
       <div className="mt-14 grid gap-12 lg:grid-cols-[1fr_1.3fr] lg:gap-24">
@@ -100,13 +100,21 @@ export function About() {
             </div>
           </Reveal>
 
-          <Reveal delay={0.25} className="mt-14 border-t border-line pt-8">
+          <Reveal delay={0.25} className="mt-14 flex flex-wrap items-center gap-3 border-t border-line pt-8">
             <a
               href={`mailto:${site.email}`}
               className="inline-flex h-14 items-center gap-2 rounded-full bg-accent px-7 text-[16px] font-medium text-[#0a0a0a] transition-colors hover:bg-yellow"
             >
               {site.email}
               <ArrowUpRight className="size-4" />
+            </a>
+            <a
+              href={site.cv}
+              download
+              className="inline-flex h-14 items-center gap-2 rounded-full border border-line-strong px-7 text-[16px] transition-colors hover:border-accent hover:text-accent"
+            >
+              <Download className="size-4" />
+              Download CV (PDF)
             </a>
           </Reveal>
         </div>
