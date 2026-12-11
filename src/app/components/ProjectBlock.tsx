@@ -10,40 +10,32 @@ import { ReelGroups } from './ReelGroups'
 /**
  * A project shown in full on the home page: cover, the whole story, the gallery
  * and the facts. The cover and the title still open the project page.
+ *
+ * The home list is a table of contents, not a gallery wall. So a project
+ * with still cover art shows only words and facts here, never a single
+ * large cover picture before its title. A project with cover reels keeps
+ * its reel collage: moving video cannot hang as a plain picture.
  */
 export function ProjectBlock({ project, index = 0 }: { project: Project; index?: number }) {
   return (
     <article className="border-t border-line pt-8 first:border-t-0 first:pt-0 sm:pt-10">
       <Reveal>
-        <Link
-          to={`/work/${project.slug}`}
-          className="group relative block overflow-hidden rounded-image"
-          style={{ background: project.tint }}
-          aria-label={`Open ${project.title}`}
-        >
-          {project.coverReels && project.coverReels.length > 1 ? (
+        {project.coverReels && project.coverReels.length > 0 ? (
+          <Link
+            to={`/work/${project.slug}`}
+            className="group relative block overflow-hidden rounded-image"
+            style={{ background: project.tint }}
+            aria-label={`Open ${project.title}`}
+          >
             <div className="hero-glow starfield px-3 py-6 sm:px-6 sm:py-8">
               <CoverMedia project={project} />
             </div>
-          ) : project.coverReels && project.coverReels.length === 1 ? (
-            <div className="hero-glow starfield px-3 py-6 sm:px-6 sm:py-8">
-              <CoverMedia project={project} />
-            </div>
-          ) : (
-            <div className="flex items-center justify-center">
-              <img
-                src={project.cover}
-                alt={project.title}
-                className="max-h-[78vh] w-full object-contain"
-                loading={index > 0 ? 'lazy' : 'eager'}
-              />
-            </div>
-          )}
-          <span className="absolute bottom-3 right-3 inline-flex items-center gap-1.5 rounded-full bg-fg px-3.5 py-2 text-[12.5px] font-medium text-bg transition-opacity duration-300 sm:bottom-4 sm:right-4 sm:text-[13px] sm:opacity-0 sm:group-hover:opacity-100">
-            Open project
-            <ArrowUpRight className="size-3.5" />
-          </span>
-        </Link>
+            <span className="absolute bottom-3 right-3 inline-flex items-center gap-1.5 rounded-full bg-fg px-3.5 py-2 text-[12.5px] font-medium text-bg transition-opacity duration-300 sm:bottom-4 sm:right-4 sm:text-[13px] sm:opacity-0 sm:group-hover:opacity-100">
+              Open project
+              <ArrowUpRight className="size-3.5" />
+            </span>
+          </Link>
+        ) : null}
       </Reveal>
 
       <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2 text-[11px] uppercase tracking-[0.18em] text-faint">

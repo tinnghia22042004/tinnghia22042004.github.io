@@ -208,9 +208,11 @@ export function Home() {
               </Link>
             </Reveal>
           </div>
-          <Reveal>
-            <Parallax src="/images/workspace.png" alt="Working on a shoot" className="aspect-[4/5] max-h-[620px] rounded-image" strength={6} />
-          </Reveal>
+          <div className="mx-auto w-full max-w-[340px] sm:max-w-[380px]">
+            <Reveal>
+              <Parallax src="/images/bac-tu.jpg" alt="Lưu Tín Nghĩa at a TikTok event" className="aspect-[9/16] rounded-image" strength={0} />
+            </Reveal>
+          </div>
         </div>
       </section>
 
@@ -257,11 +259,11 @@ export function Home() {
           <p className="mt-2 text-[14px] text-ink/60">{personalWork.highland.note}</p>
           <div className="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-3">
             {personalWork.highland.images.map((src, i) => (
-              <div key={src} className="image-frame aspect-[4/5] bg-white">
+              <div key={src} className="image-frame bg-white">
                 <img
                   src={src}
                   alt={`Highland Coffee poster ${i + 1}`}
-                  className="size-full object-contain"
+                  className="h-auto w-full object-contain"
                   loading="lazy"
                 />
               </div>
@@ -271,8 +273,8 @@ export function Home() {
           <h3 className="mt-14 text-[12px] uppercase tracking-[0.24em] text-ink/60">Personal photo shoots</h3>
           <div className="mt-4 grid grid-cols-3 gap-3 sm:grid-cols-5">
             {personalWork.photos.map((src) => (
-              <div key={src} className="image-frame aspect-[3/4] bg-ink/5">
-                <img src={src} alt="Personal photograph" className="size-full object-cover" loading="lazy" />
+              <div key={src} className="image-frame bg-white">
+                <img src={src} alt="Personal photograph" className="h-auto w-full" loading="lazy" />
               </div>
             ))}
           </div>
