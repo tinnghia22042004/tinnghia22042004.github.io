@@ -273,11 +273,11 @@ export function Home() {
           </div>
 
           <h3 className="mt-20 text-[12px] uppercase tracking-[0.24em] text-ink/60">Personal photo shoots</h3>
-          <div className="mt-6 grid grid-cols-2 items-start gap-4 lg:grid-cols-3">
+          <div className="mt-6 grid grid-cols-2 items-start gap-4 lg:block lg:columns-3 lg:[column-gap:1rem]">
             {personalWork.photos.map((src, i) => {
               const landscape = i === 0 || i === 5
               return (
-                <div key={src} className={`${landscape ? 'col-span-2 lg:col-span-1' : ''} ${i % 3 === 1 ? 'lg:translate-y-6' : ''}`}>
+                <div key={src} className={`${landscape ? 'col-span-2 lg:col-span-1' : ''} break-inside-avoid lg:mb-4`}>
                   <div className="image-frame bg-white">
                     <img src={src} alt="Personal photograph" className="h-auto w-full" loading="lazy" />
                   </div>
