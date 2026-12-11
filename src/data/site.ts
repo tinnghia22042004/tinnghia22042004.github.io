@@ -200,7 +200,7 @@ export const projects: Project[] = [
       'I worked as an assistant on the shoot. The post credits list: assistants Hải Hà, Tín Nghĩa, Minh Quân, Mai Anh, Kiều Anh.',
       'On Facebook, the album reached 620 reactions, 52 comments and 123 shares. You can view the full set of 17 photos on Facebook.',
     ],
-    gallery: ['/images/cham-phay-cover.jpg', '/images/cham-phay-2.png', '/images/cham-phay-post.png', '/images/cham-phay.png'],
+    gallery: ['/images/cham-phay-2.png', '/images/cham-phay-post.png', '/images/cham-phay.png'],
     size: 'small',
   },
   {
