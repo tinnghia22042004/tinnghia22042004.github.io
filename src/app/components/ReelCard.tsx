@@ -51,8 +51,9 @@ export function ReelCard({ reel, index = 0 }: { reel: Reel; index?: number }) {
   useEffect(() => {
     const v = video.current
     if (!v) return
-    if (focused && !paused) v.play().catch(() => {})
-    else v.pause()
+    if (focused && !paused) {
+      v.play().catch(() => {})
+    } else if (!focused || paused) v.pause()
   }, [focused, paused])
 
   return (
@@ -90,8 +91,13 @@ export function ReelCard({ reel, index = 0 }: { reel: Reel; index?: number }) {
           <button
             type="button"
             onClick={() => {
-              setPaused((p) => !p)
-              window.dispatchEvent(new CustomEvent('reel:focus', { detail: { src: reel.src } }) as ReelFocus)
+              const nextPaused = !paused
+              setPaused(nextPaused)
+              if (!nextPaused) {
+                setFocused(true)
+                window.dispatchEvent(new CustomEvent('reel:focus', { detail: { src: reel.src } }) as ReelFocus)
+                video.current?.play().catch(() => {})
+              }
             }}
             aria-label={paused ? `Play ${reel.label}` : `Pause ${reel.label}`}
             className="absolute bottom-9 right-2 grid size-8 place-items-center rounded-full bg-bg/70 text-fg backdrop-blur-sm transition-colors hover:bg-pink hover:text-bg"
