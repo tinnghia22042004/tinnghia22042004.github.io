@@ -306,11 +306,11 @@ export const services = [
   },
 ]
 
-/** Public totals read on the channels and posts themselves (Dec 2026). No guessed per-video numbers. */
+/** Public totals read on the channels and posts themselves (Dec 2026). No guessed per-video numbers. Video total: 127+ filmed at SINGO + 10+ at Phan Thanh + 10+ at Khúc Hát Bình Minh, from my CV. */
 export const stats = [
   { value: '60.5K', label: 'likes on TikTok @singo.vn' },
   { value: '5,337', label: 'likes on TikTok @shopcare.vn' },
-  { value: '620', label: 'reactions on the Chấm Phẩy Facebook album' },
+  { value: '147+', label: 'videos filmed or produced in total, from my CV' },
   { value: '10K', label: 'followers on the Hội Trại Xuân official page' },
 ]
 
