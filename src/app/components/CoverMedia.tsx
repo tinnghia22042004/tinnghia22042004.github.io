@@ -24,7 +24,7 @@ function CoverVideo({ reel, index, className = '' }: { reel: Reel; index: number
   const isCenter = index === 1
 
   return (
-    <figure className={`group/v relative w-full max-w-[240px] sm:max-w-[260px] ${rotate} ${className}`}>
+    <figure className={`group/v relative w-full ${rotate} ${className}`}>
       {/* offset shadow blob — cute sticker edge */}
       <span
         aria-hidden
@@ -106,7 +106,7 @@ export function CoverMedia({
   if (!many) {
     return (
       <div className={`flex items-center justify-center ${className}`}>
-        <CoverVideo reel={project.coverReels[0]} index={0} />
+        <CoverVideo reel={project.coverReels[0]} index={0} className="w-[240px]" />
       </div>
     )
   }
@@ -131,12 +131,12 @@ export function CoverMedia({
       {/* Mobile: one large center phone with two smaller phones peeking at the sides. */}
       <div className="relative flex items-start justify-center sm:hidden">
         {sides.map((reel, i) => (
-          <div key={reel.src} className={`relative z-0 ${i === 0 ? '-mr-7 mt-3' : '-ml-7 mt-3'}`}>
-            <CoverVideo reel={reel} index={reels.indexOf(reel)} className="max-w-[168px]" />
+          <div key={reel.src} className={`relative z-0 mt-4 shrink-0 ${i === 0 ? '-mr-8' : '-ml-8'}`}>
+            <CoverVideo reel={reel} index={reels.indexOf(reel)} className="w-[148px]" />
           </div>
         ))}
-        <div className="relative z-10">
-          <CoverVideo reel={center} index={reels.indexOf(center)} className="max-w-[230px]" />
+        <div className="relative z-10 shrink-0">
+          <CoverVideo reel={center} index={reels.indexOf(center)} className="w-[216px]" />
         </div>
       </div>
 
@@ -144,7 +144,7 @@ export function CoverMedia({
       <div className="relative hidden items-start justify-center gap-5 sm:flex">
         {reels.map((reel, i) => (
           <div key={reel.src} className={i === 1 ? 'relative z-10 mt-4 sm:mt-6' : 'relative z-0'}>
-            <CoverVideo reel={reel} index={i} />
+            <CoverVideo reel={reel} index={i} className="w-[240px] sm:w-[260px]" />
           </div>
         ))}
       </div>
