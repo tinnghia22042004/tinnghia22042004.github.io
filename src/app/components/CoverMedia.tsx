@@ -24,7 +24,7 @@ function CoverVideo({ reel, index, className = '' }: { reel: Reel; index: number
   const isCenter = index === 1
 
   return (
-    <figure className={`group/v relative w-full ${rotate} ${className}`}>
+    <figure className={`group/v relative ${rotate} ${className}`}>
       {/* offset shadow blob — cute sticker edge */}
       <span
         aria-hidden
@@ -50,7 +50,7 @@ function CoverVideo({ reel, index, className = '' }: { reel: Reel; index: number
             playsInline
             preload="metadata"
             aria-label={reel.label}
-            className="size-full object-cover"
+            className="block size-full max-w-full object-cover"
           />
           {/* gloss shine */}
           <span
@@ -132,11 +132,11 @@ export function CoverMedia({
       <div className="relative flex items-start justify-center sm:hidden">
         {sides.map((reel, i) => (
           <div key={reel.src} className={`relative z-0 mt-4 shrink-0 ${i === 0 ? '-mr-8' : '-ml-8'}`}>
-            <CoverVideo reel={reel} index={reels.indexOf(reel)} className="w-[148px]" />
+            <CoverVideo reel={reel} index={reels.indexOf(reel)} className="w-[148px] shrink-0" />
           </div>
         ))}
         <div className="relative z-10 shrink-0">
-          <CoverVideo reel={center} index={reels.indexOf(center)} className="w-[216px]" />
+          <CoverVideo reel={center} index={reels.indexOf(center)} className="w-[216px] shrink-0" />
         </div>
       </div>
 
