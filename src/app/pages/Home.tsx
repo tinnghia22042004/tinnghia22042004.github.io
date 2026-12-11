@@ -257,26 +257,33 @@ export function Home() {
             {personalWork.highland.title} — personal design project
           </h3>
           <p className="mt-2 text-[14px] text-ink/60">{personalWork.highland.note}</p>
-          <div className="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-3">
+          <div className="mt-6 grid grid-cols-1 items-start gap-5 sm:grid-cols-3">
             {personalWork.highland.images.map((src, i) => (
-              <div key={src} className="image-frame bg-white">
-                <img
-                  src={src}
-                  alt={`Highland Coffee poster ${i + 1}`}
-                  className="h-auto w-full object-contain"
-                  loading="lazy"
-                />
+              <div key={src} className={`mx-auto w-full max-w-[320px] sm:max-w-none ${i === 1 ? 'sm:translate-y-8' : ''}`}>
+                <div className="image-frame bg-white">
+                  <img
+                    src={src}
+                    alt={`Highland Coffee poster ${i + 1}`}
+                    className="h-auto w-full object-contain"
+                    loading="lazy"
+                  />
+                </div>
               </div>
             ))}
           </div>
 
-          <h3 className="mt-14 text-[12px] uppercase tracking-[0.24em] text-ink/60">Personal photo shoots</h3>
-          <div className="mt-4 grid grid-cols-3 gap-3 sm:grid-cols-5">
-            {personalWork.photos.map((src) => (
-              <div key={src} className="image-frame bg-white">
-                <img src={src} alt="Personal photograph" className="h-auto w-full" loading="lazy" />
-              </div>
-            ))}
+          <h3 className="mt-20 text-[12px] uppercase tracking-[0.24em] text-ink/60">Personal photo shoots</h3>
+          <div className="mt-6 grid grid-cols-2 items-start gap-4 lg:grid-cols-3">
+            {personalWork.photos.map((src, i) => {
+              const landscape = i === 0 || i === 5
+              return (
+                <div key={src} className={`${landscape ? 'col-span-2 lg:col-span-1' : ''} ${i % 3 === 1 ? 'lg:translate-y-6' : ''}`}>
+                  <div className="image-frame bg-white">
+                    <img src={src} alt="Personal photograph" className="h-auto w-full" loading="lazy" />
+                  </div>
+                </div>
+              )
+            })}
           </div>
         </div>
       </section>

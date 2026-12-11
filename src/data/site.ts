@@ -243,11 +243,11 @@ export const projects: Project[] = [
     summary:
       'Creative concepts for product promotional photo albums and videos, plus logistics on the day. Awarded the “Potential Team” prize.',
     role: ['Creative concepts', 'Content production', 'Logistics'],
-    deliverables: ['Promotional photo album', 'Promotional videos', 'On-site support'],
+    deliverables: ['Promotional photo album', 'Promotional videos', 'On-site support', 'More than 600 reactions and 15,000 views (my portfolio)'],
     body: [
       'Product promo albums and videos for a team contest. We took the “Potential Team” prize.',
       'I helped develop the creative concepts for the product promotional photo albums and videos, then joined the competition with the team and handled the logistics on the ground.',
-      'Our entry was New Normal, a fashion campaign built on the hashtag #newnormal.',
+      'Our entry was New Normal, a fashion campaign built on the hashtag #newnormal. The project reached more than 600 reactions and 15,000 views (my portfolio).',
     ],
     gallery: ['/images/new-normal.png', '/images/new-normal-group.png'],
     size: 'small',
