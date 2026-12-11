@@ -1,12 +1,15 @@
 import type { ReelGroup } from '../../data/site'
 import { Sparkle } from './Decor'
-import { Planet, Stars, StickerTag } from './Galaxy'
+import { Planet, Stars } from './Galaxy'
 import { Reveal } from './motion'
 import { ReelCard } from './ReelCard'
 
 /**
  * Reels in labelled sets, so ShopCare work, client brand videos and agency
  * content are never mixed together.
+ *
+ * A group header shows the work, then what it achieved. It does not show a
+ * clip count in the corner.
  */
 export function ReelGroups({ groups }: { groups: ReelGroup[] }) {
   let offset = 0
@@ -29,9 +32,19 @@ export function ReelGroups({ groups }: { groups: ReelGroup[] }) {
               {group.title}
             </p>
             <p className="mt-1.5 max-w-lg text-[13.5px] leading-relaxed text-muted">{group.note}</p>
-            <StickerTag className="absolute right-3 top-2 hidden rotate-3 sm:inline-flex" color="#ffd23f">
-              {group.reels.length} clips
-            </StickerTag>
+            {group.outcomes && group.outcomes.length > 0 ? (
+              <div className="mt-3 flex flex-wrap gap-2" aria-label="What this work achieved">
+                {group.outcomes.map((outcome) => (
+                  <span
+                    key={outcome}
+                    className="inline-flex items-center gap-1.5 rounded-full border border-line-strong bg-surface/60 px-2.5 py-1 text-[12px] leading-none text-fg/85"
+                  >
+                    <Sparkle className="size-2.5 shrink-0" color="#ffd23f" />
+                    {outcome}
+                  </span>
+                ))}
+              </div>
+            ) : null}
             <div className="relative mt-4 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
               {group.reels.map((reel, i) => (
                 <Reveal key={reel.src} delay={i * 0.04}>

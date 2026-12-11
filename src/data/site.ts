@@ -28,6 +28,8 @@ export interface Reel {
 export interface ReelGroup {
   title: string
   note: string
+  /** What the work achieved, shown under the note. No clip counts. */
+  outcomes?: string[]
   reels: Reel[]
 }
 
@@ -104,6 +106,7 @@ export const projects: Project[] = [
       {
         title: 'Education content for SINGO',
         note: 'TikTok Shop education videos for sellers, made for the SINGO channel. Scripts, frames and graphics in the SINGO red and off-white style, 9:16.',
+        outcomes: ['End-to-end ownership: idea, script, shoot, edit and frame design', 'Consistent 9:16 SINGO look across the series', 'Clear selling points for TikTok Shop sellers'],
         reels: [
           { src: '/images/singo/singo-edu-ads-2.mp4', poster: '/images/singo/singo-edu-ads-2.jpg', label: 'Ads Pioneer Talk' },
           { src: '/images/singo/singo-edu-ads-kb10.mp4', poster: '/images/singo/singo-edu-ads-kb10.jpg', label: 'Ads Troubleshooting' },
@@ -121,6 +124,7 @@ export const projects: Project[] = [
       {
         title: 'Commercial videos for clients',
         note: 'Finished commercial videos made for client shops: shoes, kids sandals, sauce, home decor, food, beauty and fashion. Each one puts the product in frame and keeps one clear selling point.',
+        outcomes: ['One clear selling point per video', 'Product hero shot in every frame', 'Script, shoot and edit handled in-house'],
         reels: [
           { src: '/images/singo/singo-drive-gao.mp4', poster: '/images/singo/singo-drive-gao.jpg', label: '2026 Hot Shoes' },
           { src: '/images/singo/singo-drive-mario.mp4', poster: '/images/singo/singo-drive-mario.jpg', label: 'Kids Sandals' },
@@ -144,6 +148,7 @@ export const projects: Project[] = [
       {
         title: 'ShopCare videos',
         note: 'Content for the ShopCare channel, the shopping app by GoStream, filmed with creator Thanh T in the SINGO live room. The app appears naturally in the video, with no direct ad.',
+        outcomes: ['App shown naturally, about one fifth of each video', 'No hard ad: comments carry the call to action', 'Made with creator Thanh T in the SINGO live room'],
         reels: [
           { src: '/images/singo/shopcare-auto-ghim.mp4', poster: '/images/singo/shopcare-auto-ghim.jpg', label: 'Auto-Pin in Live' },
           { src: '/images/singo/shopcare-autoghim-fixx.mp4', poster: '/images/singo/shopcare-autoghim-fixx.jpg', label: 'Pin the Right Product' },
