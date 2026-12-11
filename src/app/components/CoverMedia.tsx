@@ -1,30 +1,67 @@
-import { useInView } from 'motion/react'
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, useState } from 'react'
 
 import type { Project, Reel } from '../../data/site'
 import { Planet, Rocket, Stars, Comet } from './Galaxy'
 import { Sparkle } from './Decor'
+import {
+  registerVideo,
+  setVideoVisibility,
+  subscribeVideoFocus,
+  unregisterVideo,
+} from './videoFocus'
 
 const FRAME_COLORS = ['#ff4fae', '#7a5cff', '#ffd23f'] as const
 const ROTATIONS = ['-rotate-2', 'rotate-1', 'rotate-2'] as const
 
-function CoverVideo({ reel, index, className = '' }: { reel: Reel; index: number; className?: string }) {
+function CoverVideo({ reel, index, copy, className = '' }: { reel: Reel; index: number; copy: number; className?: string }) {
+  const wrap = useRef<HTMLElement>(null)
   const video = useRef<HTMLVideoElement>(null)
-  const inView = useInView(video, { margin: '0px 0px -10% 0px' })
-
-  useEffect(() => {
-    const v = video.current
-    if (!v) return
-    if (inView) v.play().catch(() => {})
-    else v.pause()
-  }, [inView])
+  const [active, setActive] = useState(false)
 
   const frame = FRAME_COLORS[index % FRAME_COLORS.length]
   const rotate = ROTATIONS[index % ROTATIONS.length]
   const isCenter = index === 1
+  // Unique per copy: cover and reel may show the same clip, and the
+  // shared rule must still allow only one video to play.
+  const key = `cover:${reel.src}:${index}:${copy}`
+
+  // Same shared rule as the reel grid: only one video plays on the
+  // page, the one closest to the centre of the screen.
+  useEffect(() => {
+    registerVideo(key, 'cover')
+    const off = subscribeVideoFocus((winner) => setActive(winner === key))
+    return () => {
+      off()
+      unregisterVideo(key)
+    }
+  }, [key])
+
+  useEffect(() => {
+    const el = wrap.current
+    if (!el) return
+    const obs = new IntersectionObserver(
+      (entries) => {
+        for (const e of entries) {
+          const rect = e.boundingClientRect
+          const centre = window.innerHeight / 2
+          setVideoVisibility(key, e.intersectionRatio, rect.top + rect.height / 2 - centre)
+        }
+      },
+      { threshold: [0, 0.1, 0.35, 0.55, 0.8, 1] },
+    )
+    obs.observe(el)
+    return () => obs.disconnect()
+  }, [key])
+
+  useEffect(() => {
+    const v = video.current
+    if (!v) return
+    if (active) v.play().catch(() => {})
+    else v.pause()
+  }, [active])
 
   return (
-    <figure className={`group/v relative ${rotate} ${className}`}>
+    <figure ref={wrap} className={`group/v relative ${rotate} ${className}`}>
       {/* offset shadow blob — cute sticker edge */}
       <span
         aria-hidden
@@ -106,7 +143,7 @@ export function CoverMedia({
   if (!many) {
     return (
       <div className={`flex items-center justify-center ${className}`}>
-        <CoverVideo reel={project.coverReels[0]} index={0} className="w-[240px]" />
+        <CoverVideo reel={project.coverReels[0]} index={0} copy={0} className="w-[240px]" />
       </div>
     )
   }
@@ -132,15 +169,15 @@ export function CoverMedia({
       <div className="relative flex items-start justify-center sm:hidden">
         {sides[0] && (
           <div className="relative z-0 mt-4 shrink-0 -mr-11">
-            <CoverVideo reel={sides[0]} index={reels.indexOf(sides[0])} className="w-[104px] shrink-0" />
+            <CoverVideo reel={sides[0]} index={reels.indexOf(sides[0])} copy={0} className="w-[104px] shrink-0" />
           </div>
         )}
         <div className="relative z-10 shrink-0">
-          <CoverVideo reel={center} index={reels.indexOf(center)} className="w-[190px] shrink-0" />
+          <CoverVideo reel={center} index={reels.indexOf(center)} copy={0} className="w-[190px] shrink-0" />
         </div>
         {sides[1] && (
           <div className="relative z-0 mt-4 shrink-0 -ml-11">
-            <CoverVideo reel={sides[1]} index={reels.indexOf(sides[1])} className="w-[104px] shrink-0" />
+            <CoverVideo reel={sides[1]} index={reels.indexOf(sides[1])} copy={0} className="w-[104px] shrink-0" />
           </div>
         )}
       </div>
@@ -149,7 +186,7 @@ export function CoverMedia({
       <div className="relative hidden items-start justify-center gap-5 sm:flex">
         {reels.map((reel, i) => (
           <div key={reel.src} className={i === 1 ? 'relative z-10 mt-4 sm:mt-6' : 'relative z-0'}>
-            <CoverVideo reel={reel} index={i} className="w-[240px] sm:w-[260px]" />
+            <CoverVideo reel={reel} index={i} copy={1} className="w-[240px] sm:w-[260px]" />
           </div>
         ))}
       </div>
