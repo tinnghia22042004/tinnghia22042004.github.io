@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite --host 0.0.0.0",
     "build": "vite build && node scripts/postbuild.mjs",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "cv": "node cv/build.mjs"
   },
   "devDependencies": {
     "vite": "^8.3.0"
