@@ -13,8 +13,8 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;800&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap&text=HI!EXPTOPLAY%E2%96%B2%E2%96%B6%2B0123456789%25" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;800&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;800&display=swap"></noscript>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap&text=HI!EXPTOPLAY%E2%96%B2%E2%96%B6%2B0123456789%25" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap&text=HI!EXPTOPLAY%E2%96%B2%E2%96%B6%2B0123456789%25"></noscript>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Lưu Tín Nghĩa","jobTitle":"Content Creator, Social Media & Video","url":"https://tinnghia22042004.github.io/","email":"mailto:tinnghia.work@gmail.com","address":{"@type":"PostalAddress","addressLocality":"TP. Hồ Chí Minh","addressCountry":"VN"},"alumniOf":"Đại học Văn Lang"}</script>
 <style>
 /* Bảng màu lấy từ portfolio Canva cũ: nền đen, xanh bạc hà, hồng đậm, vàng, xanh lam */
@@ -44,7 +44,7 @@ body::after{background:
  radial-gradient(1.4px 1.4px at 330px 40px,#ffd 60%,transparent 62%);
  background-size:380px 400px;animation:twinkle 4.5s ease-in-out infinite alternate}
 @keyframes twinkle{from{opacity:.25}to{opacity:1}}
-img{display:block;max-width:100%}
+img{display:block;max-width:100%;height:auto}
 a{color:inherit}
 h1,h2,h3{line-height:1.12;margin:0;font-weight:800;letter-spacing:-.01em}
 h2{font-size:clamp(30px,4.4vw,46px);color:var(--mint)}
@@ -132,7 +132,7 @@ h2.mini::after{display:none}
 .case{border-top:1px dashed rgba(144,228,228,.25);padding:56px 0 8px;display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:48px}
 .case:first-of-type{border-top:0}
 .meta{font-size:14.5px;color:var(--mute)}
-.meta .tag{display:inline-block;background:var(--pink);color:#fff;font-weight:700;font-size:13px;padding:4px 12px;border-radius:999px;margin-bottom:14px}
+.meta .tag{display:inline-block;background:var(--pink);color:var(--dark);font-weight:700;font-size:13px;padding:4px 12px;border-radius:999px;margin-bottom:14px}
 .meta h3{color:var(--ink);margin-bottom:10px}
 .meta dl{margin:20px 0 0;display:grid;gap:12px}
 .meta dt{font-size:13px}
@@ -380,7 +380,7 @@ footer .hearts{display:flex;gap:6px;margin-right:auto}
     </div>
     <div class="photo-wrap">
       <figure class="me-photo">
-        <img src="/images/bac-tu.jpg" alt="Lưu Tín Nghĩa tại văn phòng TikTok">
+        <img width="860" height="1529" fetchpriority="high" src="/images/bac-tu.jpg" alt="Lưu Tín Nghĩa tại văn phòng TikTok">
       </figure>
       <div class="buddy" aria-hidden="true"><span class="say">HI!</span><svg class="px cat" aria-hidden="true"><use href="#px-cat"/></svg></div>
     </div>
@@ -473,8 +473,8 @@ footer .hearts{display:flex;gap:6px;margin-right:auto}
           </div>
         </div>
         <div class="stills">
-          <figure><img src="/images/ceo.jpg" alt="CEO Phan Thành Chí thuyết trình" loading="lazy"><figcaption>CEO Phan Thành Chí trình bày tại buổi giới thiệu</figcaption></figure>
-          <figure><img src="/images/ceo-tiktok.jpg" alt="Kênh TikTok của CEO" loading="lazy"><figcaption>Kênh TikTok của CEO</figcaption></figure>
+          <figure><img width="480" height="720" decoding="async" src="/images/ceo.jpg" alt="CEO Phan Thành Chí thuyết trình" loading="lazy"><figcaption>CEO Phan Thành Chí trình bày tại buổi giới thiệu</figcaption></figure>
+          <figure><img width="900" height="1600" decoding="async" src="/images/ceo-tiktok.jpg" alt="Kênh TikTok của CEO" loading="lazy"><figcaption>Kênh TikTok của CEO</figcaption></figure>
         </div>
       </div>
     </article>
@@ -487,7 +487,7 @@ footer .hearts{display:flex;gap:6px;margin-right:auto}
     <p class="lede">Nơi tôi học dẫn đội, lập kế hoạch sản xuất và làm truyền thông cho sự kiện thật.</p>
     <div class="events">
       <div class="ev">
-        <img src="/images/khuc-hat.jpg" alt="Toàn đội chương trình Khúc Hát Bình Minh trên sân khấu" loading="lazy">
+        <img width="720" height="480" decoding="async" src="/images/khuc-hat.jpg" alt="Toàn đội chương trình Khúc Hát Bình Minh trên sân khấu" loading="lazy">
         <div class="in">
           <span class="when">Phó ban Sản xuất · 06 – 09/2024</span>
           <h3>Khúc Hát Bình Minh</h3>
@@ -498,12 +498,12 @@ footer .hearts{display:flex;gap:6px;margin-right:auto}
             <li>Ghi hình chương trình đi bộ đồng hành tại Đầm Sen ngày 04/08/2024.</li>
             <li>Chương trình nhận thư cảm ơn của Hội Nạn nhân chất độc da cam/dioxin TP.HCM.</li>
           </ul>
-          <div class="shots"><button class="shot" data-img="/images/khuc-hat-singer.jpg" data-l="Nghệ sĩ biểu diễn trong chương trình Khúc Hát Bình Minh"><img src="/images/khuc-hat-singer.jpg" alt="Nghệ sĩ biểu diễn trong chương trình Khúc Hát Bình Minh" loading="lazy"></button><button class="shot" data-img="/images/certificate.jpg" data-l="Thư cảm ơn của Hội Nạn nhân chất độc da cam/dioxin TP.HCM"><img src="/images/certificate.jpg" alt="Thư cảm ơn của Hội Nạn nhân chất độc da cam/dioxin TP.HCM" loading="lazy"></button></div>
+          <div class="shots"><button class="shot" data-img="/images/khuc-hat-singer.jpg" data-l="Nghệ sĩ biểu diễn trong chương trình Khúc Hát Bình Minh"><img width="800" height="537" decoding="async" src="/images/khuc-hat-singer.jpg" alt="Nghệ sĩ biểu diễn trong chương trình Khúc Hát Bình Minh" loading="lazy"></button><button class="shot" data-img="/images/certificate.jpg" data-l="Thư cảm ơn của Hội Nạn nhân chất độc da cam/dioxin TP.HCM"><img width="800" height="600" decoding="async" src="/images/certificate.jpg" alt="Thư cảm ơn của Hội Nạn nhân chất độc da cam/dioxin TP.HCM" loading="lazy"></button></div>
           <a class="lnk" href="https://www.facebook.com/khuchatbinhminhsukien" target="_blank" rel="noopener">Trang Facebook chương trình ↗</a>
         </div>
       </div>
       <div class="ev">
-        <img src="/images/stage.jpg" alt="Đội truyền thông Khắc Xuân" loading="lazy">
+        <img width="1280" height="720" decoding="async" src="/images/stage.jpg" alt="Đội truyền thông Khắc Xuân" loading="lazy">
         <div class="in">
           <span class="when">Phó ban Truyền thông · 10/2022 – 02/2023</span>
           <h3>Khắc Xuân · Hội trại truyền thống THPT Nguyễn Hữu Cầu</h3>
@@ -512,12 +512,12 @@ footer .hearts{display:flex;gap:6px;margin-right:auto}
             <li>Kiểm tra và tổng hợp file hình, tiếng để phát trực tiếp trong chương trình.</li>
             <li>Thiết kế 2 visual nghệ sĩ cho chương trình; quản lý đội 10 người.</li>
           </ul>
-          <div class="shots"><button class="shot" data-img="/images/event.jpg" data-l="Đội kỹ thuật Khắc Xuân điều phối âm thanh, ánh sáng"><img src="/images/event.jpg" alt="Đội kỹ thuật Khắc Xuân điều phối âm thanh, ánh sáng" loading="lazy"></button></div>
+          <div class="shots"><button class="shot" data-img="/images/event.jpg" data-l="Đội kỹ thuật Khắc Xuân điều phối âm thanh, ánh sáng"><img width="640" height="480" decoding="async" src="/images/event.jpg" alt="Đội kỹ thuật Khắc Xuân điều phối âm thanh, ánh sáng" loading="lazy"></button></div>
           <a class="lnk" href="https://www.facebook.com/TraiXuanNguyenHuuCau" target="_blank" rel="noopener">Trang Facebook chính thức (10K người theo dõi) ↗</a>
         </div>
       </div>
       <div class="ev">
-        <img src="/images/new-normal.jpg" alt="Chiến dịch New Normal" loading="lazy">
+        <img width="1280" height="720" decoding="async" src="/images/new-normal.jpg" alt="Chiến dịch New Normal" loading="lazy">
         <div class="in">
           <span class="when">Ý tưởng và sản xuất · 2024</span>
           <h3>Thử Thách Kim Cương · New Normal</h3>
@@ -527,16 +527,16 @@ footer .hearts{display:flex;gap:6px;margin-right:auto}
             <li>Lo hậu cần tại chỗ trong ngày thi.</li>
             <li>Đạt giải Đội tiềm năng; 600+ lượt tương tác, 15.000 lượt xem.</li>
           </ul>
-          <div class="shots"><button class="shot" data-img="/images/new-normal-poster.jpg" data-l="Poster chiến dịch New Normal"><img src="/images/new-normal-poster.jpg" alt="Poster chiến dịch New Normal" loading="lazy"></button><button class="shot" data-img="/images/new-normal-group.jpg" data-l="Bộ ảnh sản phẩm New Normal"><img src="/images/new-normal-group.jpg" alt="Bộ ảnh sản phẩm New Normal" loading="lazy"></button></div>
+          <div class="shots"><button class="shot" data-img="/images/new-normal-poster.jpg" data-l="Poster chiến dịch New Normal"><img width="415" height="560" decoding="async" src="/images/new-normal-poster.jpg" alt="Poster chiến dịch New Normal" loading="lazy"></button><button class="shot" data-img="/images/new-normal-group.jpg" data-l="Bộ ảnh sản phẩm New Normal"><img width="640" height="432" decoding="async" src="/images/new-normal-group.jpg" alt="Bộ ảnh sản phẩm New Normal" loading="lazy"></button></div>
         </div>
       </div>
       <div class="ev">
-        <img src="/images/cham-phay-cover.jpg" alt="Bộ ảnh Chấm Phẩy" loading="lazy">
+        <img width="1200" height="600" decoding="async" src="/images/cham-phay-cover.jpg" alt="Bộ ảnh Chấm Phẩy" loading="lazy">
         <div class="in">
           <span class="when">Trợ lý chụp ảnh · 2019</span>
           <h3>Chấm Phẩy · CLB SPREAD</h3>
           <p>Bộ 17 ảnh “Thư tương tư gửi một thời tuổi trẻ” cho CLB Truyền thông & Báo chí trường Nguyễn Hữu Cầu. Album đạt 620 lượt cảm xúc, 52 bình luận, 123 lượt chia sẻ.</p>
-          <div class="shots"><button class="shot" data-img="/images/cham-phay-2.jpg" data-l="Ảnh trong bộ Chấm Phẩy"><img src="/images/cham-phay-2.jpg" alt="Ảnh trong bộ Chấm Phẩy" loading="lazy"></button><button class="shot" data-img="/images/cham-phay-post.jpg" data-l="Ảnh trong bộ Chấm Phẩy"><img src="/images/cham-phay-post.jpg" alt="Ảnh trong bộ Chấm Phẩy" loading="lazy"></button><button class="shot" data-img="/images/cham-phay.jpg" data-l="Bài đăng album Chấm Phẩy trên Facebook"><img src="/images/cham-phay.jpg" alt="Bài đăng album Chấm Phẩy trên Facebook" loading="lazy"></button></div>
+          <div class="shots"><button class="shot" data-img="/images/cham-phay-2.jpg" data-l="Ảnh trong bộ Chấm Phẩy"><img width="400" height="400" decoding="async" src="/images/cham-phay-2.jpg" alt="Ảnh trong bộ Chấm Phẩy" loading="lazy"></button><button class="shot" data-img="/images/cham-phay-post.jpg" data-l="Ảnh trong bộ Chấm Phẩy"><img width="400" height="400" decoding="async" src="/images/cham-phay-post.jpg" alt="Ảnh trong bộ Chấm Phẩy" loading="lazy"></button><button class="shot" data-img="/images/cham-phay.jpg" data-l="Bài đăng album Chấm Phẩy trên Facebook"><img width="344" height="640" decoding="async" src="/images/cham-phay.jpg" alt="Bài đăng album Chấm Phẩy trên Facebook" loading="lazy"></button></div>
           <a class="lnk" href="https://www.facebook.com/media/set/?set=a.852895748489547&type=3" target="_blank" rel="noopener">Xem album trên Facebook ↗</a>
         </div>
       </div>
@@ -549,17 +549,17 @@ footer .hearts{display:flex;gap:6px;margin-right:auto}
     <h2><svg class="px hicon" aria-hidden="true"><use href="#px-camera"/></svg>Thiết kế và nhiếp ảnh cá nhân</h2>
     <p class="lede">Làm ngoài giờ, không thuộc dự án khách hàng. Bộ poster Highlands Coffee là bài tập ý tưởng tự làm, không phải sản phẩm của thương hiệu.</p>
     <div class="posters">
-      <img src="/images/highland-1.jpg" alt="Poster ý tưởng Highlands Coffee: Nạp phin đen, nạp pin năng lượng" loading="lazy">
-      <img src="/images/highland-2.jpg" alt="Poster ý tưởng Highlands Coffee: Đậm vị phin đen" loading="lazy">
-      <img src="/images/highland-3.jpg" alt="Poster ý tưởng Highlands Coffee: Nạp phin đen diệt deadline" loading="lazy">
+      <img width="452" height="640" decoding="async" src="/images/highland-1.jpg" alt="Poster ý tưởng Highlands Coffee: Nạp phin đen, nạp pin năng lượng" loading="lazy">
+      <img width="452" height="640" decoding="async" src="/images/highland-2.jpg" alt="Poster ý tưởng Highlands Coffee: Đậm vị phin đen" loading="lazy">
+      <img width="452" height="640" decoding="async" src="/images/highland-3.jpg" alt="Poster ý tưởng Highlands Coffee: Nạp phin đen diệt deadline" loading="lazy">
     </div>
     <div class="photos">
-      <img src="/images/photo-2.jpg" alt="Ảnh chân dung cặp đôi" loading="lazy">
-      <img src="/images/photo-3.jpg" alt="Ảnh chân dung nền xanh" loading="lazy">
-      <img src="/images/highland-4.jpg" alt="Ảnh chân dung" loading="lazy">
-      <img src="/images/highland-5.jpg" alt="Ảnh thời trang với hoa hồng" loading="lazy">
-      <img src="/images/highland-6.jpg" alt="Ảnh beauty" loading="lazy">
-      <img src="/images/photo-1.jpg" alt="Ảnh sản phẩm nước hoa" loading="lazy">
+      <img width="214" height="320" decoding="async" src="/images/photo-2.jpg" alt="Ảnh chân dung cặp đôi" loading="lazy">
+      <img width="267" height="400" decoding="async" src="/images/photo-3.jpg" alt="Ảnh chân dung nền xanh" loading="lazy">
+      <img width="267" height="400" decoding="async" src="/images/highland-4.jpg" alt="Ảnh chân dung" loading="lazy">
+      <img width="267" height="400" decoding="async" src="/images/highland-5.jpg" alt="Ảnh thời trang với hoa hồng" loading="lazy">
+      <img width="400" height="267" decoding="async" src="/images/highland-6.jpg" alt="Ảnh beauty" loading="lazy">
+      <img width="400" height="267" decoding="async" src="/images/photo-1.jpg" alt="Ảnh sản phẩm nước hoa" loading="lazy">
     </div>
   </div>
 </section>
@@ -604,7 +604,7 @@ footer .hearts{display:flex;gap:6px;margin-right:auto}
     </div>
     <div class="cta"><a class="btn fill" href="/Luu-Tin-Nghia-CV.pdf" target="_blank" rel="noopener">Xem CV (PDF)</a></div>
     </div>
-    <figure class="portrait"><img src="/images/portrait.jpg" alt="Chân dung Lưu Tín Nghĩa" loading="lazy"></figure>
+    <figure class="portrait"><img width="600" height="800" decoding="async" src="/images/portrait.jpg" alt="Chân dung Lưu Tín Nghĩa" loading="lazy"></figure>
   </div>
 </section>
 <footer><div class="wrap"><span>© 2026 Lưu Tín Nghĩa</span><span class="hearts" aria-hidden="true"><svg class="px fh" aria-hidden="true"><use href="#px-heart"/></svg><svg class="px fh" aria-hidden="true"><use href="#px-heart"/></svg><svg class="px fh" aria-hidden="true"><use href="#px-heart"/></svg></span><a class="top" href="#top">▲ TOP</a></div></footer>
@@ -630,7 +630,7 @@ const groups=[
   ['shopcare-kiem-tiet-kiem','Kiếm thêm hay tiết kiệm?'],['shopcare-auto-ghim','Tự ghim sản phẩm khi live'],['shopcare-autoghim-fixx','Ghim đúng sản phẩm'],['shopcare-autoghim-2','Hướng dẫn tự ghim'],['shopcare-chi-tu','Mẹo vận hành cho người bán']]}
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const card=([f,l],cls='')=>`<button class="reel ${cls}" data-v="${esc(f)}" data-l="${esc(l)}"><img src="${P}${esc(f)}.jpg" alt="" loading="lazy"><b></b><span>${esc(l)}</span></button>`;
+const card=([f,l],cls='')=>`<button class="reel ${cls}" data-v="${esc(f)}" data-l="${esc(l)}"><img src="${P}${esc(f)}.jpg" alt="" width="540" height="960" loading="lazy" decoding="async"><b></b><span>${esc(l)}</span></button>`;
 document.getElementById('groups').innerHTML=groups.map((g,i)=>`<div class="group" id="g${i}"><header><div><h3>${esc(g.t)}</h3><p>${esc(g.n)}</p>${g.stat?`<p class="gstat">${g.stat}</p>`:''}</div></header><div class="grid">${g.r.map((r,j)=>card(r,j>=g.show?'more':'')).join('')}</div>${g.r.length>g.show?`<button class="btn toggle" data-g="g${i}">Xem thêm ${g.r.length-g.show} video</button>`:''}</div>`).join('');
 
 const pl=document.getElementById('player'),vid=document.getElementById('vid'),cap=document.getElementById('cap');
