@@ -1,21 +1,553 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="color-scheme" content="dark" />
-    <meta name="theme-color" content="#0a0a0a" />
-    <title>Tín Nghĩa — PR, Social Media & Content Portfolio</title>
-    <meta name="description" content="Portfolio of Lưu Tín Nghĩa: PR branding, social media, content production, photo and video, based in Saigon." />
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="Tín Nghĩa — PR, Social Media & Content Portfolio" />
-    <meta property="og:description" content="Portfolio of Lưu Tín Nghĩa: PR branding, social media, content production, photo and video, based in Saigon." />
-    <meta property="og:image" content="https://tinnghia22042004.github.io/images/portrait.png" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lưu Tín Nghĩa · Content Creator, Social Media & Video</title>
+<meta name="description" content="Lưu Tín Nghĩa: content creator 2 năm kinh nghiệm, viết kịch bản, quay dựng video ngắn TikTok Shop, PR và truyền thông sự kiện tại TP. Hồ Chí Minh.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lưu Tín Nghĩa · Content Creator, Social Media & Video">
+<meta property="og:description" content="130+ video quay, dựng cho 15+ thương hiệu, 240+ kịch bản, video cao nhất 341.000 lượt xem. Xem các dự án video TikTok Shop, PR và sự kiện.">
+<meta property="og:image" content="https://tinnghia22042004.github.io/images/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+/* Bảng màu lấy từ portfolio Canva cũ: nền đen, xanh bạc hà, hồng đậm, vàng, xanh lam */
+:root{color-scheme:dark;
+--bg:#06070f;--soft:#0e1024;--card:#11132b;--ink:#f3f4ff;--mute:#aab0cc;--line:rgba(144,228,228,.16);
+--mint:#90e4e4;--pink:#fc0096;--sun:#fcc600;--cobalt:#2a3cf5;--navy:#003cae;--dark:#07070f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth;background:var(--bg)}
+body{margin:0;background:transparent;color:var(--ink);font:16.5px/1.6 'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',sans-serif;overflow-x:clip;position:relative}
+/* trời sao */
+body::before,body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none}
+body::before{background:
+ radial-gradient(ellipse 60% 45% at 12% 8%,rgba(42,60,245,.30),transparent 70%),
+ radial-gradient(ellipse 50% 40% at 92% 38%,rgba(252,0,150,.13),transparent 70%),
+ radial-gradient(ellipse 55% 40% at 30% 95%,rgba(144,228,228,.10),transparent 70%),
+ radial-gradient(1.3px 1.3px at 23px 41px,#fff 60%,transparent 62%),
+ radial-gradient(1px 1px at 151px 87px,#cfe 60%,transparent 62%),
+ radial-gradient(1.6px 1.6px at 97px 189px,#fff 60%,transparent 62%),
+ radial-gradient(1px 1px at 203px 143px,#fff 60%,transparent 62%),
+ radial-gradient(1.2px 1.2px at 61px 231px,#ffd 60%,transparent 62%),
+ var(--bg);
+ background-size:100% 100%,100% 100%,100% 100%,240px 260px,240px 260px,240px 260px,240px 260px,240px 260px,auto}
+body::after{background:
+ radial-gradient(1.8px 1.8px at 70px 60px,#fff 60%,transparent 62%),
+ radial-gradient(1.4px 1.4px at 260px 210px,var(--mint) 60%,transparent 62%),
+ radial-gradient(1.6px 1.6px at 180px 330px,#fff 60%,transparent 62%),
+ radial-gradient(1.4px 1.4px at 330px 40px,#ffd 60%,transparent 62%);
+ background-size:380px 400px;animation:twinkle 4.5s ease-in-out infinite alternate}
+@keyframes twinkle{from{opacity:.25}to{opacity:1}}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{line-height:1.12;margin:0;font-weight:800;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4.4vw,46px);color:var(--mint)}
+h2::after{content:"";display:inline-block;width:.42em;height:.42em;margin-left:.3em;vertical-align:.45em;background:var(--sun);clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%)}
+h3{font-size:clamp(21px,2.4vw,26px)}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px;position:relative;z-index:1}
+section{padding:80px 0;position:relative}
+.lede{color:var(--mute);max-width:62ch;margin-top:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1.5px solid rgba(243,244,255,.55);background:none;color:inherit;cursor:pointer;font-family:inherit;transition:border-color .2s,background .2s}
+.btn:hover{border-color:var(--mint)}
+.btn.fill{background:var(--mint);color:var(--dark);border-color:var(--mint);box-shadow:0 0 0 0 rgba(144,228,228,.0),0 6px 24px rgba(144,228,228,.25)}
+.btn.fill:hover{background:#b3f0ef}
+.btn:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+
+/* trang trí */
+.deco{position:absolute;pointer-events:none;z-index:0}
+.spark{width:18px;height:18px;color:var(--sun);animation:float 6s ease-in-out infinite}
+.spark.m{color:var(--mint);width:13px;height:13px;animation-delay:-2s}
+.spark.p{color:var(--pink);width:15px;height:15px;animation-delay:-4s}
+@keyframes float{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-8px) rotate(12deg)}}
+.orbit{position:absolute;left:0;right:0;top:0;height:1px;background:repeating-linear-gradient(90deg,rgba(144,228,228,.35) 0 4px,transparent 4px 14px)}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(6,7,15,.72);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
+nav .me{font-weight:800;text-decoration:none;font-size:17px;margin-right:auto;color:var(--mint);display:flex;align-items:center;gap:8px}
+nav .me svg{width:22px;height:22px}
+nav .links{display:flex;gap:22px;font-size:15px}
+nav .links a{text-decoration:none;opacity:.8}
+nav .links a:hover{opacity:1;color:var(--mint)}
+nav .btn{min-height:40px;font-size:14px}
+@media(max-width:760px){nav .links{display:none}}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:56px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:56px;align-items:center}
+.hi{color:var(--mint);font-weight:600;font-size:18px}
+.hero h1{font-size:clamp(44px,7vw,84px);line-height:1;margin-top:6px;letter-spacing:-.02em}
+.hero h1 em{font-style:normal;color:var(--mint)}
+.role{margin-top:14px;font-size:17px;font-weight:600;color:#d9dcf0;letter-spacing:.01em}
+.hero .sum{margin-top:16px;font-size:17px;max-width:56ch;color:var(--mute)}
+.bg{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px;margin-top:30px;padding:22px 24px;background:rgba(17,19,43,.72);border:1px solid var(--line);border-radius:22px}
+h2.mini{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--pink)}
+h2.mini::after{display:none}
+.tl{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:12px}
+.tl li{display:grid;font-size:14.5px;line-height:1.4;padding-left:16px;position:relative}
+.tl li::before{content:"";position:absolute;left:0;top:7px;width:7px;height:7px;border-radius:50%;background:var(--mint);box-shadow:0 0 8px var(--mint)}
+.tl b{font-size:15.5px}
+.tl span{color:#d9dcf0}
+.tl time{color:var(--mute);font-size:13.5px}
+.tl.plain li::before{background:var(--pink);box-shadow:0 0 8px var(--pink)}
+.tl.plain a{font-weight:600;text-decoration:none}
+.tl.plain a:hover{color:var(--mint)}
+.me-photo{margin:0;position:relative;border-radius:28px;overflow:hidden;border:2px solid var(--mint);box-shadow:0 0 0 8px rgba(144,228,228,.10),0 24px 60px rgba(42,60,245,.35);aspect-ratio:4/5}
+.me-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 48%}
+.hero .planet{width:230px;left:-96px;bottom:-70px}
+.hero .moon{width:64px;right:3%;top:18px}
+.hero .s1{left:52%;top:40px}.hero .s2{left:6%;top:16%}.hero .s3{right:30%;bottom:46px}
+@media(max-width:1180px){.hero .planet{display:none}}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr);gap:32px}.me-photo{order:-1;max-width:300px;aspect-ratio:1/1;border-radius:50%}.me-photo img{object-position:50% 46%}.hero .moon{width:46px;top:10px;right:14px}.hero .s1{left:auto;right:80px;top:30px}.hero .s3{display:none}}
+@media(max-width:600px){.bg{grid-template-columns:minmax(0,1fr);padding:18px}.me-photo{max-width:200px}}
+
+.avail{display:inline-flex;align-items:center;gap:8px;margin-top:20px;font-size:14.5px;background:rgba(252,0,150,.12);border:1px solid rgba(252,0,150,.4);padding:6px 14px;border-radius:999px}
+.avail i{width:8px;height:8px;border-radius:50%;background:var(--pink);box-shadow:0 0 10px var(--pink)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+
+/* reel card */
+.reel{position:relative;display:block;width:100%;aspect-ratio:9/16;border:1px solid var(--line);padding:0;border-radius:16px;overflow:hidden;background:#151838;cursor:pointer;color:#fff;font-family:inherit;text-align:left;transition:border-color .2s,box-shadow .2s}
+.reel:hover{border-color:var(--mint);box-shadow:0 0 0 3px rgba(144,228,228,.18)}
+.reel img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.reel:hover img{transform:scale(1.04)}
+.reel span{position:absolute;left:0;right:0;bottom:0;padding:34px 10px 10px;font-size:13px;font-weight:600;line-height:1.3;background:linear-gradient(transparent,rgba(6,7,15,.85))}
+.reel b{position:absolute;top:8px;right:8px;width:34px;height:34px;border-radius:50%;background:rgba(6,7,15,.6);display:grid;place-items:center}
+.reel b::after{content:"";border-left:11px solid var(--mint);border-top:7px solid transparent;border-bottom:7px solid transparent;margin-left:3px}
+
+/* numbers */
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:34px}
+.nums div{padding:24px 22px;background:linear-gradient(160deg,rgba(42,60,245,.22),rgba(17,19,43,.9));border:1px solid var(--line);border-radius:20px}
+.nums strong{display:block;font-size:clamp(32px,4.2vw,50px);font-weight:800;color:var(--mint);line-height:1}
+.nums span{display:block;margin-top:10px;color:var(--mute);font-size:15px}
+@media(max-width:760px){.nums{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.nums div{padding:18px 16px}}
+
+/* case */
+.case{border-top:1px dashed rgba(144,228,228,.25);padding:56px 0 8px;display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:48px}
+.case:first-of-type{border-top:0}
+.meta{font-size:14.5px;color:var(--mute)}
+.meta .tag{display:inline-block;background:var(--pink);color:#fff;font-weight:700;font-size:13px;padding:4px 12px;border-radius:999px;margin-bottom:14px}
+.meta h3{color:var(--ink);margin-bottom:10px}
+.meta dl{margin:20px 0 0;display:grid;gap:12px}
+.meta dt{font-size:13px}
+.meta dd{margin:0;color:var(--ink);font-weight:500}
+.story{display:grid;gap:22px}
+.story h4{margin:0 0 6px;font-size:13.5px;font-weight:700;color:var(--mint);letter-spacing:.02em}
+.story ul{margin:0;padding-left:20px}
+.story li{margin:5px 0}
+.story li::marker{color:var(--pink)}
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.res div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.res strong{display:block;font-size:26px;font-weight:800;line-height:1.1;color:var(--mint)}
+.res span{display:block;font-size:14px;color:var(--mute);margin-top:4px}
+@media(max-width:860px){.case{grid-template-columns:minmax(0,1fr);gap:24px}}
+
+/* reel groups */
+.group{margin-top:34px}
+.group header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 20px}
+.group header p{color:var(--mute);font-size:15px;max-width:70ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:14px}
+.grid .more{display:none}
+.group.open .grid .more{display:block}
+.toggle{margin-top:14px}
+@media(max-width:600px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* gallery for stills */
+.stills{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.stills figure{margin:0}
+.stills img{width:100%;border-radius:14px;background:var(--soft);border:1px solid var(--line)}
+.stills figcaption{font-size:13.5px;color:var(--mute);margin-top:6px}
+
+/* events */
+.band{background:linear-gradient(180deg,rgba(14,16,36,.0),rgba(14,16,36,.75) 12%,rgba(14,16,36,.75) 88%,rgba(14,16,36,0))}
+.events{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:34px}
+.ev{background:var(--card);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;border:1px solid var(--line)}
+.ev img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.ev .in{padding:22px;display:grid;gap:10px}
+.ev .when{font-size:13.5px;color:var(--mute)}
+.ev ul{margin:0;padding-left:20px;font-size:15.5px}
+.ev li::marker{color:var(--pink)}
+.ev a.lnk{font-weight:600;font-size:15px;color:var(--mint)}
+@media(max-width:760px){.events{grid-template-columns:minmax(0,1fr)}}
+
+/* personal */
+.posters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px}
+.posters img{border-radius:14px;width:100%}
+.photos{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-top:14px}
+.photos img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:12px}
+@media(max-width:700px){.photos{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:30px}
+.skills div{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--pink);border-radius:16px;padding:16px}
+.skills h3{font-size:18px;color:var(--mint)}
+.skills p{color:var(--mute);font-size:15px;margin-top:6px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;margin-top:48px}
+.two h3{color:var(--mint)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips span{border:1px solid rgba(144,228,228,.35);background:rgba(144,228,228,.06);border-radius:999px;padding:6px 14px;font-size:14.5px}
+.edu p{margin-top:6px}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+
+/* contact */
+.contact{overflow:hidden;background:radial-gradient(ellipse 70% 90% at 85% 60%,rgba(252,0,150,.22),transparent 60%),radial-gradient(ellipse 80% 100% at 10% 0%,rgba(42,60,245,.45),transparent 65%),#0b0d26;border-top:1px solid var(--line)}
+.contact h2{font-size:clamp(34px,5vw,56px);max-width:16ch}
+.contact h2::after{display:none}
+.contact .rows{display:grid;gap:10px;margin-top:28px;font-size:18px}
+.contact .rows div{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.contact .rows a{font-weight:600}
+.contact .planet{width:300px;right:-40px;bottom:-60px}
+.contact .s1{right:340px;top:50px}.contact .s2{right:60px;top:40px}
+@media(max-width:860px){.contact .planet{width:150px;right:-30px;bottom:-30px;opacity:.85}.contact .s1{display:none}}
+.copy{font:inherit;font-size:13px;color:var(--dark);background:var(--mint);border:0;border-radius:999px;padding:6px 12px;min-height:34px;cursor:pointer;font-weight:600}
+footer{background:#0b0d26;color:var(--mute);font-size:14px;padding:0 0 30px}
+footer .wrap{border-top:1px dashed rgba(144,228,228,.25);padding-top:20px}
+
+.gstat{margin-top:10px;color:var(--mint);font-weight:600;font-size:15px}
+.gstat b{color:#fff;font-size:17px}
+
+/* player */
+.player{position:fixed;inset:0;z-index:50;background:rgba(6,7,15,.94);display:none;align-items:center;justify-content:center;padding:20px}
+.player.on{display:flex}
+.player .box{position:relative;height:min(86vh,820px);aspect-ratio:9/16;max-width:100%}
+.player video{width:100%;height:100%;border-radius:16px;background:#000;object-fit:contain;border:1px solid var(--line)}
+.player p{position:absolute;left:0;right:0;bottom:-30px;text-align:center;color:#fff;font-size:14px}
+.player .x{position:absolute;top:14px;right:14px;width:46px;height:46px;border-radius:50%;border:0;background:var(--mint);color:var(--dark);font-size:24px;cursor:pointer}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reel img{transition:none}body::after,.spark{animation:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-spark" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z"/></symbol>
+  <symbol id="i-planet" viewBox="0 0 220 200">
+    <path d="M14 112A96 28 0 0 1 206 112" fill="none" stroke="#fc0096" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="110" cy="104" r="64" fill="#2a3cf5" stroke="#07070f" stroke-width="5"/>
+    <path d="M62 78a64 64 0 0 1 70-36" fill="none" stroke="#8fa0ff" stroke-width="7" stroke-linecap="round" opacity=".75"/>
+    <circle cx="144" cy="78" r="9" fill="#1f2fd0"/><circle cx="76" cy="132" r="6" fill="#1f2fd0"/><circle cx="150" cy="138" r="5" fill="#1f2fd0"/>
+    <circle cx="93" cy="104" r="6.5" fill="#07070f"/><circle cx="127" cy="104" r="6.5" fill="#07070f"/>
+    <circle cx="95" cy="102" r="2" fill="#fff"/><circle cx="129" cy="102" r="2" fill="#fff"/>
+    <path d="M100 118q10 9 20 0" fill="none" stroke="#07070f" stroke-width="4.5" stroke-linecap="round"/>
+    <ellipse cx="81" cy="117" rx="8" ry="5" fill="#fc0096" opacity=".7"/><ellipse cx="139" cy="117" rx="8" ry="5" fill="#fc0096" opacity=".7"/>
+    <path d="M14 112A96 28 0 0 0 206 112" fill="none" stroke="#fc0096" stroke-width="9" stroke-linecap="round"/>
+    <path d="M14 112A96 28 0 0 0 206 112" fill="none" stroke="#07070f" stroke-width="2" opacity=".35" transform="translate(0 6)"/>
+  </symbol>
+  <symbol id="i-moon" viewBox="0 0 64 64">
+    <circle cx="32" cy="32" r="27" fill="#90e4e4" stroke="#07070f" stroke-width="4"/>
+    <circle cx="22" cy="24" r="5" fill="#6cc9c9"/><circle cx="40" cy="40" r="7" fill="#6cc9c9"/><circle cx="42" cy="20" r="3" fill="#6cc9c9"/>
+  </symbol>
+</svg>
+
+<nav>
+  <div class="wrap">
+    <a class="me" href="#top"><svg aria-hidden="true"><use href="#i-moon"/></svg>Tín Nghĩa</a>
+    <div class="links">
+      <a href="#du-an">Dự án</a>
+      <a href="#su-kien">Sự kiện</a>
+      <a href="#ky-nang">Kỹ năng</a>
+      <a href="#lien-he">Liên hệ</a>
+    </div>
+    <a class="btn" href="/Luu-Tin-Nghia-CV.pdf" target="_blank" rel="noopener">Xem CV</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <svg class="deco planet" viewBox="0 0 220 200" aria-hidden="true"><use href="#i-planet"/></svg>
+  <svg class="deco moon" viewBox="0 0 64 64" aria-hidden="true"><use href="#i-moon"/></svg>
+  <svg class="deco spark s1" aria-hidden="true"><use href="#i-spark"/></svg>
+  <svg class="deco spark m s2" aria-hidden="true"><use href="#i-spark"/></svg>
+  <svg class="deco spark p s3" aria-hidden="true"><use href="#i-spark"/></svg>
+  <div class="wrap">
+    <div>
+      <p class="hi">Xin chào, tôi là</p>
+      <h1>Lưu Tín <em>Nghĩa</em></h1>
+      <p class="role">PR · Social media · Sản xuất nội dung</p>
+      <p class="sum">Sinh viên PR nhiệt huyết. Dù ở vị trí nào, tôi vẫn luôn nỗ lực hết mình để có thể vừa học hỏi trau dồi cho bản thân, vừa hoàn thành công việc ở hiệu suất tốt nhất.</p>
+      <div class="avail"><i></i>Đang tìm việc · TP. Hồ Chí Minh</div>
+      <div class="bg">
+        <div>
+          <h2 class="mini">Kinh nghiệm</h2>
+          <ul class="tl">
+            <li><b>SINGO Agency</b><span>Media Executive</span><time>09/2025 – 11/2026</time></li>
+            <li><b>Phan Thành</b><span>Thực tập sinh Personal Branding</span><time>05 – 07/2025</time></li>
+            <li><b>Khúc Hát Bình Minh</b><span>Phó ban Sản xuất</span><time>06 – 09/2024</time></li>
+            <li><b>Khắc Xuân</b><span>Phó ban Truyền thông</span><time>10/2022 – 02/2023</time></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="mini">Học vấn</h2>
+          <ul class="tl">
+            <li><b>Đại học Văn Lang</b><span>Cử nhân Quan hệ công chúng · GPA 3,53/4,0 · Học bổng Tài năng 50% toàn khoá</span><time>2022 – 2026</time></li>
+          </ul>
+          <h2 class="mini" style="margin-top:22px">Liên hệ</h2>
+          <ul class="tl plain">
+            <li><a href="mailto:tinnghia.work@gmail.com">tinnghia.work@gmail.com</a></li>
+            <li><a href="tel:0964317356">0964 317 356</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="cta">
+        <a class="btn fill" href="#du-an">Xem dự án</a>
+        <a class="btn" href="/Luu-Tin-Nghia-CV.pdf" target="_blank" rel="noopener">Xem CV (PDF)</a>
+      </div>
+    </div>
+    <figure class="me-photo">
+      <img src="/images/bac-tu.jpg" alt="Lưu Tín Nghĩa tại văn phòng TikTok">
+    </figure>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>Con số chính</h2>
+    <div class="nums">
+      <div><strong>130+</strong><span>video tự quay, dựng cho 15+ thương hiệu</span></div>
+      <div><strong>240+</strong><span>kịch bản video và social đa nền tảng</span></div>
+      <div><strong>341.000</strong><span>lượt xem ở video cao nhất kênh ShopCare</span></div>
+      <div><strong>49</strong><span>bài PR chuẩn SEO cho hồ sơ tích xanh</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="du-an" style="padding-top:20px">
+  <div class="wrap">
+    <h2>Dự án nổi bật</h2>
+    <p class="lede">Mỗi dự án ghi rõ bối cảnh, phần việc của tôi và kết quả. Bấm vào video để xem.</p>
+
+    <article class="case">
+      <div class="meta">
+        <span class="tag">Kinh nghiệm làm việc</span>
+        <h3>SINGO Agency</h3>
+        <p>Media Executive · 09/2025 – 11/2026</p>
+        <dl>
+          <div><dt>Lĩnh vực</dt><dd>Agency digital marketing: TikTok Shop, MCN, Shopee Affiliate</dd></div>
+          <div><dt>Vai trò</dt><dd>Kịch bản, quay, dựng, thiết kế khung hình, lên lịch đăng, viết PR</dd></div>
+        </dl>
+      </div>
+      <div class="story">
+        <div>
+          <h4>Bối cảnh</h4>
+          <p>Đội media của SINGO làm ba mảng: video giáo dục cho người bán TikTok Shop trên kênh @singo.vn, video thương mại cho các shop khách hàng, và nội dung cho kênh ShopCare, ứng dụng mua sắm của GoStream.</p>
+        </div>
+        <div>
+          <h4>Việc tôi làm</h4>
+          <ul>
+            <li><b>Vận hành kênh:</b> triển khai nội dung kênh SINGO và ShopCare; video cao nhất kênh SINGO đạt 104.000 lượt xem, kênh ShopCare đạt 341.000 lượt xem.</li>
+            <li><b>Sản xuất video và AI:</b> trực tiếp quay, dựng 130+ video TikTok, Shopee cho 15+ thương hiệu; ứng dụng AI hậu kỳ cho 12+ video thương mại.</li>
+            <li><b>Kịch bản và PR:</b> viết 240+ kịch bản đa nền tảng và 49 bài PR chuẩn SEO cho hồ sơ xác minh tích xanh của doanh nghiệp.</li>
+            <li><b>Điều phối và thiết kế:</b> quản lý tiến độ, duyệt nội dung với khách hàng trên Notion; thiết kế key visual và phụ trách kỹ thuật sự kiện Mega Live 12/12.</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Kết quả</h4>
+          <div class="res">
+            <div><strong>104.000</strong><span>lượt xem ở video cao nhất kênh SINGO</span></div>
+            <div><strong>341.000</strong><span>lượt xem ở video cao nhất kênh ShopCare</span></div>
+            <div><strong>15+</strong><span>thương hiệu có video do tôi quay, dựng</span></div>
+          </div>
+        </div>
+      </div>
+    </article>
+    <div id="groups"></div>
+
+    <article class="case">
+      <div class="meta">
+        <span class="tag">Kinh nghiệm làm việc</span>
+        <h3>Personal Branding cho CEO Phan Thành</h3>
+        <p>Thực tập sinh Personal Branding · 05 – 07/2025</p>
+        <dl>
+          <div><dt>Đơn vị</dt><dd>Công ty Tư vấn Thiết kế & Xây dựng Phan Thành</dd></div>
+          <div><dt>Vai trò</dt><dd>Ý tưởng, định hướng nội dung, quay, dựng, điều phối đội</dd></div>
+        </dl>
+      </div>
+      <div class="story">
+        <div>
+          <h4>Bối cảnh</h4>
+          <p>Công ty muốn CEO Phan Thành Chí được biết đến như một tiếng nói về thiết kế nội thất, không chỉ là tên một công ty.</p>
+        </div>
+        <div>
+          <h4>Việc tôi làm</h4>
+          <ul>
+            <li>Nghiên cứu tệp khán giả, xây dựng proposal personal branding cho CEO.</li>
+            <li>Dựng slide thuyết trình cho buổi BNI.</li>
+            <li>Lên ý tưởng, quay và dựng video TikTok cho kênh của CEO.</li>
+            <li>Giữ tiến độ cho đội trong suốt dự án.</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Kết quả</h4>
+          <div class="res">
+            <div><strong>10+</strong><span>video TikTok trong 1 tháng</span></div>
+            <div><strong>15.000+</strong><span>lượt xem trong 1 tháng</span></div>
+          </div>
+        </div>
+        <div class="stills">
+          <figure><img src="/images/ceo.png" alt="CEO Phan Thành Chí thuyết trình" loading="lazy"><figcaption>CEO Phan Thành Chí trình bày tại buổi giới thiệu</figcaption></figure>
+          <figure><img src="/images/ceo-tiktok.png" alt="Kênh TikTok của CEO" loading="lazy"><figcaption>Kênh TikTok của CEO</figcaption></figure>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="band" id="su-kien">
+  <div class="wrap">
+    <h2>Sự kiện và hoạt động</h2>
+    <p class="lede">Nơi tôi học dẫn đội, lập kế hoạch sản xuất và làm truyền thông cho sự kiện thật.</p>
+    <div class="events">
+      <div class="ev">
+        <img src="/images/khuc-hat.png" alt="Toàn đội chương trình Khúc Hát Bình Minh trên sân khấu" loading="lazy">
+        <div class="in">
+          <span class="when">Phó ban Sản xuất · 06 – 09/2024</span>
+          <h3>Khúc Hát Bình Minh</h3>
+          <p>Chương trình nghệ thuật gây quỹ vì nạn nhân chất độc da cam/dioxin.</p>
+          <ul>
+            <li>Dẫn đội 10 người, lập kế hoạch và ý tưởng sản xuất media.</li>
+            <li>Sản xuất 10+ video, hậu kỳ khoảng 200 ảnh cho toàn chương trình.</li>
+            <li>Ghi hình chương trình đi bộ đồng hành tại Đầm Sen ngày 04/08/2024.</li>
+            <li>Chương trình nhận thư cảm ơn của Hội Nạn nhân chất độc da cam/dioxin TP.HCM.</li>
+          </ul>
+          <a class="lnk" href="https://www.facebook.com/khuchatbinhminhsukien" target="_blank" rel="noopener">Trang Facebook chương trình ↗</a>
+        </div>
+      </div>
+      <div class="ev">
+        <img src="/images/stage.png" alt="Đội truyền thông Khắc Xuân" loading="lazy">
+        <div class="in">
+          <span class="when">Phó ban Truyền thông · 10/2022 – 02/2023</span>
+          <h3>Khắc Xuân · Hội trại truyền thống THPT Nguyễn Hữu Cầu</h3>
+          <ul>
+            <li>Điều phối ánh sáng, màn LED, âm thanh; viết kịch bản kỹ thuật.</li>
+            <li>Kiểm tra và tổng hợp file hình, tiếng để phát trực tiếp trong chương trình.</li>
+            <li>Thiết kế 2 visual nghệ sĩ cho chương trình; quản lý đội 10 người.</li>
+          </ul>
+          <a class="lnk" href="https://www.facebook.com/TraiXuanNguyenHuuCau" target="_blank" rel="noopener">Trang Facebook chính thức (10K người theo dõi) ↗</a>
+        </div>
+      </div>
+      <div class="ev">
+        <img src="/images/new-normal.png" alt="Chiến dịch New Normal" loading="lazy">
+        <div class="in">
+          <span class="when">Ý tưởng và sản xuất · 2024</span>
+          <h3>Thử Thách Kim Cương · New Normal</h3>
+          <p>Cuộc thi theo đội; bài dự thi là chiến dịch thời trang New Normal với hashtag #newnormal.</p>
+          <ul>
+            <li>Cùng đội phát triển ý tưởng album ảnh và video quảng bá sản phẩm.</li>
+            <li>Lo hậu cần tại chỗ trong ngày thi.</li>
+            <li>Đạt giải Đội tiềm năng; 600+ lượt tương tác, 15.000 lượt xem.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="ev">
+        <img src="/images/cham-phay-cover.jpg" alt="Bộ ảnh Chấm Phẩy" loading="lazy">
+        <div class="in">
+          <span class="when">Trợ lý chụp ảnh · 2019</span>
+          <h3>Chấm Phẩy · CLB SPREAD</h3>
+          <p>Bộ 17 ảnh “Thư tương tư gửi một thời tuổi trẻ” cho CLB Truyền thông & Báo chí trường Nguyễn Hữu Cầu. Album đạt 620 lượt cảm xúc, 52 bình luận, 123 lượt chia sẻ.</p>
+          <a class="lnk" href="https://www.facebook.com/media/set/?set=a.852895748489547&type=3" target="_blank" rel="noopener">Xem album trên Facebook ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Thiết kế và nhiếp ảnh cá nhân</h2>
+    <p class="lede">Làm ngoài giờ, không thuộc dự án khách hàng. Bộ poster Highlands Coffee là bài tập ý tưởng tự làm, không phải sản phẩm của thương hiệu.</p>
+    <div class="posters">
+      <img src="/images/highland-1.png" alt="Poster ý tưởng Highlands Coffee: Nạp phin đen, nạp pin năng lượng" loading="lazy">
+      <img src="/images/highland-2.png" alt="Poster ý tưởng Highlands Coffee: Đậm vị phin đen" loading="lazy">
+      <img src="/images/highland-3.png" alt="Poster ý tưởng Highlands Coffee: Nạp phin đen diệt deadline" loading="lazy">
+    </div>
+    <div class="photos">
+      <img src="/images/photo-2.png" alt="Ảnh chân dung cặp đôi" loading="lazy">
+      <img src="/images/photo-3.png" alt="Ảnh chân dung nền xanh" loading="lazy">
+      <img src="/images/highland-4.png" alt="Ảnh chân dung" loading="lazy">
+      <img src="/images/highland-5.png" alt="Ảnh thời trang với hoa hồng" loading="lazy">
+      <img src="/images/highland-6.png" alt="Ảnh beauty" loading="lazy">
+      <img src="/images/photo-1.png" alt="Ảnh sản phẩm nước hoa" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="band" id="ky-nang">
+  <div class="wrap">
+    <h2>Kỹ năng</h2>
+    <div class="skills">
+      <div><h3>Vận hành kênh</h3><p>Triển khai nội dung kênh, lịch đăng, theo dõi lượt xem.</p></div>
+      <div><h3>Content</h3><p>Kịch bản video ngắn, bài PR chuẩn SEO, nghiên cứu khán giả và đối thủ.</p></div>
+      <div><h3>Lên kế hoạch</h3><p>Đề xuất chiến dịch, lịch đăng bài, đưa tin sự kiện.</p></div>
+      <div><h3>Làm việc với khách</h3><p>Duyệt nội dung, nhận và xử lý phản hồi của nhãn hàng.</p></div>
+      <div><h3>Sản xuất video</h3><p>Quay, dựng, motion graphics, hậu kỳ có ứng dụng AI.</p></div>
+    </div>
+    <div class="two">
+      <div>
+        <h3>Công cụ</h3>
+        <div class="chips"><span>Premiere Pro</span><span>CapCut</span><span>Photoshop</span><span>Canva</span><span>Remotion</span><span>OBS Studio</span><span>Notion</span><span>Google Docs, Sheets</span></div>
+      </div>
+      <div class="edu">
+        <h3>Học vấn và chứng chỉ</h3>
+        <p><b>Cử nhân Quan hệ công chúng</b>, Đại học Văn Lang, 2022 – 2026. GPA 3,53/4,0, Học bổng Tài năng 50% toàn khoá.</p>
+        <p>Google: Foundations of Project Management</p>
+        <p>Tiếng Anh VSTEP B2 (2024)</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="lien-he">
+  <svg class="deco planet" viewBox="0 0 220 200" aria-hidden="true"><use href="#i-planet"/></svg>
+  <svg class="deco spark s1" aria-hidden="true"><use href="#i-spark"/></svg>
+  <svg class="deco spark m s2" aria-hidden="true"><use href="#i-spark"/></svg>
+  <div class="wrap">
+    <h2>Cần người làm video và nội dung? Nói chuyện với tôi.</h2>
+    <div class="rows">
+      <div><a href="mailto:tinnghia.work@gmail.com">tinnghia.work@gmail.com</a><button class="copy" data-copy="tinnghia.work@gmail.com">Sao chép</button></div>
+      <div><a href="tel:0964317356">0964 317 356</a><button class="copy" data-copy="0964317356">Sao chép</button></div>
+      <div>TP. Hồ Chí Minh</div>
+    </div>
+    <div class="cta"><a class="btn fill" href="/Luu-Tin-Nghia-CV.pdf" target="_blank" rel="noopener">Xem CV (PDF)</a></div>
+  </div>
+</section>
+<footer><div class="wrap">© 2026 Lưu Tín Nghĩa</div></footer>
+
+<div class="player" id="player" role="dialog" aria-modal="true" aria-label="Xem video">
+  <button class="x" id="close" aria-label="Đóng">×</button>
+  <div class="box"><video id="vid" controls playsinline></video><p id="cap"></p></div>
+</div>
+
+<script>
+{
+const V='/images/singo/',P='/images/singo/';
+const groups=[
+ {t:'Video giáo dục cho người bán TikTok Shop',n:'Kênh @singo.vn. Tôi viết kịch bản, quay, dựng và làm khung hình theo nhận diện đỏ và trắng ngà của SINGO, khung dọc 9:16.',stat:'Video cao nhất đạt <b>104.000</b> lượt xem, nhiều video khác đạt 14.000 – 20.000 lượt xem.',show:4,r:[
+  ['singo-edu-tsp-3','Kháng nghị được duyệt'],['singo-edu-ads-2','Tiên phong chạy Ads'],['singo-edu-tich-xanh','Cập nhật tích xanh'],['singo-edu-quynh-shopee-live','Demo sản phẩm khi live'],
+  ['singo-edu-tsp-14','Cẩm nang người bán'],['singo-edu-ads-kb10','Xử lý lỗi Ads'],['singo-edu-ads-7','Chỉ số shop hiện tại'],['singo-edu-anh-hoa','Chạy Ads thủ công'],['singo-edu-shopee-live-kenh','Tham quan phòng live'],['singo-edu-tsp-04','Mẹo chiến dịch sản phẩm'],['singo-edu-tsp-6','Thấu hiểu người bán']]},
+ {t:'Video thương mại cho nhãn hàng',n:'Giày, dép trẻ em, nước sốt, đồ gia dụng, thực phẩm, mỹ phẩm, thời trang. Mỗi video đặt sản phẩm vào khung hình và giữ một điểm bán hàng rõ ràng.',show:4,r:[
+  ['singo-drive-tom-yum','Sốt Tom Yum'],['singo-client-kody','Đồ ngủ lụa KODY'],['singo-client-taki','Kem nền giữ 8 tiếng'],['singo-drive-mario','Dép tập đi cho bé'],
+  ['singo-client-le-tuoi','Serum No1'],['singo-drive-gao','Mẫu giày hot 2026'],['singo-client-thuan-chay','Thức uống buổi sáng'],['singo-client-an-nhien','Ngũ cốc lúa mạch'],['singo-drive-hobby','Bình xịt trang trí nhà'],['singo-drive-nam-xanh','Nam Xanh'],['singo-drive-sandani','Quy trình đóng gói'],['singo-reel-tong-hop','Lẩu gà H’Mông'],['singo-reel-xoi-cua','Xôi cua'],['singo-reel-xoi-bo-cau','Xôi bồ câu'],['singo-reel-cap-sac','Sạc 60% trong 30 phút'],['singo-reel-caselove','Ốp điện thoại hình gấu'],['singo-reel-butterfly','Glamorous Butterfly']]},
+ {t:'Nội dung cho ứng dụng ShopCare',n:'Quay cùng creator Thanh T tại phòng live của SINGO. Ứng dụng xuất hiện tự nhiên, khoảng một phần năm thời lượng, không quảng cáo trực tiếp; lời kêu gọi hành động nằm ở phần bình luận.',stat:'Video cao nhất đạt <b>341.000</b> lượt xem, nhiều video khác đạt 15.000 – 31.000 lượt xem.',show:4,r:[
+  ['shopcare-hoa-hong','Câu chuyện 100 triệu doanh thu'],['shopcare-thanh-t','Hỏi đáp trên live'],['shopcare-fix','Tự làm một mình'],['shopcare-live-thuan-tien','Mua một chạm'],
+  ['shopcare-kiem-tiet-kiem','Kiếm thêm hay tiết kiệm?'],['shopcare-auto-ghim','Tự ghim sản phẩm khi live'],['shopcare-autoghim-fixx','Ghim đúng sản phẩm'],['shopcare-autoghim-2','Hướng dẫn tự ghim'],['shopcare-chi-tu','Mẹo vận hành cho người bán']]}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const card=([f,l],cls='')=>`<button class="reel ${cls}" data-v="${esc(f)}" data-l="${esc(l)}"><img src="${P}${esc(f)}.jpg" alt="" loading="lazy"><b></b><span>${esc(l)}</span></button>`;
+document.getElementById('groups').innerHTML=groups.map((g,i)=>`<div class="group" id="g${i}"><header><div><h3>${esc(g.t)}</h3><p>${esc(g.n)}</p>${g.stat?`<p class="gstat">${g.stat}</p>`:''}</div></header><div class="grid">${g.r.map((r,j)=>card(r,j>=g.show?'more':'')).join('')}</div>${g.r.length>g.show?`<button class="btn toggle" data-g="g${i}">Xem thêm ${g.r.length-g.show} video</button>`:''}</div>`).join('');
+
+const pl=document.getElementById('player'),vid=document.getElementById('vid'),cap=document.getElementById('cap');
+let last=null;
+function open(b){last=b;vid.src=V+b.dataset.v+'.mp4';cap.textContent=b.dataset.l;pl.classList.add('on');document.body.style.overflow='hidden';vid.play().catch(()=>{});document.getElementById('close').focus()}
+function shut(){vid.pause();vid.removeAttribute('src');vid.load();pl.classList.remove('on');document.body.style.overflow='';if(last)last.focus()}
+document.addEventListener('click',e=>{
+  const r=e.target.closest('.reel');if(r){open(r);return}
+  const t=e.target.closest('.toggle');if(t){const g=document.getElementById(t.dataset.g);const on=g.classList.toggle('open');const n=g.querySelectorAll('.more').length;t.textContent=on?'Thu gọn':'Xem thêm '+n+' video';return}
+  const c=e.target.closest('.copy');if(c){navigator.clipboard.writeText(c.dataset.copy).then(()=>{c.textContent='Đã chép'},()=>{c.textContent='Hãy chép thủ công'});return}
+  if(e.target===pl||e.target.id==='close')shut();
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&pl.classList.contains('on'))shut()});
+}
+</script>
+</body>
 </html>
