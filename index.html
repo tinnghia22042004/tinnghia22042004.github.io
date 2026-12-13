@@ -228,6 +228,8 @@ footer .wrap{border-top:1px dashed rgba(144,228,228,.25);padding-top:20px}
 .portrait img{width:100%;height:100%;object-fit:cover}
 @media(max-width:860px){.cwrap{grid-template-columns:minmax(0,1fr);gap:36px}.portrait{max-width:220px;margin:0 0 0 8px}}
 .player img.big{max-width:min(92vw,1100px);max-height:86vh;border-radius:16px;border:1px solid var(--line);display:none}
+.player.wide .box{aspect-ratio:16/9;height:auto;width:min(92vw,1100px)}
+.shots .reel{aspect-ratio:4/3;border-radius:10px}.shots .reel span{font-size:11.5px;padding:22px 7px 6px}.shots .reel b{width:26px;height:26px;top:6px;right:6px}.shots .reel b::after{border-left-width:8px;border-top-width:5px;border-bottom-width:5px;margin-left:2px}
 .player.pic .box{display:none}.player.pic img.big{display:block}
 .player .pcap{position:absolute;left:0;right:0;bottom:16px;text-align:center;color:#fff;font-size:14px;display:none}
 .player.pic .pcap{display:block}
@@ -489,6 +491,7 @@ footer .hearts{display:flex;gap:6px;margin-right:auto}
         <div class="stills">
           <figure><img width="480" height="720" decoding="async" src="/images/ceo.jpg" alt="CEO Phan Thành Chí thuyết trình" loading="lazy"><figcaption>CEO Phan Thành Chí trình bày tại buổi giới thiệu</figcaption></figure>
           <figure><img width="900" height="1600" decoding="async" src="/images/ceo-tiktok.jpg" alt="Kênh TikTok của CEO" loading="lazy"><figcaption>Kênh TikTok của CEO</figcaption></figure>
+          <figure><button class="reel" data-src="/images/video/phan-thanh-ceo.mp4" data-l="Lưu ý khi chọn vật liệu nội thất"><img width="540" height="960" decoding="async" src="/images/video/phan-thanh-ceo.jpg" alt="" loading="lazy"><b></b><span>Lưu ý khi chọn vật liệu nội thất</span></button><figcaption>Một video TikTok tôi quay, dựng cho kênh CEO</figcaption></figure>
         </div>
       </div>
     </article>
@@ -527,7 +530,7 @@ footer .hearts{display:flex;gap:6px;margin-right:auto}
             <li>Lo hậu cần tại chỗ trong ngày thi.</li>
             <li>Đạt giải Đội tiềm năng; 600+ lượt tương tác, 15.000 lượt xem.</li>
           </ul>
-          <div class="shots"><button class="shot" data-img="/images/new-normal-poster.jpg" data-l="Poster chiến dịch New Normal"><img width="415" height="560" decoding="async" src="/images/new-normal-poster.jpg" alt="Poster chiến dịch New Normal" loading="lazy"></button><button class="shot" data-img="/images/new-normal-group.jpg" data-l="Bộ ảnh sản phẩm New Normal"><img width="640" height="432" decoding="async" src="/images/new-normal-group.jpg" alt="Bộ ảnh sản phẩm New Normal" loading="lazy"></button></div>
+          <div class="shots"><button class="shot" data-img="/images/new-normal-poster.jpg" data-l="Poster chiến dịch New Normal"><img width="415" height="560" decoding="async" src="/images/new-normal-poster.jpg" alt="Poster chiến dịch New Normal" loading="lazy"></button><button class="shot" data-img="/images/new-normal-group.jpg" data-l="Bộ ảnh sản phẩm New Normal"><img width="640" height="432" decoding="async" src="/images/new-normal-group.jpg" alt="Bộ ảnh sản phẩm New Normal" loading="lazy"></button><button class="reel wide" data-src="/images/video/new-normal.mp4" data-l="Video dự thi #newnormal"><img width="960" height="540" decoding="async" src="/images/video/new-normal.jpg" alt="" loading="lazy"><b></b><span>Video dự thi #newnormal</span></button></div>
         </div>
       </div>
       <div class="ev">
@@ -541,7 +544,7 @@ footer .hearts{display:flex;gap:6px;margin-right:auto}
             <li><b class="yr">2021</b><span><b>Nhiếp ảnh.</b> Mùa trại có sự góp mặt của HIEUTHUHAI và GERDNANG.</span></li>
             <li><b class="yr">2019 – 2020</b><span><b>Nhiếp ảnh</b> cho hai mùa trại.</span></li>
           </ul>
-          <div class="shots"><button class="shot" data-img="/images/event.jpg" data-l="Đội kỹ thuật Khắc Xuân điều phối âm thanh, ánh sáng"><img width="640" height="480" decoding="async" src="/images/event.jpg" alt="Đội kỹ thuật Khắc Xuân điều phối âm thanh, ánh sáng" loading="lazy"></button></div>
+          <div class="shots"><button class="shot" data-img="/images/event.jpg" data-l="Đội kỹ thuật Khắc Xuân điều phối âm thanh, ánh sáng"><img width="640" height="480" decoding="async" src="/images/event.jpg" alt="Đội kỹ thuật Khắc Xuân điều phối âm thanh, ánh sáng" loading="lazy"></button><button class="reel wide" data-src="/images/video/khac-xuan-recap.mp4" data-l="Recap Khắc Xuân 2023"><img width="960" height="540" decoding="async" src="/images/video/khac-xuan-recap.jpg" alt="" loading="lazy"><b></b><span>Recap Khắc Xuân 2023</span></button><button class="reel wide" data-src="/images/video/khac-xuan-vlog.mp4" data-l="Vlog Khắc Xuân"><img width="960" height="540" decoding="async" src="/images/video/khac-xuan-vlog.jpg" alt="" loading="lazy"><b></b><span>Vlog Khắc Xuân</span></button></div>
           <div class="lnks"><a class="lnk" href="https://www.facebook.com/share/v/19HamRkHuw/" target="_blank" rel="noopener">Xem video 1 trên Facebook ↗</a><a class="lnk" href="https://www.facebook.com/share/v/1Ac2DS3fYK/" target="_blank" rel="noopener">Xem video 2 trên Facebook ↗</a><a class="lnk" href="https://www.facebook.com/TraiXuanNguyenHuuCau" target="_blank" rel="noopener">Trang chính thức (10K người theo dõi) ↗</a></div>
         </div>
       </div>
@@ -636,10 +639,10 @@ const V='/images/singo/',P='/images/singo/';
 const groups=[
  {t:'Video giáo dục cho người bán TikTok Shop',n:'Kênh @singo.vn. Tôi viết kịch bản, quay, dựng và làm khung hình theo nhận diện đỏ và trắng ngà của SINGO, khung dọc 9:16.',stat:'Video cao nhất đạt <b>104.000</b> lượt xem, nhiều video khác đạt 14.000 – 20.000 lượt xem.',show:4,r:[
   ['singo-edu-tsp-3','Kháng nghị được duyệt'],['singo-edu-ads-2','Tiên phong chạy Ads'],['singo-edu-tich-xanh','Cập nhật tích xanh'],['singo-edu-quynh-shopee-live','Demo sản phẩm khi live'],
-  ['singo-edu-tsp-14','Cẩm nang người bán'],['singo-edu-ads-kb10','Xử lý lỗi Ads'],['singo-edu-ads-7','Chỉ số shop hiện tại'],['singo-edu-anh-hoa','Chạy Ads thủ công'],['singo-edu-shopee-live-kenh','Tham quan phòng live'],['singo-edu-tsp-04','Mẹo chiến dịch sản phẩm'],['singo-edu-tsp-6','Thấu hiểu người bán']]},
+  ['singo-edu-tsp-14','Cẩm nang người bán'],['singo-edu-ads-kb10','Xử lý lỗi Ads'],['singo-edu-ads-7','Chỉ số shop hiện tại'],['singo-edu-anh-hoa','Chạy Ads thủ công'],['singo-edu-shopee-live-kenh','Tham quan phòng live'],['singo-edu-tsp-04','Mẹo chiến dịch sản phẩm'],['singo-edu-tsp-6','Thấu hiểu người bán'],['singo-edu-tsp-10','Xác minh doanh nghiệp (VBA)'],['singo-edu-group-deal','Ưu đãi nhóm trong LIVE']]},
  {t:'Video thương mại cho nhãn hàng',n:'Giày, dép trẻ em, nước sốt, đồ gia dụng, thực phẩm, mỹ phẩm, thời trang. Mỗi video đặt sản phẩm vào khung hình và giữ một điểm bán hàng rõ ràng.',show:4,r:[
   ['singo-drive-tom-yum','Sốt Tom Yum'],['singo-client-kody','Đồ ngủ lụa KODY'],['singo-client-taki','Kem nền giữ 8 tiếng'],['singo-drive-mario','Dép tập đi cho bé'],
-  ['singo-client-le-tuoi','Serum No1'],['singo-drive-gao','Mẫu giày hot 2026'],['singo-client-thuan-chay','Thức uống buổi sáng'],['singo-client-an-nhien','Ngũ cốc lúa mạch'],['singo-drive-hobby','Bình xịt trang trí nhà'],['singo-drive-nam-xanh','Nam Xanh'],['singo-drive-sandani','Quy trình đóng gói'],['singo-reel-tong-hop','Lẩu gà H’Mông'],['singo-reel-xoi-cua','Xôi cua'],['singo-reel-xoi-bo-cau','Xôi bồ câu'],['singo-reel-cap-sac','Sạc 60% trong 30 phút'],['singo-reel-caselove','Ốp điện thoại hình gấu'],['singo-reel-butterfly','Glamorous Butterfly']]},
+  ['singo-client-le-tuoi','Serum No1'],['singo-drive-gao','Mẫu giày hot 2026'],['singo-client-thuan-chay','Thức uống buổi sáng'],['singo-client-robusta-arabica','Robusta hay Arabica?'],['singo-client-ot-rim','Ớt rim Xứ Nắng'],['singo-client-kho-chay','Khô chay lá chanh'],['singo-client-an-nhien','Ngũ cốc lúa mạch'],['singo-drive-hobby','Bình xịt trang trí nhà'],['singo-drive-nam-xanh','Nam Xanh'],['singo-drive-sandani','Quy trình đóng gói'],['singo-reel-tong-hop','Lẩu gà H’Mông'],['singo-reel-xoi-cua','Xôi cua'],['singo-reel-xoi-bo-cau','Xôi bồ câu'],['singo-reel-cap-sac','Sạc 60% trong 30 phút'],['singo-reel-caselove','Ốp điện thoại hình gấu'],['singo-reel-butterfly','Glamorous Butterfly']]},
  {t:'Nội dung cho ứng dụng ShopCare',n:'Quay cùng creator Thanh T tại phòng live của SINGO. Ứng dụng xuất hiện tự nhiên, khoảng một phần năm thời lượng, không quảng cáo trực tiếp; lời kêu gọi hành động nằm ở phần bình luận.',stat:'Video cao nhất đạt <b>341.000</b> lượt xem, nhiều video khác đạt 15.000 – 31.000 lượt xem.',show:4,r:[
   ['shopcare-hoa-hong','Câu chuyện 100 triệu doanh thu'],['shopcare-thanh-t','Hỏi đáp trên live'],['shopcare-fix','Tự làm một mình'],['shopcare-live-thuan-tien','Mua một chạm'],
   ['shopcare-kiem-tiet-kiem','Kiếm thêm hay tiết kiệm?'],['shopcare-auto-ghim','Tự ghim sản phẩm khi live'],['shopcare-autoghim-fixx','Ghim đúng sản phẩm'],['shopcare-autoghim-2','Hướng dẫn tự ghim'],['shopcare-chi-tu','Mẹo vận hành cho người bán']]}
@@ -653,10 +656,10 @@ let last=null;
 let set=[],idx=0;
 function setOf(b){const c=b.closest('.grid,.shots');set=c?[...c.querySelectorAll('.reel,.shot')]:[b];idx=set.indexOf(b);document.getElementById('prev').hidden=document.getElementById('next').hidden=set.length<2}
 function go(d){if(set.length<2)return;idx=(idx+d+set.length)%set.length;const b=set[idx];if(b.classList.contains('reel')){vid.pause();open(b,true)}else pic(b,true)}
-function open(b,keep){if(!keep){setOf(b);last=b}vid.src=V+b.dataset.v+'.mp4';cap.textContent=b.dataset.l;pl.classList.add('on');document.body.style.overflow='hidden';vid.play().catch(()=>{});document.getElementById('close').focus()}
+function open(b,keep){if(!keep){setOf(b);last=b}vid.src=b.dataset.src||V+b.dataset.v+'.mp4';pl.classList.toggle('wide',b.classList.contains('wide'));cap.textContent=b.dataset.l;pl.classList.add('on');document.body.style.overflow='hidden';vid.play().catch(()=>{});document.getElementById('close').focus()}
 const big=document.getElementById('big'),pcap=document.getElementById('pcap');
 function pic(b,keep){if(!keep){setOf(b);last=b}big.src=b.dataset.img;big.alt=b.dataset.l;pcap.textContent=b.dataset.l;pl.classList.add('on','pic');document.body.style.overflow='hidden';document.getElementById('close').focus()}
-function shut(){vid.pause();vid.removeAttribute('src');vid.load();big.removeAttribute('src');pl.classList.remove('on','pic');document.body.style.overflow='';if(last)last.focus()}
+function shut(){vid.pause();vid.removeAttribute('src');vid.load();big.removeAttribute('src');pl.classList.remove('on','pic','wide');document.body.style.overflow='';if(last)last.focus()}
 document.addEventListener('click',e=>{
   const r=e.target.closest('.reel');if(r){open(r);return}
   const sh=e.target.closest('.shot');if(sh){pic(sh);return}
