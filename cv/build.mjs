@@ -55,7 +55,7 @@ const T = {
       { org: 'Trại Xuân THPT Nguyễn Hữu Cầu', role: 'Phó ban Audiovisual (Khắc Xuân 2023) · Nhiếp ảnh 2019 – 2021', sub: 'Hội trại truyền thống hằng năm, 3 – 4 tháng chuẩn bị mỗi mùa', time: '2019 – 2023', items: [
         '**Khắc Xuân 2023:** điều phối ánh sáng, hình ảnh và âm thanh; lập kịch bản kỹ thuật; quản lý team 10 người.',
         'Thiết kế 2 visual nghệ sĩ, trong đó có visual cho ca sĩ Yuno BigBoi.',
-        '**Nhiếp ảnh 2019 – 2021;** mùa 2021 có sự góp mặt của HIEUTHUHAI và GERDNANG.' ] },
+        '**Nhiếp ảnh Về Nhà (2019 – 2020), 18 độ Xuân (2021);** mùa 2021 có HIEUTHUHAI và GERDNANG.' ] },
     ],
   },
   en: {
@@ -95,7 +95,7 @@ const T = {
       { org: 'Nguyễn Hữu Cầu High School Spring Camp', role: 'Vice Head of Audiovisual (2023) · Photographer (2019 – 2021)', sub: 'Annual camp, 3 – 4 months of preparation each year', time: '2019 – 2023', items: [
         '**Khắc Xuân 2023:** coordinated lighting, visuals and sound; wrote the technical run of show; led a team of 10.',
         'Designed 2 artist visuals, including one for singer Yuno BigBoi.',
-        '**Photographer 2019 – 2021;** the 2021 camp featured HIEUTHUHAI and GERDNANG.' ] },
+        '**Photographer for Về Nhà (2019 – 2020) and 18 độ Xuân (2021);** 2021 featured HIEUTHUHAI and GERDNANG.' ] },
     ],
   },
 }
