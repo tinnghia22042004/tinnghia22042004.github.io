@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;800&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;800&display=swap"></noscript>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap&text=HI!EXPTOPLAY%E2%96%B2%E2%96%B6%2B0123456789%25" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap&text=HI!EXPTOPLAY%E2%96%B2%E2%96%B6%2B0123456789%25"></noscript>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap&text=HI!EXPTOPLAY%E2%96%B2%E2%96%B6%E2%97%80%2B0123456789%25" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap&text=HI!EXPTOPLAY%E2%96%B2%E2%96%B6%E2%97%80%2B0123456789%25"></noscript>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Lưu Tín Nghĩa","jobTitle":"Content Creator, Social Media & Video","url":"https://tinnghia22042004.github.io/","email":"mailto:tinnghia.work@gmail.com","address":{"@type":"PostalAddress","addressLocality":"TP. Hồ Chí Minh","addressCountry":"VN"},"alumniOf":"Đại học Văn Lang"}</script>
 <style>
 /* Bảng màu lấy từ portfolio Canva cũ: nền đen, xanh bạc hà, hồng đậm, vàng, xanh lam */
@@ -285,6 +285,11 @@ footer .hearts{display:flex;gap:6px;margin-right:auto}
 .player .box{position:relative;height:min(86vh,820px);aspect-ratio:9/16;max-width:100%}
 .player video{width:100%;height:100%;border-radius:16px;background:#000;object-fit:contain;border:1px solid var(--line)}
 .player p{position:absolute;left:0;right:0;bottom:-30px;text-align:center;color:#fff;font-size:14px}
+.player .nav{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:48px;height:48px;border:0;background:var(--mint);color:var(--dark);font:14px/1 'Press Start 2P',monospace;cursor:pointer;box-shadow:0 4px 0 #3f9d9d}
+.player .nav:active{transform:translateY(calc(-50% + 3px));box-shadow:0 1px 0 #3f9d9d}
+.player .prev{left:14px}.player .next{right:14px}
+.player .nav[hidden]{display:none}
+@media(max-width:600px){.player .nav{top:auto;bottom:14px;transform:none;width:44px;height:44px}.player .nav:active{transform:translateY(3px)}.player .box{height:min(78vh,820px)}}
 .player .x{position:absolute;top:14px;right:14px;width:46px;height:46px;border-radius:50%;border:0;background:var(--mint);color:var(--dark);font-size:24px;cursor:pointer}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reel img{transition:none}body::after,.spark{animation:none}}
 </style>
@@ -611,6 +616,7 @@ footer .hearts{display:flex;gap:6px;margin-right:auto}
 
 <div class="player" id="player" role="dialog" aria-modal="true" aria-label="Xem video hoặc ảnh">
   <button class="x" id="close" aria-label="Đóng">×</button>
+  <button class="nav prev" id="prev" aria-label="Trước">◀</button><button class="nav next" id="next" aria-label="Tiếp theo">▶</button>
   <div class="box"><video id="vid" controls playsinline></video><p id="cap"></p></div>
   <img class="big" id="big" alt=""><p class="pcap" id="pcap"></p>
 </div>
@@ -635,18 +641,22 @@ document.getElementById('groups').innerHTML=groups.map((g,i)=>`<div class="group
 
 const pl=document.getElementById('player'),vid=document.getElementById('vid'),cap=document.getElementById('cap');
 let last=null;
-function open(b){last=b;vid.src=V+b.dataset.v+'.mp4';cap.textContent=b.dataset.l;pl.classList.add('on');document.body.style.overflow='hidden';vid.play().catch(()=>{});document.getElementById('close').focus()}
+let set=[],idx=0;
+function setOf(b){const c=b.closest('.grid,.shots');set=c?[...c.querySelectorAll('.reel,.shot')]:[b];idx=set.indexOf(b);document.getElementById('prev').hidden=document.getElementById('next').hidden=set.length<2}
+function go(d){if(set.length<2)return;idx=(idx+d+set.length)%set.length;const b=set[idx];if(b.classList.contains('reel')){vid.pause();open(b,true)}else pic(b,true)}
+function open(b,keep){if(!keep){setOf(b);last=b}vid.src=V+b.dataset.v+'.mp4';cap.textContent=b.dataset.l;pl.classList.add('on');document.body.style.overflow='hidden';vid.play().catch(()=>{});document.getElementById('close').focus()}
 const big=document.getElementById('big'),pcap=document.getElementById('pcap');
-function pic(b){last=b;big.src=b.dataset.img;big.alt=b.dataset.l;pcap.textContent=b.dataset.l;pl.classList.add('on','pic');document.body.style.overflow='hidden';document.getElementById('close').focus()}
+function pic(b,keep){if(!keep){setOf(b);last=b}big.src=b.dataset.img;big.alt=b.dataset.l;pcap.textContent=b.dataset.l;pl.classList.add('on','pic');document.body.style.overflow='hidden';document.getElementById('close').focus()}
 function shut(){vid.pause();vid.removeAttribute('src');vid.load();big.removeAttribute('src');pl.classList.remove('on','pic');document.body.style.overflow='';if(last)last.focus()}
 document.addEventListener('click',e=>{
   const r=e.target.closest('.reel');if(r){open(r);return}
   const sh=e.target.closest('.shot');if(sh){pic(sh);return}
   const t=e.target.closest('.toggle');if(t){const g=document.getElementById(t.dataset.g);const on=g.classList.toggle('open');t.setAttribute('aria-expanded',on);const n=g.querySelectorAll('.more').length;t.textContent=on?'Thu gọn':'Xem thêm '+n+' video';return}
   const c=e.target.closest('.copy');if(c){navigator.clipboard.writeText(c.dataset.copy).then(()=>{c.textContent='Đã chép'},()=>{c.textContent='Hãy chép thủ công'});return}
+  if(e.target.id==='prev'){go(-1);return}if(e.target.id==='next'){go(1);return}
   if(e.target===pl||e.target.id==='close'||e.target.id==='big')shut();
 });
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&pl.classList.contains('on'))shut()});
+document.addEventListener('keydown',e=>{if(!pl.classList.contains('on'))return;if(e.key==='Escape')shut();else if(e.key==='ArrowRight')go(1);else if(e.key==='ArrowLeft')go(-1)});
 pl.addEventListener('keydown',e=>{if(e.key!=='Tab')return;const f=[...pl.querySelectorAll('button,video[src],img.big[src]')].filter(x=>x.offsetParent!==null);if(!f.length)return;const a=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement===a){z.focus();e.preventDefault()}else if(!e.shiftKey&&document.activeElement===z){a.focus();e.preventDefault()}});
 document.querySelectorAll('.toggle').forEach(t=>t.setAttribute('aria-expanded','false'));
 const xb=document.getElementById('xpbar'),xn=document.getElementById('xpnum');let tick=false;
