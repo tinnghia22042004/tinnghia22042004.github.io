@@ -52,9 +52,10 @@ const T = {
       { org: 'Khúc Hát Bình Minh', role: 'Phó ban Sản xuất', time: '06 – 09/2024', items: [
         'Hậu kỳ khoảng 200 ảnh và sản xuất 10+ video cho toàn bộ chương trình.',
         'Ghi hình tại Đầm Sen (04/08/2024): chương trình Đi bộ đồng hành vì nạn nhân chất độc da cam/dioxin.' ] },
-      { org: 'Khắc Xuân', role: 'Phó ban Truyền thông', sub: 'Hội trại truyền thống · THPT Nguyễn Hữu Cầu', time: '10/2022 – 02/2023', items: [
-        'Điều phối ánh sáng, hình ảnh và âm thanh; lập kịch bản kỹ thuật.',
-        'Thiết kế 2 visual nghệ sĩ; quản lý team 10 người.' ] },
+      { org: 'Trại Xuân THPT Nguyễn Hữu Cầu', role: 'Phó ban Audiovisual (Khắc Xuân 2023) · Nhiếp ảnh 2019 – 2021', sub: 'Hội trại truyền thống hằng năm, 3 – 4 tháng chuẩn bị mỗi mùa', time: '2019 – 2023', items: [
+        '**Khắc Xuân 2023:** điều phối ánh sáng, hình ảnh và âm thanh; lập kịch bản kỹ thuật; quản lý team 10 người.',
+        'Thiết kế 2 visual nghệ sĩ, trong đó có visual cho ca sĩ Yuno BigBoi.',
+        '**Nhiếp ảnh 2019 – 2021;** mùa 2021 có sự góp mặt của HIEUTHUHAI và GERDnang.' ] },
     ],
   },
   en: {
@@ -78,11 +79,11 @@ const T = {
         '**Video & AI production:** filmed and edited 130+ short-form videos (TikTok, Shopee) for 15+ brands; integrated AI post-production into 12+ commercial videos.',
         '**Channel operations:** spearheaded content for the SINGO & ShopCare channels; top videos reached 104K (SINGO) and 341K (ShopCare) views.',
         '**Scripting & SEO PR:** authored 240+ video/social scripts and 49 SEO PR articles supporting brand verification for corporate clients.',
-        '**Coordination & design:** managed production timelines and client approvals on Notion; designed key visuals and supported technical setup for 12.12 Mega Live.',
+        '**Coordination & design:** managed timelines and client approvals on Notion; designed key visuals and supported the tech setup for 12.12 Mega Live.',
       ] },
-      { org: 'Phan Thành Design & Construction Consulting Co., Ltd.', role: 'Personal Branding Intern', time: 'May – Jul 2025', items: [
+      { org: 'Phan Thành Design & Construction Consulting', role: 'Personal Branding Intern', time: 'May – Jul 2025', items: [
         'Researched audiences and drafted a personal branding proposal for the CEO.',
-        'Built BNI presentation slides; made 10+ TikToks reaching 15,000+ views in 1 month.',
+        'Built BNI slides; made 10+ TikToks reaching 15,000+ views in 1 month.',
       ] },
     ],
     edu: { org: 'Van Lang University', time: '2022 – 2026', lines: ['Bachelor of Public Relations', 'GPA 3.53/4.0 · 50% Talent Scholarship (full program)'],
@@ -90,10 +91,11 @@ const T = {
     extra: [
       { org: 'Khúc Hát Bình Minh', role: 'Vice Head of Production', time: 'Jun – Sep 2024', items: [
         'Edited about 200 photos and produced 10+ videos throughout the programme.',
-        'Filmed the walk at Đầm Sen Park (4 Aug 2024) for Agent Orange/Dioxin victims.' ] },
-      { org: 'Khắc Xuân', role: 'Vice Head of Media', sub: 'Traditional camp · Nguyễn Hữu Cầu High School', time: 'Oct 2022 – Feb 2023', items: [
-        'Coordinated lighting, visuals and sound; wrote the technical run of show.',
-        'Created 2 artist visuals; delegated tasks to a team of 10.' ] },
+        'Filmed the Đầm Sen walk (4 Aug 2024) for Agent Orange/Dioxin victims.' ] },
+      { org: 'Nguyễn Hữu Cầu High School Spring Camp', role: 'Vice Head of Audiovisual (2023) · Photographer (2019 – 2021)', sub: 'Annual camp, 3 – 4 months of preparation each year', time: '2019 – 2023', items: [
+        '**Khắc Xuân 2023:** coordinated lighting, visuals and sound; wrote the technical run of show; led a team of 10.',
+        'Designed 2 artist visuals, including one for singer Yuno BigBoi.',
+        '**Photographer 2019 – 2021;** the 2021 camp featured HIEUTHUHAI and GERDnang.' ] },
     ],
   },
 }
@@ -122,7 +124,7 @@ body::after{bottom:0;height:9mm;transform:scaleX(-1)}
 .px{display:inline-block;shape-rendering:crispEdges;vertical-align:middle}
 .page{display:grid;grid-template-columns:62mm 1fr;height:296mm;overflow:hidden}
 aside{padding:12mm 6mm 10mm 10mm;display:flex;flex-direction:column;gap:6.4mm;border-right:1px dashed rgba(144,228,228,.25);background:rgba(11,13,38,.55)}
-main{padding:12mm 11mm 9mm 8mm;display:flex;flex-direction:column;gap:5.6mm;position:relative}
+main{padding:12mm 11mm 9mm 8mm;display:flex;flex-direction:column;gap:5mm;position:relative}
 .photo{position:relative;width:44mm;margin-left:1mm}
 .photo .frame{width:44mm;height:52mm;border-radius:5mm;overflow:hidden;border:.6mm solid var(--mint);box-shadow:0 0 0 1.6mm rgba(144,228,228,.13)}
 .photo img{width:100%;height:100%;object-fit:cover;object-position:60% 40%}
@@ -157,7 +159,7 @@ h1 em{font-style:normal;color:var(--mint)}
 .stats strong{display:block;font-size:15pt;line-height:1;color:var(--mint);font-weight:800}
 .stats span{display:block;font-size:7.8pt;color:var(--mute);margin-top:1mm;line-height:1.25}
 .stats .coin{position:absolute;right:1.8mm;top:1.8mm;width:3.4mm;height:3.4mm}
-.job{margin-bottom:3.4mm}
+.job{margin-bottom:3mm}
 .job:last-child{margin-bottom:0}
 .jh{display:flex;justify-content:space-between;align-items:baseline;gap:3mm}
 .jh b{font-size:10.4pt;color:#fff}
@@ -165,7 +167,7 @@ h1 em{font-style:normal;color:var(--mint)}
 .jr{color:var(--pink);font-weight:600;font-size:9.2pt;margin-top:.3mm}
 .js{color:var(--mute);font-size:8pt}
 ul{list-style:none;margin-top:1.2mm}
-li{position:relative;padding-left:4mm;margin-bottom:1.2mm;color:#dde0f2;font-size:9.25pt}
+li{position:relative;padding-left:4mm;margin-bottom:1mm;color:#dde0f2;font-size:9.15pt;line-height:1.4}
 li::before{content:"";position:absolute;left:0;top:1.9mm;width:1.6mm;height:1.6mm;background:var(--mint)}
 li b{color:#fff}
 .edu{display:grid;grid-template-columns:1.15fr 1fr;gap:4mm}
@@ -220,8 +222,14 @@ for (const t of Object.values(T)) {
   await page.setContent(html, { waitUntil: 'networkidle' })
   await page.evaluate(() => document.fonts.ready)
   const over = await page.evaluate(() => {
-    const m = document.querySelector('main'), a = document.querySelector('aside')
-    return { main: m.scrollHeight - m.clientHeight, aside: a.scrollHeight - a.clientHeight }
+    // Đo phần tử cuối của mỗi cột so với đáy trang (cột ẩn phần thừa nên scrollHeight không đáng tin).
+    const pageBottom = document.querySelector('.page').getBoundingClientRect().bottom
+    const gap = (col) => {
+      const pad = parseFloat(getComputedStyle(col).paddingBottom)
+      const last = Math.max(...[...col.querySelectorAll('*')].map((e) => e.getBoundingClientRect().bottom))
+      return Math.round(last - (pageBottom - pad))
+    }
+    return { main: gap(document.querySelector('main')), aside: gap(document.querySelector('aside')) }
   })
   if (over.main > 0 || over.aside > 0) { ok = false; console.log(`${t.lang}: tràn trang`, over) }
   await page.pdf({ path: here(`../public/${t.file}`), format: 'A4', printBackground: true, preferCSSPageSize: true })

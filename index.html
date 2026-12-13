@@ -173,6 +173,11 @@ h2.mini::after{display:none}
 .ev .when{font-size:13.5px;color:var(--mute)}
 .ev ul{margin:0;padding-left:20px;font-size:15.5px}
 .ev li::marker{color:var(--pink)}
+.ev .yrs{list-style:none;padding:0;display:grid;gap:10px}
+.ev .yrs li{display:grid;grid-template-columns:118px minmax(0,1fr);gap:12px;align-items:baseline}
+.ev .yrs .yr{white-space:nowrap;font:10px/1.6 'Press Start 2P',monospace;color:var(--sun)}
+.ev .lnks{display:flex;flex-wrap:wrap;gap:6px 18px}
+@media(max-width:600px){.ev .yrs li{grid-template-columns:minmax(0,1fr);gap:2px}}
 .ev a.lnk{font-weight:600;font-size:15px;color:var(--mint)}
 @media(max-width:760px){.events{grid-template-columns:minmax(0,1fr)}}
 
@@ -366,7 +371,7 @@ footer .hearts{display:flex;gap:6px;margin-right:auto}
             <li><b>SINGO Agency</b><span>Media Executive</span><time>09/2025 – 11/2026</time></li>
             <li><b>Phan Thành</b><span>Thực tập sinh Personal Branding</span><time>05 – 07/2025</time></li>
             <li><b>Khúc Hát Bình Minh</b><span>Phó ban Sản xuất</span><time>06 – 09/2024</time></li>
-            <li><b>Khắc Xuân</b><span>Phó ban Truyền thông</span><time>10/2022 – 02/2023</time></li>
+            <li><b>Trại Xuân Nguyễn Hữu Cầu</b><span>Phó ban Audiovisual 2023 · Nhiếp ảnh 2019 – 2021</span><time>2019 – 2023</time></li>
           </ul>
         </div>
         <div>
@@ -526,17 +531,18 @@ footer .hearts{display:flex;gap:6px;margin-right:auto}
         </div>
       </div>
       <div class="ev">
-        <img width="1280" height="720" decoding="async" src="/images/stage.jpg" alt="Đội truyền thông Khắc Xuân" loading="lazy">
+        <img width="1280" height="720" decoding="async" src="/images/stage.jpg" alt="Đội audiovisual Khắc Xuân 2023" loading="lazy">
         <div class="in">
-          <span class="when">Phó ban Truyền thông · 10/2022 – 02/2023</span>
-          <h3>Khắc Xuân · Hội trại truyền thống THPT Nguyễn Hữu Cầu</h3>
-          <ul>
-            <li>Điều phối ánh sáng, màn LED, âm thanh; viết kịch bản kỹ thuật.</li>
-            <li>Kiểm tra và tổng hợp file hình, tiếng để phát trực tiếp trong chương trình.</li>
-            <li>Thiết kế 2 visual nghệ sĩ cho chương trình; quản lý đội 10 người.</li>
+          <span class="when">4 mùa trại · Nhiếp ảnh 2019 – 2021 · Phó ban Audiovisual 2023</span>
+          <h3>Trại Xuân THPT Nguyễn Hữu Cầu</h3>
+          <p>Hội trại xuân truyền thống tổ chức hằng năm, mỗi mùa chuẩn bị 3 – 4 tháng.</p>
+          <ul class="yrs">
+            <li><b class="yr">2023</b><span><b>Khắc Xuân · Phó ban Audiovisual.</b> Điều phối ánh sáng, màn LED, âm thanh; viết kịch bản kỹ thuật; tổng hợp file hình, tiếng để phát trực tiếp; quản lý đội 10 người. Thiết kế 2 visual nghệ sĩ, trong đó có visual cho ca sĩ Yuno BigBoi.</span></li>
+            <li><b class="yr">2021</b><span><b>Nhiếp ảnh.</b> Mùa trại có sự góp mặt của HIEUTHUHAI và GERDnang.</span></li>
+            <li><b class="yr">2019 – 2020</b><span><b>Nhiếp ảnh</b> cho hai mùa trại.</span></li>
           </ul>
           <div class="shots"><button class="shot" data-img="/images/event.jpg" data-l="Đội kỹ thuật Khắc Xuân điều phối âm thanh, ánh sáng"><img width="640" height="480" decoding="async" src="/images/event.jpg" alt="Đội kỹ thuật Khắc Xuân điều phối âm thanh, ánh sáng" loading="lazy"></button></div>
-          <a class="lnk" href="https://www.facebook.com/TraiXuanNguyenHuuCau" target="_blank" rel="noopener">Trang Facebook chính thức (10K người theo dõi) ↗</a>
+          <div class="lnks"><a class="lnk" href="https://www.facebook.com/share/v/19HamRkHuw/" target="_blank" rel="noopener">Xem video 1 trên Facebook ↗</a><a class="lnk" href="https://www.facebook.com/share/v/1Ac2DS3fYK/" target="_blank" rel="noopener">Xem video 2 trên Facebook ↗</a><a class="lnk" href="https://www.facebook.com/TraiXuanNguyenHuuCau" target="_blank" rel="noopener">Trang chính thức (10K người theo dõi) ↗</a></div>
         </div>
       </div>
       <div class="ev">
