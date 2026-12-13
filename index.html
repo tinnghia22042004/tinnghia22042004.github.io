@@ -244,6 +244,9 @@ footer .wrap{border-top:1px dashed rgba(144,228,228,.25);padding-top:20px}
 .photo-wrap{position:relative}
 .buddy{position:absolute;left:-30px;bottom:-26px;z-index:2;display:flex;flex-direction:column;align-items:flex-start}
 .buddy .cat{width:78px;height:60px;animation:hop 1.2s steps(2) infinite}
+.buddy{cursor:pointer}
+.pop{position:absolute;width:18px;height:15px;pointer-events:none;animation:pop 1s steps(8) forwards}
+@keyframes pop{0%{transform:translate(0,0);opacity:1}100%{transform:translate(var(--dx),-90px);opacity:0}}
 @keyframes hop{50%{transform:translateY(-6px)}}
 .say{font-family:'Press Start 2P',monospace;font-size:12px;color:var(--dark);background:#fff;padding:8px 10px 7px;margin:0 0 8px 34px;position:relative;
  box-shadow:0 -3px 0 0 #fff,0 3px 0 0 #fff,-3px 0 0 0 #fff,3px 0 0 0 #fff,0 0 0 3px var(--dark)}
@@ -387,7 +390,7 @@ footer .hearts{display:flex;gap:6px;margin-right:auto}
       <figure class="me-photo">
         <img width="860" height="1529" fetchpriority="high" src="/images/bac-tu.jpg" alt="Lưu Tín Nghĩa tại văn phòng TikTok">
       </figure>
-      <div class="buddy" aria-hidden="true"><span class="say">HI!</span><svg class="px cat" aria-hidden="true"><use href="#px-cat"/></svg></div>
+      <div class="buddy" aria-hidden="true" title="Bấm thử xem"><span class="say">HI!</span><svg class="px cat" aria-hidden="true"><use href="#px-cat"/></svg></div>
     </div>
   </div>
 </header>
@@ -508,20 +511,6 @@ footer .hearts{display:flex;gap:6px;margin-right:auto}
         </div>
       </div>
       <div class="ev">
-        <img width="1280" height="720" decoding="async" src="/images/stage.jpg" alt="Đội truyền thông Khắc Xuân" loading="lazy">
-        <div class="in">
-          <span class="when">Phó ban Truyền thông · 10/2022 – 02/2023</span>
-          <h3>Khắc Xuân · Hội trại truyền thống THPT Nguyễn Hữu Cầu</h3>
-          <ul>
-            <li>Điều phối ánh sáng, màn LED, âm thanh; viết kịch bản kỹ thuật.</li>
-            <li>Kiểm tra và tổng hợp file hình, tiếng để phát trực tiếp trong chương trình.</li>
-            <li>Thiết kế 2 visual nghệ sĩ cho chương trình; quản lý đội 10 người.</li>
-          </ul>
-          <div class="shots"><button class="shot" data-img="/images/event.jpg" data-l="Đội kỹ thuật Khắc Xuân điều phối âm thanh, ánh sáng"><img width="640" height="480" decoding="async" src="/images/event.jpg" alt="Đội kỹ thuật Khắc Xuân điều phối âm thanh, ánh sáng" loading="lazy"></button></div>
-          <a class="lnk" href="https://www.facebook.com/TraiXuanNguyenHuuCau" target="_blank" rel="noopener">Trang Facebook chính thức (10K người theo dõi) ↗</a>
-        </div>
-      </div>
-      <div class="ev">
         <img width="1280" height="720" decoding="async" src="/images/new-normal.jpg" alt="Chiến dịch New Normal" loading="lazy">
         <div class="in">
           <span class="when">Ý tưởng và sản xuất · 2024</span>
@@ -533,6 +522,20 @@ footer .hearts{display:flex;gap:6px;margin-right:auto}
             <li>Đạt giải Đội tiềm năng; 600+ lượt tương tác, 15.000 lượt xem.</li>
           </ul>
           <div class="shots"><button class="shot" data-img="/images/new-normal-poster.jpg" data-l="Poster chiến dịch New Normal"><img width="415" height="560" decoding="async" src="/images/new-normal-poster.jpg" alt="Poster chiến dịch New Normal" loading="lazy"></button><button class="shot" data-img="/images/new-normal-group.jpg" data-l="Bộ ảnh sản phẩm New Normal"><img width="640" height="432" decoding="async" src="/images/new-normal-group.jpg" alt="Bộ ảnh sản phẩm New Normal" loading="lazy"></button></div>
+        </div>
+      </div>
+      <div class="ev">
+        <img width="1280" height="720" decoding="async" src="/images/stage.jpg" alt="Đội truyền thông Khắc Xuân" loading="lazy">
+        <div class="in">
+          <span class="when">Phó ban Truyền thông · 10/2022 – 02/2023</span>
+          <h3>Khắc Xuân · Hội trại truyền thống THPT Nguyễn Hữu Cầu</h3>
+          <ul>
+            <li>Điều phối ánh sáng, màn LED, âm thanh; viết kịch bản kỹ thuật.</li>
+            <li>Kiểm tra và tổng hợp file hình, tiếng để phát trực tiếp trong chương trình.</li>
+            <li>Thiết kế 2 visual nghệ sĩ cho chương trình; quản lý đội 10 người.</li>
+          </ul>
+          <div class="shots"><button class="shot" data-img="/images/event.jpg" data-l="Đội kỹ thuật Khắc Xuân điều phối âm thanh, ánh sáng"><img width="640" height="480" decoding="async" src="/images/event.jpg" alt="Đội kỹ thuật Khắc Xuân điều phối âm thanh, ánh sáng" loading="lazy"></button></div>
+          <a class="lnk" href="https://www.facebook.com/TraiXuanNguyenHuuCau" target="_blank" rel="noopener">Trang Facebook chính thức (10K người theo dõi) ↗</a>
         </div>
       </div>
       <div class="ev">
@@ -585,8 +588,7 @@ footer .hearts{display:flex;gap:6px;margin-right:auto}
         <div class="chips"><span>Premiere Pro</span><span>CapCut</span><span>Photoshop</span><span>Canva</span><span>Remotion</span><span>OBS Studio</span><span>Notion</span><span>Google Docs, Sheets</span></div>
       </div>
       <div class="edu">
-        <h3>Học vấn và chứng chỉ</h3>
-        <p><b>Cử nhân Quan hệ công chúng</b>, Đại học Văn Lang, 2022 – 2026. GPA 3,53/4,0, Học bổng Tài năng 50% toàn khoá.</p>
+        <h3>Chứng chỉ</h3>
         <p>Google: Foundations of Project Management</p>
         <p>Tiếng Anh VSTEP B2 (2024)</p>
       </div>
@@ -662,6 +664,7 @@ document.querySelectorAll('.toggle').forEach(t=>t.setAttribute('aria-expanded','
 const xb=document.getElementById('xpbar'),xn=document.getElementById('xpnum');let tick=false;
 function xp(){const h=document.documentElement.scrollHeight-innerHeight;const v=h>0?Math.min(100,Math.round(scrollY/h*100)):0;xb.style.width=v+'%';xn.textContent=v+'%';tick=false}
 addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(xp)}},{passive:true});xp();
+document.querySelector('.buddy').addEventListener('click',e=>{const bd=e.currentTarget;for(let i=0;i<5;i++){const h=document.createElementNS('http://www.w3.org/2000/svg','svg');h.setAttribute('class','px pop');h.innerHTML='<use href="#px-heart"/>';h.style.left=(30+Math.random()*50)+'px';h.style.top='-30px';h.style.setProperty('--dx',(Math.random()*80-40)+'px');h.style.animationDelay=(i*.08)+'s';bd.appendChild(h);setTimeout(()=>h.remove(),1500)}});
 const fmt=n=>n.toLocaleString('vi-VN');
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){
  const io=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;io.unobserve(en.target);const el=en.target,n=+el.dataset.n,s=el.dataset.s,t0=performance.now();
