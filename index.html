@@ -210,6 +210,19 @@ footer .wrap{border-top:1px dashed rgba(144,228,228,.25);padding-top:20px}
 .gstat{margin-top:10px;color:var(--mint);font-weight:600;font-size:15px}
 .gstat b{color:#fff;font-size:17px}
 
+.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.shot{padding:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--soft);cursor:zoom-in;aspect-ratio:4/3;transition:border-color .2s}
+.shot:hover{border-color:var(--mint)}
+.shot img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.shot:hover img{transform:scale(1.05)}
+.cwrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:48px;align-items:center}
+.portrait{margin:0 120px 0 0;border-radius:22px;overflow:hidden;border:2px solid var(--mint);box-shadow:0 0 0 8px rgba(144,228,228,.10),0 24px 60px rgba(252,0,150,.25);transform:rotate(-3deg);aspect-ratio:3/4;position:relative;z-index:1}
+.portrait img{width:100%;height:100%;object-fit:cover}
+@media(max-width:860px){.cwrap{grid-template-columns:minmax(0,1fr);gap:36px}.portrait{max-width:220px;margin:0 0 0 8px}}
+.player img.big{max-width:min(92vw,1100px);max-height:86vh;border-radius:16px;border:1px solid var(--line);display:none}
+.player.pic .box{display:none}.player.pic img.big{display:block}
+.player .pcap{position:absolute;left:0;right:0;bottom:16px;text-align:center;color:#fff;font-size:14px;display:none}
+.player.pic .pcap{display:block}
 /* player */
 .player{position:fixed;inset:0;z-index:50;background:rgba(6,7,15,.94);display:none;align-items:center;justify-content:center;padding:20px}
 .player.on{display:flex}
@@ -410,6 +423,7 @@ footer .wrap{border-top:1px dashed rgba(144,228,228,.25);padding-top:20px}
             <li>Ghi hình chương trình đi bộ đồng hành tại Đầm Sen ngày 04/08/2024.</li>
             <li>Chương trình nhận thư cảm ơn của Hội Nạn nhân chất độc da cam/dioxin TP.HCM.</li>
           </ul>
+          <div class="shots"><button class="shot" data-img="/images/khuc-hat-singer.png" data-l="Nghệ sĩ biểu diễn trong chương trình Khúc Hát Bình Minh"><img src="/images/khuc-hat-singer.png" alt="Nghệ sĩ biểu diễn trong chương trình Khúc Hát Bình Minh" loading="lazy"></button><button class="shot" data-img="/images/certificate.png" data-l="Thư cảm ơn của Hội Nạn nhân chất độc da cam/dioxin TP.HCM"><img src="/images/certificate.png" alt="Thư cảm ơn của Hội Nạn nhân chất độc da cam/dioxin TP.HCM" loading="lazy"></button></div>
           <a class="lnk" href="https://www.facebook.com/khuchatbinhminhsukien" target="_blank" rel="noopener">Trang Facebook chương trình ↗</a>
         </div>
       </div>
@@ -423,6 +437,7 @@ footer .wrap{border-top:1px dashed rgba(144,228,228,.25);padding-top:20px}
             <li>Kiểm tra và tổng hợp file hình, tiếng để phát trực tiếp trong chương trình.</li>
             <li>Thiết kế 2 visual nghệ sĩ cho chương trình; quản lý đội 10 người.</li>
           </ul>
+          <div class="shots"><button class="shot" data-img="/images/event.png" data-l="Đội kỹ thuật Khắc Xuân điều phối âm thanh, ánh sáng"><img src="/images/event.png" alt="Đội kỹ thuật Khắc Xuân điều phối âm thanh, ánh sáng" loading="lazy"></button></div>
           <a class="lnk" href="https://www.facebook.com/TraiXuanNguyenHuuCau" target="_blank" rel="noopener">Trang Facebook chính thức (10K người theo dõi) ↗</a>
         </div>
       </div>
@@ -437,6 +452,7 @@ footer .wrap{border-top:1px dashed rgba(144,228,228,.25);padding-top:20px}
             <li>Lo hậu cần tại chỗ trong ngày thi.</li>
             <li>Đạt giải Đội tiềm năng; 600+ lượt tương tác, 15.000 lượt xem.</li>
           </ul>
+          <div class="shots"><button class="shot" data-img="/images/new-normal-poster.png" data-l="Poster chiến dịch New Normal"><img src="/images/new-normal-poster.png" alt="Poster chiến dịch New Normal" loading="lazy"></button><button class="shot" data-img="/images/new-normal-group.png" data-l="Bộ ảnh sản phẩm New Normal"><img src="/images/new-normal-group.png" alt="Bộ ảnh sản phẩm New Normal" loading="lazy"></button></div>
         </div>
       </div>
       <div class="ev">
@@ -445,6 +461,7 @@ footer .wrap{border-top:1px dashed rgba(144,228,228,.25);padding-top:20px}
           <span class="when">Trợ lý chụp ảnh · 2019</span>
           <h3>Chấm Phẩy · CLB SPREAD</h3>
           <p>Bộ 17 ảnh “Thư tương tư gửi một thời tuổi trẻ” cho CLB Truyền thông & Báo chí trường Nguyễn Hữu Cầu. Album đạt 620 lượt cảm xúc, 52 bình luận, 123 lượt chia sẻ.</p>
+          <div class="shots"><button class="shot" data-img="/images/cham-phay-2.png" data-l="Ảnh trong bộ Chấm Phẩy"><img src="/images/cham-phay-2.png" alt="Ảnh trong bộ Chấm Phẩy" loading="lazy"></button><button class="shot" data-img="/images/cham-phay-post.png" data-l="Ảnh trong bộ Chấm Phẩy"><img src="/images/cham-phay-post.png" alt="Ảnh trong bộ Chấm Phẩy" loading="lazy"></button><button class="shot" data-img="/images/cham-phay.png" data-l="Bài đăng album Chấm Phẩy trên Facebook"><img src="/images/cham-phay.png" alt="Bài đăng album Chấm Phẩy trên Facebook" loading="lazy"></button></div>
           <a class="lnk" href="https://www.facebook.com/media/set/?set=a.852895748489547&type=3" target="_blank" rel="noopener">Xem album trên Facebook ↗</a>
         </div>
       </div>
@@ -501,7 +518,8 @@ footer .wrap{border-top:1px dashed rgba(144,228,228,.25);padding-top:20px}
   <svg class="deco planet" viewBox="0 0 220 200" aria-hidden="true"><use href="#i-planet"/></svg>
   <svg class="deco spark s1" aria-hidden="true"><use href="#i-spark"/></svg>
   <svg class="deco spark m s2" aria-hidden="true"><use href="#i-spark"/></svg>
-  <div class="wrap">
+  <div class="wrap cwrap">
+    <div>
     <h2>Cần người làm video và nội dung? Nói chuyện với tôi.</h2>
     <div class="rows">
       <div><a href="mailto:tinnghia.work@gmail.com">tinnghia.work@gmail.com</a><button class="copy" data-copy="tinnghia.work@gmail.com">Sao chép</button></div>
@@ -509,13 +527,16 @@ footer .wrap{border-top:1px dashed rgba(144,228,228,.25);padding-top:20px}
       <div>TP. Hồ Chí Minh</div>
     </div>
     <div class="cta"><a class="btn fill" href="/Luu-Tin-Nghia-CV.pdf" target="_blank" rel="noopener">Xem CV (PDF)</a></div>
+    </div>
+    <figure class="portrait"><img src="/images/portrait.png" alt="Chân dung Lưu Tín Nghĩa" loading="lazy"></figure>
   </div>
 </section>
 <footer><div class="wrap">© 2026 Lưu Tín Nghĩa</div></footer>
 
-<div class="player" id="player" role="dialog" aria-modal="true" aria-label="Xem video">
+<div class="player" id="player" role="dialog" aria-modal="true" aria-label="Xem video hoặc ảnh">
   <button class="x" id="close" aria-label="Đóng">×</button>
   <div class="box"><video id="vid" controls playsinline></video><p id="cap"></p></div>
+  <img class="big" id="big" alt=""><p class="pcap" id="pcap"></p>
 </div>
 
 <script>
@@ -539,12 +560,15 @@ document.getElementById('groups').innerHTML=groups.map((g,i)=>`<div class="group
 const pl=document.getElementById('player'),vid=document.getElementById('vid'),cap=document.getElementById('cap');
 let last=null;
 function open(b){last=b;vid.src=V+b.dataset.v+'.mp4';cap.textContent=b.dataset.l;pl.classList.add('on');document.body.style.overflow='hidden';vid.play().catch(()=>{});document.getElementById('close').focus()}
-function shut(){vid.pause();vid.removeAttribute('src');vid.load();pl.classList.remove('on');document.body.style.overflow='';if(last)last.focus()}
+const big=document.getElementById('big'),pcap=document.getElementById('pcap');
+function pic(b){last=b;big.src=b.dataset.img;big.alt=b.dataset.l;pcap.textContent=b.dataset.l;pl.classList.add('on','pic');document.body.style.overflow='hidden';document.getElementById('close').focus()}
+function shut(){vid.pause();vid.removeAttribute('src');vid.load();big.removeAttribute('src');pl.classList.remove('on','pic');document.body.style.overflow='';if(last)last.focus()}
 document.addEventListener('click',e=>{
   const r=e.target.closest('.reel');if(r){open(r);return}
+  const sh=e.target.closest('.shot');if(sh){pic(sh);return}
   const t=e.target.closest('.toggle');if(t){const g=document.getElementById(t.dataset.g);const on=g.classList.toggle('open');const n=g.querySelectorAll('.more').length;t.textContent=on?'Thu gọn':'Xem thêm '+n+' video';return}
   const c=e.target.closest('.copy');if(c){navigator.clipboard.writeText(c.dataset.copy).then(()=>{c.textContent='Đã chép'},()=>{c.textContent='Hãy chép thủ công'});return}
-  if(e.target===pl||e.target.id==='close')shut();
+  if(e.target===pl||e.target.id==='close'||e.target.id==='big')shut();
 });
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&pl.classList.contains('on'))shut()});
 }
