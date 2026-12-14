@@ -50,7 +50,7 @@ const T = {
         'Sản xuất 10+ video TikTok cho CEO, đạt 15.000+ lượt xem trong 1 tháng.',
       ] },
     ],
-    edu: { org: 'Đại học Văn Lang', time: '2022 – 2026', line: 'Cử nhân Quan hệ công chúng · GPA 3,53/4,0', certs: 'Chứng chỉ: Google – Foundations of Project Management · VSTEP B2 (2024)' },
+    edu: { org: 'Trường Đại học Văn Lang', time: '2022 – 2026', line: 'Cử nhân Quan hệ công chúng · GPA 3,53/4,0', certs: 'Chứng chỉ: Google – Foundations of Project Management · VSTEP B2 (2024)' },
     extra: [
       { org: 'Khúc Hát Bình Minh', role: 'Phó ban Sản xuất', time: '06/2024 – 09/2024', items: [
         'Hậu kỳ khoảng 200 ảnh, sản xuất 10+ video; ghi hình chương trình Đi bộ đồng hành vì nạn nhân chất độc da cam/dioxin tại Đầm Sen (04/08/2024).' ] },
