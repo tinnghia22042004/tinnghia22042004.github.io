@@ -244,10 +244,18 @@ for (const t of Object.values(T)) {
 // Ảnh xem trước cho trang /cv/ của portfolio (nét trên màn hình retina).
 const ctx = await browser.newContext({ viewport: { width: 794, height: 1123 }, deviceScaleFactor: 2 })
 const shot = await ctx.newPage()
+const links = {}
 for (const t of Object.values(T)) {
   await shot.setContent(render(t), { waitUntil: 'networkidle' })
   await shot.evaluate(() => document.fonts.ready)
   await shot.screenshot({ path: here(`../public/cv/cv-${t.lang}.jpg`), type: 'jpeg', quality: 82 })
+  // Vị trí các link trong CV (theo %), để trang /cv/ phủ vùng bấm lên ảnh.
+  links[t.lang] = await shot.evaluate(() => [...document.querySelectorAll('a[href]')].map((a) => {
+    const r = a.getBoundingClientRect(), W = innerWidth, H = innerHeight
+    return { href: a.href.replace('https://tinnghia22042004.github.io/', '/'), label: a.textContent.replace('▶', '').trim(),
+      x: +(r.left / W * 100).toFixed(2), y: +(r.top / H * 100).toFixed(2), w: +(r.width / W * 100).toFixed(2), h: +(r.height / H * 100).toFixed(2) }
+  }))
 }
+writeFileSync(here('../public/cv/links.json'), JSON.stringify(links))
 await browser.close()
 if (!ok) process.exitCode = 1

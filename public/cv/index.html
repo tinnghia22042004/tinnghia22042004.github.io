@@ -24,15 +24,19 @@ a{color:inherit}
 clip-path:polygon(0 4px,4px 4px,4px 0,calc(100% - 4px) 0,calc(100% - 4px) 4px,100% 4px,100% calc(100% - 4px),calc(100% - 4px) calc(100% - 4px),calc(100% - 4px) 100%,4px 100%,4px calc(100% - 4px),0 calc(100% - 4px))}
 .tabs button[aria-selected=true]{background:var(--mint);color:var(--dark)}
 .tabs button:focus-visible,.dl:focus-visible,.back:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
-.dl{background:var(--pink);border-color:var(--pink);color:#fff;display:inline-flex;align-items:center;gap:8px}
+.dl{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;font-size:13px;border-color:rgba(144,228,228,.55)}
+.dl:hover{background:rgba(144,228,228,.1);border-color:var(--mint)}
 .dl span{font:9px/1 'Press Start 2P',monospace}
 main{max-width:860px;margin:0 auto;padding:28px clamp(12px,4vw,32px) 60px}
 .hd{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:18px}
 .hd p{margin:0;font:10px/1 'Press Start 2P',monospace;color:var(--sun)}
 .hd h1{margin:10px 0 0;font-size:clamp(24px,5vw,34px);line-height:1.1;font-weight:800}
-.sheet{display:block;border:2px solid rgba(144,228,228,.35);box-shadow:8px 8px 0 rgba(144,228,228,.12);background:#06070f}
+.sheet{display:block;position:relative;border:2px solid rgba(144,228,228,.35);box-shadow:8px 8px 0 rgba(144,228,228,.12);background:#06070f}
 .sheet img{display:block;width:100%;height:auto}
 .sheet[hidden]{display:none}
+.hot{position:absolute;display:block;border-radius:2px}
+.hot:hover{outline:2px solid var(--sun);outline-offset:2px}
+.hot:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
 .note{margin-top:14px;color:var(--mute);font-size:14px}
 @media print{.top,.hd,.note{display:none}main{padding:0}.sheet{border:0;box-shadow:none}}
 </style>
@@ -50,18 +54,18 @@ main{max-width:860px;margin:0 auto;padding:28px clamp(12px,4vw,32px) 60px}
     <div><p id="lvl">CV · VI</p><h1>Lưu Tín Nghĩa</h1></div>
     <a class="dl" id="dl" href="/Luu-Tin-Nghia-CV.pdf" download><span>▼</span><b id="dlt">Tải PDF</b></a>
   </div>
-  <a class="sheet" id="p-vi" role="tabpanel" aria-labelledby="t-vi" href="/Luu-Tin-Nghia-CV.pdf" target="_blank" rel="noopener">
+  <div class="sheet" id="p-vi" role="tabpanel" aria-labelledby="t-vi">
     <img src="/cv/cv-vi.jpg" width="1588" height="2246" alt="CV tiếng Việt của Lưu Tín Nghĩa">
-  </a>
-  <a class="sheet" id="p-en" role="tabpanel" aria-labelledby="t-en" href="/Luu-Tin-Nghia-CV-EN.pdf" target="_blank" rel="noopener" hidden>
+  </div>
+  <div class="sheet" id="p-en" role="tabpanel" aria-labelledby="t-en" hidden>
     <img src="/cv/cv-en.jpg" width="1588" height="2246" alt="English CV of Lưu Tín Nghĩa" loading="lazy">
-  </a>
-  <p class="note" id="note">Bấm vào CV để mở bản PDF có thể bấm link.</p>
+  </div>
+  <p class="note" id="note">Bấm nút “Xem portfolio”, email hay số điện thoại ngay trên CV để mở.</p>
 </main>
 <script>
 const L = {
-  vi: { lvl: 'CV · VI', dl: '/Luu-Tin-Nghia-CV.pdf', dlt: 'Tải PDF', note: 'Bấm vào CV để mở bản PDF có thể bấm link.' },
-  en: { lvl: 'CV · EN', dl: '/Luu-Tin-Nghia-CV-EN.pdf', dlt: 'Download PDF', note: 'Click the CV to open the PDF with live links.' },
+  vi: { lvl: 'CV · VI', dl: '/Luu-Tin-Nghia-CV.pdf', dlt: 'Tải PDF', note: 'Bấm nút “Xem portfolio”, email hay số điện thoại ngay trên CV để mở.' },
+  en: { lvl: 'CV · EN', dl: '/Luu-Tin-Nghia-CV-EN.pdf', dlt: 'Download PDF', note: 'Click “View portfolio”, the email or the phone number right on the CV.' },
 }
 const $ = (id) => document.getElementById(id)
 function show(k, push) {
@@ -73,6 +77,14 @@ function show(k, push) {
   document.documentElement.lang = k
   if (push) history.replaceState(null, '', k === 'en' ? '#en' : location.pathname)
 }
+fetch('/cv/links.json').then((r) => r.json()).then((d) => {
+  for (const k of ['vi', 'en']) for (const l of d[k] || []) {
+    const a = document.createElement('a')
+    a.className = 'hot'; a.href = l.href; a.setAttribute('aria-label', l.label)
+    Object.assign(a.style, { left: l.x + '%', top: l.y + '%', width: l.w + '%', height: l.h + '%' })
+    $('p-' + k).append(a)
+  }
+}).catch(() => {})
 $('t-vi').onclick = () => show('vi', true)
 $('t-en').onclick = () => show('en', true)
 document.querySelector('.tabs').addEventListener('keydown', (e) => {
