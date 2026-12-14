@@ -25,7 +25,7 @@ const T = {
     lang: 'vi', file: 'Luu-Tin-Nghia-CV.pdf', title: 'CV Lưu Tín Nghĩa',
     role: 'Content Creator · Social Media & Video',
     pitch: 'Tôi làm content **trọn vòng**: tự viết kịch bản, tự quay, tự dựng và theo dõi kênh sau khi đăng. Hai năm ở agency và sự kiện giúp tôi quen nhịp làm cho nhiều thương hiệu cùng lúc mà vẫn giữ đúng ý tưởng ban đầu.',
-    h: { contact: 'Liên hệ', scan: 'Xem tác phẩm', ach: 'Thành tích', tools: 'Kỹ năng & công cụ', flow: 'Cách tôi làm một video', why: 'Vì sao chọn tôi', work: 'Kinh nghiệm làm việc', edu: 'Học vấn', extra: 'Hoạt động ngoại khoá' },
+    h: { contact: 'Liên hệ', scan: 'Xem tác phẩm', ach: 'Thành tích', tools: 'Kỹ năng & công cụ', flow: 'Quy trình sản xuất', why: 'Vì sao chọn tôi', work: 'Kinh nghiệm làm việc', edu: 'Học vấn', extra: 'Hoạt động ngoại khoá' },
     portfolio: 'Portfolio',
     btn: 'Xem portfolio',
     flow: [['1', 'Ý tưởng', 'Đọc brief, tìm insight người xem'], ['2', 'Kịch bản', 'Hook, lời thoại, shot list'], ['3', 'Quay', 'Ánh sáng, khung hình, âm thanh'], ['4', 'Dựng', 'Nhịp, phụ đề, công cụ AI'], ['5', 'Đăng & đo', 'Đọc số liệu, chỉnh video sau']],
@@ -58,14 +58,30 @@ const T = {
         '**Khắc Xuân 2023:** điều phối ánh sáng, hình ảnh, âm thanh; lập kịch bản kỹ thuật; quản lý team 10 người; thiết kế visual cho ca sĩ Yuno BigBoi.',
         '**Nhiếp ảnh Về Nhà (2019 – 2020), 18 độ Xuân (2021);** mùa 2021 có HIEUTHUHAI và GERDNANG.' ] },
     ],
-    ats: { file: 'Luu-Tin-Nghia-CV-ATS.pdf', sum: 'Tóm tắt', skills: 'Kỹ năng', tools: 'Công cụ', ach: 'Học bổng Tài năng 50% toàn khoá' },
+    ats: { file: 'Luu-Tin-Nghia-CV-ATS.pdf', edu: 'Học vấn', exp: 'Kinh nghiệm làm việc', lead: 'Hoạt động & vai trò lãnh đạo', skills: 'Kỹ năng',
+      degree: 'Cử nhân Quan hệ công chúng', gpa: 'GPA: 3,53/4,0. Học bổng Tài năng 50% toàn khoá.',
+      sk: [['Chuyên môn', 'Viết kịch bản video ngắn; quay và dựng video; TikTok Shop, Shopee Video; content marketing; PR và bài viết chuẩn SEO; quản lý kênh social media; sản xuất sự kiện; nhiếp ảnh.'],
+        ['Công cụ', 'Premiere Pro, CapCut, Canva, Notion, Remotion, OBS Studio.'],
+        ['Chứng chỉ', 'Google – Foundations of Project Management; tiếng Anh VSTEP B2 (2024).']],
+      work: [
+        ['Quay và dựng 130+ video TikTok, Shopee cho 15+ thương hiệu; ứng dụng AI vào hậu kỳ 12+ video thương mại.',
+         'Vận hành nội dung kênh SINGO và ShopCare; video cao nhất đạt 104.000 và 341.000 lượt xem.',
+         'Viết 240+ kịch bản đa nền tảng và 49 bài PR chuẩn SEO cho hồ sơ xác minh tích xanh của doanh nghiệp.',
+         'Quản lý tiến độ, duyệt nội dung với khách hàng trên Notion; thiết kế key visual và phụ trách kỹ thuật sự kiện Mega Live 12/12.'],
+        ['Nghiên cứu khán giả, xây dựng proposal personal branding cho CEO; dựng slide thuyết trình BNI.',
+         'Lên ý tưởng, quay và dựng 10+ video TikTok cho CEO, đạt 15.000+ lượt xem trong 1 tháng.']],
+      extra: [
+        ['Hậu kỳ khoảng 200 ảnh và sản xuất 10+ video cho dự án.',
+         'Ghi hình chương trình Đi bộ đồng hành vì nạn nhân chất độc da cam/dioxin tại Đầm Sen (04/08/2024).'],
+        ['Khắc Xuân 2023: điều phối ánh sáng, hình ảnh, âm thanh; lập kịch bản kỹ thuật; quản lý đội 10 người; thiết kế visual cho ca sĩ Yuno BigBoi.',
+         'Nhiếp ảnh cho Về Nhà (2019 – 2020) và 18 độ Xuân (2021); mùa 2021 có HIEUTHUHAI và GERDNANG.']] },
     foot: 'CV này là bản tóm tắt. Video, ảnh và thiết kế đầy đủ ở',
   },
   en: {
     lang: 'en', file: 'Luu-Tin-Nghia-CV-EN.pdf', title: 'CV Luu Tin Nghia',
     role: 'Content Creator · Social Media & Video',
     pitch: 'I make content **end to end**: I write the script, shoot, edit and track the channel after posting. Two years in an agency and on live events taught me to handle many brands at once without losing the original idea.',
-    h: { contact: 'Contact', scan: 'See the work', ach: 'Achievements', tools: 'Skills & tools', flow: 'How I make a video', why: 'Why hire me', work: 'Work experience', edu: 'Education', extra: 'Extracurricular activities' },
+    h: { contact: 'Contact', scan: 'See the work', ach: 'Achievements', tools: 'Skills & tools', flow: 'Production workflow', why: 'Why hire me', work: 'Work experience', edu: 'Education', extra: 'Extracurricular activities' },
     portfolio: 'Portfolio',
     btn: 'View portfolio',
     flow: [['1', 'Idea', 'Read the brief, find the insight'], ['2', 'Script', 'Hook, lines and shot list'], ['3', 'Shoot', 'Light, framing and sound'], ['4', 'Edit', 'Pacing, captions, AI tools'], ['5', 'Post & learn', 'Read the data, refine the next']],
@@ -98,7 +114,23 @@ const T = {
         '**Khắc Xuân 2023:** coordinated lighting, visuals and sound; wrote the technical run of show; led a team of 10; designed a visual for singer Yuno BigBoi.',
         '**Photographer for Về Nhà (2019 – 2020) and 18 độ Xuân (2021);** 2021 featured HIEUTHUHAI and GERDNANG.' ] },
     ],
-    ats: { file: 'Luu-Tin-Nghia-CV-EN-ATS.pdf', sum: 'Summary', skills: 'Skills', tools: 'Tools', ach: '50% Talent Scholarship, full program' },
+    ats: { file: 'Luu-Tin-Nghia-CV-EN-ATS.pdf', edu: 'Education', exp: 'Experience', lead: 'Leadership & Activities', skills: 'Skills',
+      degree: 'Bachelor of Public Relations', gpa: 'GPA: 3.53/4.0. 50% Talent Scholarship for the full program.',
+      sk: [['Expertise', 'Short-form video scripting; video shooting and editing; TikTok Shop, Shopee Video; content marketing; PR and SEO writing; social media management; event production; photography.'],
+        ['Tools', 'Premiere Pro, CapCut, Canva, Notion, Remotion, OBS Studio.'],
+        ['Certifications', 'Google – Foundations of Project Management; English VSTEP B2 (2024).']],
+      work: [
+        ['Filmed and edited 130+ TikTok and Shopee videos for 15+ brands; applied AI in post-production for 12+ commercial videos.',
+         'Ran content for the SINGO and ShopCare channels; top videos reached 104,000 and 341,000 views.',
+         'Wrote 240+ multi-platform scripts and 49 SEO PR articles for corporate brand verification profiles.',
+         'Managed timelines and client approvals on Notion; designed key visuals and ran the technical setup for 12.12 Mega Live.'],
+        ['Researched audiences and wrote a personal branding proposal for the CEO; built BNI pitch slides.',
+         'Planned, filmed and edited 10+ TikTok videos for the CEO, reaching 15,000+ views in 1 month.']],
+      extra: [
+        ['Edited about 200 photos and produced 10+ videos for the project.',
+         'Filmed the Đầm Sen walk for Agent Orange/Dioxin victims (4 Aug 2024).'],
+        ['Khắc Xuân 2023: coordinated lighting, visuals and sound; wrote the technical run of show; led a team of 10; designed a visual for singer Yuno BigBoi.',
+         'Photographer for Về Nhà (2019 – 2020) and 18 độ Xuân (2021); the 2021 season featured HIEUTHUHAI and GERDNANG.']] },
     foot: 'This CV is the summary. Full videos, photos and designs at',
   },
 }
@@ -229,32 +261,31 @@ function render(t) {
 const ATS_CSS = `
 @page{size:A4;margin:0}*{box-sizing:border-box;margin:0;padding:0}
 html,body{width:210mm}
-body{font:9.4pt/1.45 'Be Vietnam Pro',sans-serif;color:#1b1d2b;padding:13mm 15mm 11mm;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-header{border-bottom:2px solid #1b1d2b;padding-bottom:3mm;margin-bottom:3.6mm}
-h1{font-size:21pt;line-height:1.1;font-weight:800;letter-spacing:.01em}
-.role{font-size:10.5pt;font-weight:700;color:#0f7b7b;margin-top:1mm}
-.ct{margin-top:1.6mm;font-size:8.6pt;color:#444a5e}.ct a{color:inherit;text-decoration:none}
-h2{display:flex;align-items:center;gap:1.8mm;font-size:9.6pt;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:#0f7b7b;margin:4mm 0 1.6mm}
-h2::before{content:"";width:1.6mm;height:2.2mm;background:#fc0096;clip-path:polygon(0 0,0 100%,100% 50%)}
-h2::after{content:"";flex:1;height:1px;background:#d5d8e3}
-.job{margin-bottom:2.8mm}.jh{display:flex;justify-content:space-between;gap:3mm;align-items:baseline}
-.jh b{font-size:10pt}.jh span{flex:none;font-size:8.8pt;font-weight:600;color:#444a5e}
-.jr{font-weight:600;color:#9c1f6a;font-size:9pt}.js{font-size:8.4pt;color:#6a6f82}
-ul{margin-top:1mm;padding-left:4.4mm}li{margin-bottom:.8mm}li::marker{color:#0f7b7b}
-p.k{margin-bottom:.8mm}p.k b{font-weight:700}
+body{font:11pt/1.34 Tinos,'Times New Roman',serif;color:#000;padding:15mm 19mm 12mm}
+header{text-align:center;margin-bottom:3mm}
+h1{font-size:20pt;font-weight:700;line-height:1.1}
+.ct{font-size:10.5pt;margin-top:1.2mm}.ct a{color:inherit;text-decoration:none}
+h2{font-size:11.5pt;font-weight:700;text-align:center;margin:4.2mm 0 1.6mm;padding-bottom:.6mm;border-bottom:.6pt solid #000}
+.row{display:flex;justify-content:space-between;gap:4mm}.row b{font-weight:700}
+.row i{font-style:italic}
+.job{margin-bottom:2.4mm}
+ul{padding-left:5mm;margin-top:.6mm}li{margin-bottom:.4mm}
+p.sk{margin-bottom:.8mm}p.sk b{font-weight:700}
 `
 function renderAts(t) {
-  const job = (j) => `<div class="job"><div class="jh"><b>${esc(j.org)}</b><span>${j.time}</span></div><div class="jr">${esc(j.role)}</div>${j.sub ? `<div class="js">${esc(j.sub)}</div>` : ''}<ul>${j.items.map((i) => `<li>${rich(i)}</li>`).join('')}</ul></div>`
+  const A = t.ats
+  const job = (j, items) => `<div class="job"><div class="row"><b>${esc(j.org)}</b><span>${j.time}</span></div><div class="row"><i>${esc(j.role)}</i></div><ul>${items.map((i) => `<li>${esc(i)}</li>`).join('')}</ul></div>`
   return `<!doctype html><html lang="${t.lang}"><head><meta charset="utf-8"><title>${t.title}</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400&display=block">
 <style>${ATS_CSS}</style></head><body>
-<header><h1>Lưu Tín Nghĩa</h1><p class="role">${t.role}</p>
-<p class="ct">${t.city} · <a href="mailto:${EMAIL}">${EMAIL}</a> · <a href="tel:${PHONE.replace(/ /g, '')}">${PHONE}</a> · <a href="https://www.${LINKEDIN}">${LINKEDIN}</a> · Portfolio: <a href="https://${SITE}">${SITE}</a></p></header>
-<h2>${t.ats.sum}</h2><p>${rich(t.pitch)}</p>
-<h2>${t.h.work}</h2>${t.work.map(job).join('')}
-<h2>${t.ats.skills}</h2><p class="k">${t.skills.map(esc).join(' · ')}</p><p class="k"><b>${t.ats.tools}:</b> ${t.tools.join(', ')}</p>
-<h2>${t.h.edu}</h2><div class="job"><div class="jh"><b>${t.edu.org}</b><span>${t.edu.time}</span></div><div>${esc(t.edu.line)} · ${esc(t.ats.ach)}</div><div class="js">${esc(t.edu.certs)}</div></div>
-<h2>${t.h.extra}</h2>${t.extra.map(job).join('')}
+<header><h1>Lưu Tín Nghĩa</h1>
+<p class="ct">${t.city} • <a href="mailto:${EMAIL}">${EMAIL}</a> • <a href="tel:${PHONE.replace(/ /g, '')}">${PHONE}</a></p>
+<p class="ct"><a href="https://www.${LINKEDIN}">${LINKEDIN}</a> • <a href="https://${SITE}">${SITE}</a></p></header>
+<h2>${A.edu}</h2>
+<div class="job"><div class="row"><b>${t.edu.org}</b><span>${t.edu.time}</span></div><div class="row"><i>${A.degree}</i></div><ul><li>${A.gpa}</li></ul></div>
+<h2>${A.exp}</h2>${t.work.map((j, i) => job(j, A.work[i])).join('')}
+<h2>${A.lead}</h2>${t.extra.map((j, i) => job(j, A.extra[i])).join('')}
+<h2>${A.skills}</h2>${A.sk.map(([k, v]) => `<p class="sk"><b>${k}:</b> ${esc(v)}</p>`).join('')}
 </body></html>`
 }
 async function meta(file, t, extra = '') {
@@ -309,7 +340,7 @@ for (const t of Object.values(T)) {
   await meta(t.ats.file, t, ' (ATS)')
   // Chèn bản chữ vào trang /cv/ để AI và công cụ tuyển dụng đọc được (ảnh CV không có chữ).
   const cvp = here('../public/cv/index.html')
-  const body = ats.split('<body>')[1].split('</body>')[0].replace(/<header>([\s\S]*?)<\/header>/, '<div class="hd2">$1</div>').replace(/<h1>(.*?)<\/h1>/, '<p class="nm">$1</p>').trim()
+  const body = ats.split('<body>')[1].split('</body>')[0].replace(/<h1>(.*?)<\/h1>/, '<p class="nm">$1</p>').trim()
   writeFileSync(cvp, readFileSync(cvp, 'utf8').replace(new RegExp(`<!--txt-${t.lang}-->[\\s\\S]*?<!--/txt-${t.lang}-->`), () => `<!--txt-${t.lang}-->${body}<!--/txt-${t.lang}-->`))
   const ap = (await require('pdf-lib').PDFDocument.load(readFileSync(here(`../public/${t.ats.file}`)))).getPageCount()
   if (ap !== 1) { ok = false; console.log(`${t.lang}: bản ATS có ${ap} trang`) }
