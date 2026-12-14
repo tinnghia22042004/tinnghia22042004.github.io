@@ -24,7 +24,7 @@ const T = {
   vi: {
     lang: 'vi', file: 'Luu-Tin-Nghia-CV.pdf', title: 'CV Lưu Tín Nghĩa',
     role: 'Content Creator · Social Media & Video',
-    pitch: 'Tôi làm content **trọn vòng**: tự viết kịch bản, tự quay, tự dựng và theo dõi kênh sau khi đăng. Hai năm ở agency và sự kiện giúp tôi quen nhịp làm cho nhiều thương hiệu cùng lúc mà vẫn giữ đúng ý tưởng ban đầu.',
+    pitch: 'Content Creator **2 năm kinh nghiệm** ở agency digital marketing và sự kiện. Trực tiếp viết kịch bản, quay, dựng **130+ video** TikTok, Shopee cho 15+ thương hiệu; video cao nhất đạt **341.000 lượt xem**.',
     h: { contact: 'Liên hệ', scan: 'Xem tác phẩm', ach: 'Thành tích', tools: 'Kỹ năng & công cụ', flow: 'Quy trình sản xuất', why: 'Vì sao chọn tôi', work: 'Kinh nghiệm làm việc', edu: 'Học vấn', extra: 'Hoạt động ngoại khoá' },
     portfolio: 'Portfolio',
     btn: 'Xem portfolio',
@@ -40,21 +40,21 @@ const T = {
     tools: ['Premiere Pro', 'CapCut', 'Canva', 'Notion', 'Remotion', 'OBS Studio', 'Gemini', 'Claude'],
     work: [
       { org: 'SINGO Agency', role: 'Media Executive', time: '09/2025 – 11/2026', items: [
-        '**Video & AI:** quay, dựng 130+ video TikTok, Shopee cho 15+ thương hiệu; đưa AI vào hậu kỳ 12+ video thương mại.',
-        '**Vận hành kênh SINGO & ShopCare:** video cao nhất 104.000 và 341.000 lượt xem.',
-        '**Kịch bản & PR:** 240+ kịch bản đa nền tảng, 49 bài PR chuẩn SEO cho hồ sơ xác minh tích xanh của doanh nghiệp.',
-        '**Điều phối & thiết kế:** duyệt nội dung với khách trên Notion; key visual và kỹ thuật cho Mega Live 12/12.',
+        '**Vận hành kênh:** triển khai nội dung kênh SINGO (@singo.vn) và ShopCare; video cao nhất đạt 104.000 và 341.000 lượt xem.',
+        '**Video & AI:** quay, dựng 130+ video TikTok, Shopee cho 15+ thương hiệu; ứng dụng AI hậu kỳ cho 12+ video thương mại.',
+        '**Kịch bản & PR:** viết 240+ kịch bản đa nền tảng và 49 bài PR chuẩn SEO cho hồ sơ xác minh tích xanh của doanh nghiệp.',
+        '**Điều phối & thiết kế:** quản lý tiến độ, duyệt nội dung với khách trên Notion; thiết kế key visual, phụ trách kỹ thuật sự kiện Mega Live 12/12.',
       ] },
       { org: 'Công ty Tư vấn Thiết kế & Xây dựng Phan Thành', role: 'Thực tập sinh Personal Branding', time: '05/2025 – 07/2025', items: [
-        'Nghiên cứu khán giả, viết proposal personal branding cho CEO; dựng slide thuyết trình BNI.',
-        'Sản xuất 10+ video TikTok cho CEO, đạt 15.000+ lượt xem trong 1 tháng.',
+        'Xây dựng proposal personal branding cho CEO dựa trên nghiên cứu tệp khán giả; dựng slide thuyết trình cho buổi BNI.',
+        'Lên ý tưởng, quay, dựng 10+ video TikTok cho kênh CEO, đạt 15.000+ lượt xem trong 1 tháng.',
       ] },
     ],
     edu: { org: 'Trường Đại học Văn Lang', time: '2022 – 2026', line: 'Cử nhân Quan hệ công chúng · GPA 3,53/4,0', certs: 'Chứng chỉ: Google – Foundations of Project Management · VSTEP B2 (2024)' },
     extra: [
       { org: 'Khúc Hát Bình Minh', role: 'Phó ban Sản xuất', time: '06/2024 – 09/2024', items: [
-        'Hậu kỳ khoảng 200 ảnh, sản xuất 10+ video; ghi hình chương trình Đi bộ đồng hành vì nạn nhân chất độc da cam/dioxin tại Đầm Sen (04/08/2024).' ] },
-      { org: 'Trại Xuân THPT Nguyễn Hữu Cầu', role: 'Phó ban Audiovisual (Khắc Xuân 2023) · Nhiếp ảnh 2019 – 2021', sub: 'Hội trại truyền thống hằng năm, 3 – 4 tháng chuẩn bị mỗi mùa', time: '2019 – 2023', items: [
+        'Chương trình gây quỹ vì nạn nhân chất độc da cam/dioxin: dẫn đội 10 người, sản xuất 10+ video, hậu kỳ khoảng 200 ảnh; nhận thư cảm ơn của Hội Nạn nhân chất độc da cam/dioxin TP.HCM.' ] },
+      { org: 'Trại Xuân THPT Nguyễn Hữu Cầu', role: 'Phó ban Audiovisual (Khắc Xuân 2023) · Nhiếp ảnh 2019 – 2021', time: '2019 – 2023', items: [
         '**Khắc Xuân 2023:** điều phối ánh sáng, hình ảnh, âm thanh; lập kịch bản kỹ thuật; quản lý team 10 người; thiết kế visual cho ca sĩ Yuno BigBoi.',
         '**Nhiếp ảnh Về Nhà (2019 – 2020), 18 độ Xuân (2021);** mùa 2021 có HIEUTHUHAI và GERDNANG.' ] },
     ],
@@ -66,16 +66,17 @@ const T = {
         ['Công cụ', 'Premiere Pro, CapCut, Canva, Notion, Remotion, OBS Studio'],
         ['AI', 'Gemini, Claude'],
         ['Chứng chỉ', 'Google – Foundations of Project Management, tiếng Anh VSTEP B2 (2024)']],
+      summary: 'Content Creator 2 năm kinh nghiệm ở agency digital marketing và sự kiện. Trực tiếp viết kịch bản, quay, dựng 130+ video TikTok, Shopee cho 15+ thương hiệu; video cao nhất đạt 341.000 lượt xem. Thế mạnh: video ngắn cho TikTok Shop, vận hành kênh, viết PR chuẩn SEO.',
       work: [
-        ['Quay và dựng 130+ video TikTok, Shopee cho 15+ thương hiệu; ứng dụng AI vào hậu kỳ 12+ video thương mại.',
-         'Vận hành nội dung kênh SINGO và ShopCare; video cao nhất đạt 104.000 và 341.000 lượt xem.',
+        ['Vận hành nội dung kênh SINGO (@singo.vn) và ShopCare; video cao nhất đạt 104.000 và 341.000 lượt xem.',
+         'Quay và dựng 130+ video TikTok, Shopee cho 15+ thương hiệu; ứng dụng AI vào hậu kỳ 12+ video thương mại.',
          'Viết 240+ kịch bản đa nền tảng và 49 bài PR chuẩn SEO cho hồ sơ xác minh tích xanh của doanh nghiệp.',
          'Quản lý tiến độ, duyệt nội dung với khách hàng trên Notion; thiết kế key visual và phụ trách kỹ thuật sự kiện Mega Live 12/12.'],
-        ['Nghiên cứu khán giả, xây dựng proposal personal branding cho CEO; dựng slide thuyết trình BNI.',
-         'Lên ý tưởng, quay và dựng 10+ video TikTok cho CEO, đạt 15.000+ lượt xem trong 1 tháng.']],
+        ['Xây dựng proposal personal branding cho CEO dựa trên nghiên cứu tệp khán giả; dựng slide thuyết trình cho buổi BNI.',
+         'Lên ý tưởng, quay và dựng 10+ video TikTok cho kênh CEO, đạt 15.000+ lượt xem trong 1 tháng.']],
       extra: [
-        ['Hậu kỳ khoảng 200 ảnh và sản xuất 10+ video cho dự án.',
-         'Ghi hình chương trình Đi bộ đồng hành vì nạn nhân chất độc da cam/dioxin tại Đầm Sen (04/08/2024).'],
+        ['Dẫn đội 10 người; sản xuất 10+ video và hậu kỳ khoảng 200 ảnh cho chương trình nghệ thuật gây quỹ vì nạn nhân chất độc da cam/dioxin.',
+         'Ghi hình buổi đi bộ đồng hành tại Đầm Sen (04/08/2024); chương trình nhận thư cảm ơn của Hội Nạn nhân chất độc da cam/dioxin TP.HCM.'],
         ['Khắc Xuân 2023: điều phối ánh sáng, hình ảnh, âm thanh; lập kịch bản kỹ thuật; quản lý đội 10 người; thiết kế visual cho ca sĩ Yuno BigBoi.',
          'Nhiếp ảnh cho Về Nhà (2019 – 2020) và 18 độ Xuân (2021); mùa 2021 có HIEUTHUHAI và GERDNANG.']] },
     foot: 'CV này là bản tóm tắt. Video, ảnh và thiết kế đầy đủ ở',
@@ -83,7 +84,7 @@ const T = {
   en: {
     lang: 'en', file: 'Luu-Tin-Nghia-CV-EN.pdf', title: 'CV Luu Tin Nghia',
     role: 'Content Creator · Social Media & Video',
-    pitch: 'I make content **end to end**: I write the script, shoot, edit and track the channel after posting. Two years in an agency and on live events taught me to handle many brands at once without losing the original idea.',
+    pitch: 'Content Creator with **2 years** in a digital marketing agency and live events. Scripted, filmed and edited **130+ videos** for TikTok and Shopee across 15+ brands; top video reached **341,000 views**.',
     h: { contact: 'Contact', scan: 'See the work', ach: 'Achievements', tools: 'Skills & tools', flow: 'Production workflow', why: 'Why hire me', work: 'Work experience', edu: 'Education', extra: 'Extracurricular activities' },
     portfolio: 'Portfolio',
     btn: 'View portfolio',
@@ -99,21 +100,21 @@ const T = {
     tools: ['Premiere Pro', 'CapCut', 'Canva', 'Notion', 'Remotion', 'OBS Studio', 'Gemini', 'Claude'],
     work: [
       { org: 'SINGO Agency', role: 'Media Executive', time: 'Sep 2025 – Nov 2026', items: [
-        '**Video & AI:** filmed and edited 130+ TikTok and Shopee videos for 15+ brands; brought AI into post-production for 12+ commercial videos.',
-        '**SINGO & ShopCare channels:** top videos reached 104K and 341K views.',
-        '**Scripting & PR:** 240+ multi-platform scripts and 49 SEO PR articles for corporate brand verification.',
-        '**Coordination & design:** client approvals on Notion; key visuals and tech setup for 12.12 Mega Live.',
+        '**Channel growth:** ran content for SINGO (@singo.vn) and ShopCare; top videos reached 104,000 and 341,000 views.',
+        '**Video & AI:** filmed and edited 130+ TikTok and Shopee videos for 15+ brands; applied AI in post-production for 12+ commercial videos.',
+        '**Scripting & PR:** wrote 240+ multi-platform scripts and 49 SEO PR articles for corporate brand verification.',
+        '**Coordination & design:** managed timelines and client approvals on Notion; designed key visuals and ran the tech setup for 12.12 Mega Live.',
       ] },
       { org: 'Phan Thành Design & Construction Consulting', role: 'Personal Branding Intern', time: 'May 2025 – Jul 2025', items: [
-        'Researched audiences and wrote a personal branding proposal for the CEO; built BNI pitch slides.',
-        'Produced 10+ TikToks for the CEO, reaching 15,000+ views in 1 month.',
+        'Built a personal branding proposal for the CEO from audience research; designed the BNI pitch slides.',
+        'Planned, filmed and edited 10+ TikToks for the CEO channel, reaching 15,000+ views in 1 month.',
       ] },
     ],
     edu: { org: 'Van Lang University', time: '2022 – 2026', line: 'Bachelor of Public Relations · GPA 3.53/4.0', certs: 'Certifications: Google – Foundations of Project Management · VSTEP B2 (2024)' },
     extra: [
       { org: 'Khúc Hát Bình Minh', role: 'Vice Head of Production', time: 'Jun 2024 – Sep 2024', items: [
-        'Edited about 200 photos and produced 10+ videos; filmed the Đầm Sen walk for Agent Orange/Dioxin victims (4 Aug 2024).' ] },
-      { org: 'Nguyễn Hữu Cầu High School Spring Camp', role: 'Vice Head of Audiovisual (2023) · Photographer (2019 – 2021)', sub: 'Annual camp, 3 – 4 months of preparation each year', time: '2019 – 2023', items: [
+        'Charity program for Agent Orange/Dioxin victims: led a team of 10, produced 10+ videos, edited about 200 photos; received a letter of thanks from the HCMC victims association.' ] },
+      { org: 'Nguyễn Hữu Cầu High School Spring Camp', role: 'Vice Head of Audiovisual (2023) · Photographer (2019 – 2021)', time: '2019 – 2023', items: [
         '**Khắc Xuân 2023:** coordinated lighting, visuals and sound; wrote the technical run of show; led a team of 10; designed a visual for singer Yuno BigBoi.',
         '**Photographer for Về Nhà (2019 – 2020) and 18 độ Xuân (2021);** 2021 featured HIEUTHUHAI and GERDNANG.' ] },
     ],
@@ -125,16 +126,17 @@ const T = {
         ['Tools', 'Premiere Pro, CapCut, Canva, Notion, Remotion, OBS Studio'],
         ['AI', 'Gemini, Claude'],
         ['Certifications', 'Google – Foundations of Project Management, English VSTEP B2 (2024)']],
+      summary: 'Content Creator with 2 years in a digital marketing agency and live events. Scripted, filmed and edited 130+ TikTok and Shopee videos for 15+ brands; top video reached 341,000 views. Strengths: short-form video for TikTok Shop, channel operations and SEO PR writing.',
       work: [
-        ['Filmed and edited 130+ TikTok and Shopee videos for 15+ brands; applied AI in post-production for 12+ commercial videos.',
-         'Ran content for the SINGO and ShopCare channels; top videos reached 104,000 and 341,000 views.',
+        ['Ran content for the SINGO (@singo.vn) and ShopCare channels; top videos reached 104,000 and 341,000 views.',
+         'Filmed and edited 130+ TikTok and Shopee videos for 15+ brands; applied AI in post-production for 12+ commercial videos.',
          'Wrote 240+ multi-platform scripts and 49 SEO PR articles for corporate brand verification profiles.',
          'Managed timelines and client approvals on Notion; designed key visuals and ran the technical setup for 12.12 Mega Live.'],
-        ['Researched audiences and wrote a personal branding proposal for the CEO; built BNI pitch slides.',
-         'Planned, filmed and edited 10+ TikTok videos for the CEO, reaching 15,000+ views in 1 month.']],
+        ['Built a personal branding proposal for the CEO from audience research; designed the BNI pitch slides.',
+         'Planned, filmed and edited 10+ TikTok videos for the CEO channel, reaching 15,000+ views in 1 month.']],
       extra: [
-        ['Edited about 200 photos and produced 10+ videos for the project.',
-         'Filmed the Đầm Sen walk for Agent Orange/Dioxin victims (4 Aug 2024).'],
+        ['Led a team of 10; produced 10+ videos and edited about 200 photos for a charity arts program for Agent Orange/Dioxin victims.',
+         'Filmed the Đầm Sen charity walk (4 Aug 2024); the program received a letter of thanks from the HCMC Association of Agent Orange/Dioxin Victims.'],
         ['Khắc Xuân 2023: coordinated lighting, visuals and sound; wrote the technical run of show; led a team of 10; designed a visual for singer Yuno BigBoi.',
          'Photographer for Về Nhà (2019 – 2020) and 18 độ Xuân (2021); the 2021 season featured HIEUTHUHAI and GERDNANG.']] },
     foot: 'This CV is the summary. Full videos, photos and designs at',
@@ -267,11 +269,11 @@ function render(t) {
 const ATS_CSS = `
 @page{size:A4;margin:0}*{box-sizing:border-box;margin:0;padding:0}
 html,body{width:210mm}
-body{font:11pt/1.34 Tinos,'Times New Roman',serif;color:#000;padding:15mm 19mm 12mm}
+body{font:10.8pt/1.3 Tinos,'Times New Roman',serif;color:#000;padding:13mm 18mm 10mm}
 header{text-align:center;margin-bottom:3mm}
 h1{font-size:20pt;font-weight:700;line-height:1.1}
 .ct{font-size:10.5pt;margin-top:1.2mm}.ct a{color:inherit;text-decoration:none}
-h2{font-size:11.5pt;font-weight:700;text-align:center;margin:4.2mm 0 1.6mm;padding-bottom:.6mm;border-bottom:.6pt solid #000}
+h2{font-size:11.5pt;font-weight:700;text-align:center;margin:3.6mm 0 1.4mm;padding-bottom:.6mm;border-bottom:.6pt solid #000}
 .row{display:flex;justify-content:space-between;gap:4mm}.row b{font-weight:700}
 .row i{font-style:italic}
 .job{margin-bottom:2.4mm}
