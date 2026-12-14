@@ -37,7 +37,7 @@ const T = {
     ach: [['341K', 'lượt xem · video ShopCare'], ['104K', 'lượt xem · video SINGO'], ['15K+', 'lượt xem/tháng · TikTok CEO'], ['10', 'người trong đội tôi quản lý'], ['50%', 'Học bổng Tài năng toàn khoá']],
     city: 'TP. Hồ Chí Minh',
     skills: ['Viết kịch bản video ngắn', 'Quay & dựng video', 'TikTok Shop · Shopee Video', 'Content marketing', 'PR & bài viết chuẩn SEO', 'Quản lý kênh social media', 'Sản xuất sự kiện'],
-    tools: ['Premiere Pro', 'CapCut', 'Canva', 'Notion', 'Remotion', 'OBS Studio'],
+    tools: ['Premiere Pro', 'CapCut', 'Canva', 'Notion', 'Remotion', 'OBS Studio', 'Gemini', 'Claude'],
     work: [
       { org: 'SINGO Agency', role: 'Media Executive', time: '09/2025 – 11/2026', items: [
         '**Video & AI:** quay, dựng 130+ video TikTok, Shopee cho 15+ thương hiệu; đưa AI vào hậu kỳ 12+ video thương mại.',
@@ -60,9 +60,12 @@ const T = {
     ],
     ats: { file: 'Luu-Tin-Nghia-CV-ATS.pdf', edu: 'Học vấn', exp: 'Kinh nghiệm làm việc', lead: 'Hoạt động & vai trò lãnh đạo', skills: 'Kỹ năng',
       degree: 'Cử nhân Quan hệ công chúng', gpa: 'GPA: 3,53/4,0. Học bổng Tài năng 50% toàn khoá.',
-      sk: [['Chuyên môn', 'Viết kịch bản video ngắn; quay và dựng video; TikTok Shop, Shopee Video; content marketing; PR và bài viết chuẩn SEO; quản lý kênh social media; sản xuất sự kiện; nhiếp ảnh.'],
-        ['Công cụ', 'Premiere Pro, CapCut, Canva, Notion, Remotion, OBS Studio.'],
-        ['Chứng chỉ', 'Google – Foundations of Project Management; tiếng Anh VSTEP B2 (2024).']],
+      sk: [['Nội dung', 'Viết kịch bản video ngắn, content marketing, PR và bài viết chuẩn SEO'],
+        ['Sản xuất', 'Quay và dựng video, nhiếp ảnh, sản xuất sự kiện'],
+        ['Nền tảng', 'TikTok, TikTok Shop, Shopee Video, quản lý kênh social media'],
+        ['Công cụ', 'Premiere Pro, CapCut, Canva, Notion, Remotion, OBS Studio'],
+        ['AI', 'Gemini, Claude'],
+        ['Chứng chỉ', 'Google – Foundations of Project Management, tiếng Anh VSTEP B2 (2024)']],
       work: [
         ['Quay và dựng 130+ video TikTok, Shopee cho 15+ thương hiệu; ứng dụng AI vào hậu kỳ 12+ video thương mại.',
          'Vận hành nội dung kênh SINGO và ShopCare; video cao nhất đạt 104.000 và 341.000 lượt xem.',
@@ -93,7 +96,7 @@ const T = {
     ach: [['341K', 'views · ShopCare video'], ['104K', 'views · SINGO video'], ['15K+', 'views/month · CEO TikTok'], ['10', 'people in the team I led'], ['50%', 'Talent Scholarship, full program']],
     city: 'Ho Chi Minh City, Vietnam',
     skills: ['Short-form video scripting', 'Video shooting & editing', 'TikTok Shop · Shopee Video', 'Content marketing', 'PR & SEO writing', 'Social media management', 'Event production'],
-    tools: ['Premiere Pro', 'CapCut', 'Canva', 'Notion', 'Remotion', 'OBS Studio'],
+    tools: ['Premiere Pro', 'CapCut', 'Canva', 'Notion', 'Remotion', 'OBS Studio', 'Gemini', 'Claude'],
     work: [
       { org: 'SINGO Agency', role: 'Media Executive', time: 'Sep 2025 – Nov 2026', items: [
         '**Video & AI:** filmed and edited 130+ TikTok and Shopee videos for 15+ brands; brought AI into post-production for 12+ commercial videos.',
@@ -116,9 +119,12 @@ const T = {
     ],
     ats: { file: 'Luu-Tin-Nghia-CV-EN-ATS.pdf', edu: 'Education', exp: 'Experience', lead: 'Leadership & Activities', skills: 'Skills',
       degree: 'Bachelor of Public Relations', gpa: 'GPA: 3.53/4.0. 50% Talent Scholarship for the full program.',
-      sk: [['Expertise', 'Short-form video scripting; video shooting and editing; TikTok Shop, Shopee Video; content marketing; PR and SEO writing; social media management; event production; photography.'],
-        ['Tools', 'Premiere Pro, CapCut, Canva, Notion, Remotion, OBS Studio.'],
-        ['Certifications', 'Google – Foundations of Project Management; English VSTEP B2 (2024).']],
+      sk: [['Content', 'Short-form video scripting, content marketing, PR and SEO writing'],
+        ['Production', 'Video shooting and editing, photography, event production'],
+        ['Platforms', 'TikTok, TikTok Shop, Shopee Video, social media management'],
+        ['Tools', 'Premiere Pro, CapCut, Canva, Notion, Remotion, OBS Studio'],
+        ['AI', 'Gemini, Claude'],
+        ['Certifications', 'Google – Foundations of Project Management, English VSTEP B2 (2024)']],
       work: [
         ['Filmed and edited 130+ TikTok and Shopee videos for 15+ brands; applied AI in post-production for 12+ commercial videos.',
          'Ran content for the SINGO and ShopCare channels; top videos reached 104,000 and 341,000 views.',
