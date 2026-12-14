@@ -24,7 +24,7 @@ const T = {
   vi: {
     lang: 'vi', file: 'Luu-Tin-Nghia-CV.pdf', title: 'CV Lưu Tín Nghĩa',
     role: 'Content Creator · Social Media & Video',
-    pitch: 'Content Creator **2 năm kinh nghiệm** ở agency digital marketing và sự kiện. Trực tiếp viết kịch bản, quay, dựng **130+ video** TikTok, Shopee cho 15+ thương hiệu; video cao nhất đạt **341.000 lượt xem**.',
+    pitch: 'Content Creator **1,5 năm kinh nghiệm** ở agency digital marketing, cùng nhiều dự án sự kiện. Trực tiếp viết kịch bản, quay, dựng **130+ video** TikTok, Shopee cho 15+ thương hiệu; video cao nhất đạt **341.000 lượt xem**.',
     h: { contact: 'Liên hệ', scan: 'Xem tác phẩm', ach: 'Thành tích', tools: 'Kỹ năng & công cụ', flow: 'Quy trình sản xuất', why: 'Vì sao chọn tôi', work: 'Kinh nghiệm làm việc', edu: 'Học vấn', extra: 'Hoạt động ngoại khoá' },
     portfolio: 'Portfolio',
     btn: 'Xem portfolio',
@@ -66,7 +66,7 @@ const T = {
         ['Công cụ', 'Premiere Pro, CapCut, Canva, Notion, Remotion, OBS Studio'],
         ['AI', 'Gemini, Claude'],
         ['Chứng chỉ', 'Google – Foundations of Project Management, tiếng Anh VSTEP B2 (2024)']],
-      summary: 'Content Creator 2 năm kinh nghiệm ở agency digital marketing và sự kiện. Trực tiếp viết kịch bản, quay, dựng 130+ video TikTok, Shopee cho 15+ thương hiệu; video cao nhất đạt 341.000 lượt xem. Thế mạnh: video ngắn cho TikTok Shop, vận hành kênh, viết PR chuẩn SEO.',
+      summary: 'Content Creator 1,5 năm kinh nghiệm ở agency digital marketing, cùng nhiều dự án sự kiện. Trực tiếp viết kịch bản, quay, dựng 130+ video TikTok, Shopee cho 15+ thương hiệu; video cao nhất đạt 341.000 lượt xem. Thế mạnh: video ngắn cho TikTok Shop, vận hành kênh, viết PR chuẩn SEO.',
       work: [
         ['Vận hành nội dung kênh SINGO (@singo.vn) và ShopCare; video cao nhất đạt 104.000 và 341.000 lượt xem.',
          'Quay và dựng 130+ video TikTok, Shopee cho 15+ thương hiệu; ứng dụng AI vào hậu kỳ 12+ video thương mại.',
@@ -84,7 +84,7 @@ const T = {
   en: {
     lang: 'en', file: 'Luu-Tin-Nghia-CV-EN.pdf', title: 'CV Luu Tin Nghia',
     role: 'Content Creator · Social Media & Video',
-    pitch: 'Content Creator with **2 years** in a digital marketing agency and live events. Scripted, filmed and edited **130+ videos** for TikTok and Shopee across 15+ brands; top video reached **341,000 views**.',
+    pitch: 'Content Creator with **1.5 years** in a digital marketing agency, plus several live event projects. Scripted, filmed and edited **130+ videos** for TikTok and Shopee across 15+ brands; top video reached **341,000 views**.',
     h: { contact: 'Contact', scan: 'See the work', ach: 'Achievements', tools: 'Skills & tools', flow: 'Production workflow', why: 'Why hire me', work: 'Work experience', edu: 'Education', extra: 'Extracurricular activities' },
     portfolio: 'Portfolio',
     btn: 'View portfolio',
@@ -126,7 +126,7 @@ const T = {
         ['Tools', 'Premiere Pro, CapCut, Canva, Notion, Remotion, OBS Studio'],
         ['AI', 'Gemini, Claude'],
         ['Certifications', 'Google – Foundations of Project Management, English VSTEP B2 (2024)']],
-      summary: 'Content Creator with 2 years in a digital marketing agency and live events. Scripted, filmed and edited 130+ TikTok and Shopee videos for 15+ brands; top video reached 341,000 views. Strengths: short-form video for TikTok Shop, channel operations and SEO PR writing.',
+      summary: 'Content Creator with 1.5 years in a digital marketing agency, plus several live event projects. Scripted, filmed and edited 130+ TikTok and Shopee videos for 15+ brands; top video reached 341,000 views. Strengths: short-form video for TikTok Shop, channel operations and SEO PR writing.',
       work: [
         ['Ran content for the SINGO (@singo.vn) and ShopCare channels; top videos reached 104,000 and 341,000 views.',
          'Filmed and edited 130+ TikTok and Shopee videos for 15+ brands; applied AI in post-production for 12+ commercial videos.',
