@@ -33,10 +33,10 @@ const T = {
     lang: 'vi', file: 'Luu-Tin-Nghia-CV.pdf', title: 'CV Lưu Tín Nghĩa',
     role: 'Content Creator · Social Media & Video',
     pitch: 'Tôi làm content **trọn vòng**: tự viết kịch bản, tự quay, tự dựng và theo dõi kênh sau khi đăng. Hai năm ở agency và sự kiện giúp tôi quen nhịp làm cho nhiều thương hiệu cùng lúc mà vẫn giữ đúng ý tưởng ban đầu.',
-    h: { contact: 'Liên hệ', scan: 'Xem tác phẩm', ach: 'Thành tích mở khoá', tools: 'Công cụ', flow: 'Quy trình · 1 người, 5 bước', why: 'Vì sao chọn tôi', work: 'Kinh nghiệm làm việc', edu: 'Học vấn', extra: 'Hoạt động ngoại khoá' },
+    h: { contact: 'Liên hệ', scan: 'Xem tác phẩm', ach: 'Thành tích mở khoá', tools: 'Công cụ', flow: 'Cách tôi làm một video', why: 'Vì sao chọn tôi', work: 'Kinh nghiệm làm việc', edu: 'Học vấn', extra: 'Hoạt động ngoại khoá' },
     portfolio: 'Portfolio',
     scan: ['Quét để xem', '46 video, ảnh và thiết kế thật'],
-    flow: [['01', 'Ý tưởng', '15+', 'thương hiệu'], ['02', 'Kịch bản', '240+', 'kịch bản · 49 bài PR SEO'], ['03', 'Quay', '130+', 'video'], ['04', 'Dựng', '12+', 'video hậu kỳ AI'], ['05', 'Đăng & đo', '341K', 'lượt xem cao nhất']],
+    flow: [['1', 'Ý tưởng', 'Đọc brief, tìm insight người xem'], ['2', 'Kịch bản', 'Hook, lời thoại, shot list'], ['3', 'Quay', 'Ánh sáng, khung hình, âm thanh'], ['4', 'Dựng', 'Nhịp, phụ đề, công cụ AI'], ['5', 'Đăng & đo', 'Đọc số liệu, chỉnh video sau']],
     why: [
       ['camera', 'Không rơi ý giữa các khâu', 'Kịch bản, quay, dựng do một người làm, nên bản cuối giữ đúng tinh thần bản nháp.'],
       ['coin', 'Làm vì kết quả', 'Vận hành kênh thật cho SINGO, ShopCare và CEO Phan Thành; có video vượt 100.000 lượt xem.'],
@@ -70,10 +70,10 @@ const T = {
     lang: 'en', file: 'Luu-Tin-Nghia-CV-EN.pdf', title: 'CV Luu Tin Nghia',
     role: 'Content Creator · Social Media & Video',
     pitch: 'I make content **end to end**: I write the script, shoot, edit and track the channel after posting. Two years in an agency and on live events taught me to handle many brands at once without losing the original idea.',
-    h: { contact: 'Contact', scan: 'See the work', ach: 'Achievements unlocked', tools: 'Tools', flow: 'My workflow · 1 person, 5 steps', why: 'Why hire me', work: 'Work experience', edu: 'Education', extra: 'Extracurricular activities' },
+    h: { contact: 'Contact', scan: 'See the work', ach: 'Achievements unlocked', tools: 'Tools', flow: 'How I make a video', why: 'Why hire me', work: 'Work experience', edu: 'Education', extra: 'Extracurricular activities' },
     portfolio: 'Portfolio',
     scan: ['Scan to watch', '46 real videos, photos and designs'],
-    flow: [['01', 'Idea', '15+', 'brands'], ['02', 'Script', '240+', 'scripts · 49 SEO PR articles'], ['03', 'Shoot', '130+', 'videos'], ['04', 'Edit', '12+', 'AI post-produced'], ['05', 'Post & track', '341K', 'top video views']],
+    flow: [['1', 'Idea', 'Read the brief, find the insight'], ['2', 'Script', 'Hook, lines and shot list'], ['3', 'Shoot', 'Light, framing and sound'], ['4', 'Edit', 'Pacing, captions, AI tools'], ['5', 'Post & learn', 'Read the data, refine the next']],
     why: [
       ['camera', 'No idea lost between steps', 'Script, shoot and edit by one person, so the final cut stays true to the draft.'],
       ['coin', 'Built for results', 'Ran real channels for SINGO, ShopCare and a CEO; two videos passed 100K views.'],
@@ -162,14 +162,13 @@ h1 em{font-style:normal;color:var(--mint)}
 .deco{display:flex;flex-direction:column;align-items:flex-end;gap:2mm;padding-top:1mm}
 .deco .rocket{width:7mm;height:11mm;transform:rotate(35deg)}
 .deco .tw{width:4mm;height:4mm}
-.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:2.6mm}
-.flow div{position:relative;background:linear-gradient(160deg,#1a2268,#11132b);border:1px solid var(--line);border-radius:2mm;padding:1.8mm 2mm 1.9mm}
-.flow div:not(:last-child)::after{content:"";position:absolute;right:-2.5mm;top:50%;width:2.2mm;height:2.6mm;margin-top:-1.3mm;background:var(--sun);clip-path:polygon(0 0,0 100%,100% 50%)}
-.flow small{display:block;font:5.6pt/1 'Press Start 2P',monospace;color:var(--sun)}
-.flow em{display:block;font-style:normal;font-weight:700;font-size:8.4pt;margin-top:1.1mm;color:#fff}
-.flow strong{display:block;font-size:13.5pt;line-height:1;color:var(--mint);font-weight:800;margin-top:1mm}
-.flow span{display:block;font-size:7.2pt;color:var(--mute);margin-top:.6mm;line-height:1.2}
-.flow div:last-child{border-color:var(--pink)}.flow div:last-child strong{color:var(--pink)}
+.flow{position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:2.4mm;margin-top:.6mm}
+.flow::before{content:"";position:absolute;left:4mm;right:calc(20% - 1mm);top:2.6mm;height:.5mm;background:repeating-linear-gradient(90deg,var(--mint) 0 1.2mm,transparent 1.2mm 2.2mm);opacity:.55}
+.flow div{position:relative}
+.flow b{position:relative;display:grid;place-items:center;width:5.2mm;height:5.2mm;background:#0b0d22;border:.45mm solid var(--mint);font:5.6pt/1 'Press Start 2P',monospace;color:var(--mint);box-shadow:.6mm .6mm 0 rgba(144,228,228,.25)}
+.flow div:last-child b{border-color:var(--pink);color:var(--pink);box-shadow:.6mm .6mm 0 rgba(252,0,150,.3)}
+.flow em{display:block;font-style:normal;font-weight:700;font-size:8.6pt;margin-top:1.6mm;color:#fff}
+.flow span{display:block;font-size:7.4pt;color:var(--mute);margin-top:.5mm;line-height:1.3}
 .why{display:grid;grid-template-columns:repeat(3,1fr);gap:2.6mm}
 .why div{border-left:.7mm solid var(--pink);padding:.4mm 0 .4mm 2.4mm}
 .why b{display:flex;align-items:center;gap:1.5mm;font-size:8.9pt;color:#fff;line-height:1.25}
@@ -216,7 +215,7 @@ function render(t) {
     <span class="role">${t.role}</span>
   </div><div class="deco">${px('rocket', 'rocket')}${px('twinkle', 'tw')}</div></div>
   <p class="pitch">${rich(t.pitch)}</p>
-  <section>${H('flow', 'pad')}<div class="flow">${t.flow.map(([i, s, n, l]) => `<div><small>${i}</small><em>${s}</em><strong>${n}</strong><span>${esc(l)}</span></div>`).join('')}</div></section>
+  <section>${H('flow', 'pad')}<div class="flow">${t.flow.map(([i, s, l]) => `<div><b>${i}</b><em>${s}</em><span>${esc(l)}</span></div>`).join('')}</div></section>
   <section>${H('why', 'rocket')}<div class="why">${t.why.map(([ic, b, p]) => `<div><b>${px(ic)}${esc(b)}</b><p>${esc(p)}</p></div>`).join('')}</div></section>
   <section>${H('work', 'camera')}${t.work.map(job).join('')}</section>
   <section>${H('extra', 'heart')}${t.extra.map(job).join('')}</section>
