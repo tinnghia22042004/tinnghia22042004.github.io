@@ -8,3 +8,8 @@ dist
 .preview/
 hero-check.png
 cover-check.png
+
+# CV theo từng tin tuyển dụng (riêng tư, không đưa lên repo công khai)
+cv/out/
+cv/jobs/*
+!cv/jobs/_mau.json

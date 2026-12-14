@@ -58,7 +58,7 @@ const T = {
         '**Khắc Xuân 2023:** điều phối ánh sáng, hình ảnh, âm thanh; lập kịch bản kỹ thuật; quản lý team 10 người; thiết kế visual cho ca sĩ Yuno BigBoi.',
         '**Nhiếp ảnh Về Nhà (2019 – 2020), 18 độ Xuân (2021);** mùa 2021 có HIEUTHUHAI và GERDNANG.' ] },
     ],
-    ats: { file: 'Luu-Tin-Nghia-CV-ATS.pdf', edu: 'Học vấn', exp: 'Kinh nghiệm làm việc', lead: 'Hoạt động & vai trò lãnh đạo', skills: 'Kỹ năng',
+    ats: { file: 'Luu-Tin-Nghia-CV-ATS.pdf', sumh: 'Tóm tắt', edu: 'Học vấn', exp: 'Kinh nghiệm làm việc', lead: 'Hoạt động & vai trò lãnh đạo', skills: 'Kỹ năng',
       degree: 'Cử nhân Quan hệ công chúng', gpa: 'GPA: 3,53/4,0. Học bổng Tài năng 50% toàn khoá.',
       sk: [['Nội dung', 'Viết kịch bản video ngắn, content marketing, PR và bài viết chuẩn SEO'],
         ['Sản xuất', 'Quay và dựng video, nhiếp ảnh, sản xuất sự kiện'],
@@ -117,7 +117,7 @@ const T = {
         '**Khắc Xuân 2023:** coordinated lighting, visuals and sound; wrote the technical run of show; led a team of 10; designed a visual for singer Yuno BigBoi.',
         '**Photographer for Về Nhà (2019 – 2020) and 18 độ Xuân (2021);** 2021 featured HIEUTHUHAI and GERDNANG.' ] },
     ],
-    ats: { file: 'Luu-Tin-Nghia-CV-EN-ATS.pdf', edu: 'Education', exp: 'Experience', lead: 'Leadership & Activities', skills: 'Skills',
+    ats: { file: 'Luu-Tin-Nghia-CV-EN-ATS.pdf', sumh: 'Summary', edu: 'Education', exp: 'Experience', lead: 'Leadership & Activities', skills: 'Skills',
       degree: 'Bachelor of Public Relations', gpa: 'GPA: 3.53/4.0. 50% Talent Scholarship for the full program.',
       sk: [['Content', 'Short-form video scripting, content marketing, PR and SEO writing'],
         ['Production', 'Video shooting and editing, photography, event production'],
@@ -287,6 +287,7 @@ function renderAts(t) {
 <header><h1>Lưu Tín Nghĩa</h1>
 <p class="ct">${t.city} • <a href="mailto:${EMAIL}">${EMAIL}</a> • <a href="tel:${PHONE.replace(/ /g, '')}">${PHONE}</a></p>
 <p class="ct"><a href="https://www.${LINKEDIN}">${LINKEDIN}</a> • <a href="https://${SITE}">${SITE}</a></p></header>
+${A.summary ? `<h2>${A.sumh}</h2><p>${esc(A.summary)}</p>` : ''}
 <h2>${A.edu}</h2>
 <div class="job"><div class="row"><b>${t.edu.org}</b><span>${t.edu.time}</span></div><div class="row"><i>${A.degree}</i></div><ul><li>${A.gpa}</li></ul></div>
 <h2>${A.exp}</h2>${t.work.map((j, i) => job(j, A.work[i])).join('')}
@@ -316,6 +317,29 @@ let HI
 }
 const page = await browser.newPage({ viewport: { width: 794, height: 1123 } })
 let ok = true
+
+// CV theo từng tin tuyển dụng: node cv/build.mjs --job cv/jobs/<ten>.json
+// File JSON chỉ ghi phần cần đổi so với bản chung (xem cv/jobs/_mau.json). Kết quả nằm ở cv/out/, không đưa lên portfolio.
+const jobArg = process.argv.indexOf('--job')
+if (jobArg > 0) {
+  const { mkdirSync } = await import('node:fs')
+  const J = JSON.parse(readFileSync(process.argv[jobArg + 1], 'utf8'))
+  const merge = (a, b) => { for (const [k, v] of Object.entries(b)) a[k] = v && typeof v === 'object' && !Array.isArray(v) && a[k] ? merge({ ...a[k] }, v) : v; return a }
+  const t = merge(structuredClone(T[J.lang || 'vi']), J.cv || {})
+  mkdirSync(here('./out'), { recursive: true })
+  const base = here(`./out/${J.slug}`)
+  for (const [kind, html] of [['', render(t)], ['-harvard', renderAts(t)]]) {
+    await page.emulateMedia({ media: 'print' })
+    await page.setContent(html, { waitUntil: 'networkidle' })
+    await page.evaluate(() => document.fonts.ready)
+    await page.pdf({ path: `${base}${kind}.pdf`, format: 'A4', printBackground: true, preferCSSPageSize: true })
+    const n = (await require('pdf-lib').PDFDocument.load(readFileSync(`${base}${kind}.pdf`))).getPageCount()
+    console.log(`cv/out/${J.slug}${kind}.pdf`, 'trang:', n)
+    if (n !== 1) process.exitCode = 1
+  }
+  await browser.close()
+  process.exit()
+}
 for (const t of Object.values(T)) {
   const html = render(t)
   writeFileSync(here(`./cv-${t.lang}.html`), html)
