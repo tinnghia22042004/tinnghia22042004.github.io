@@ -106,8 +106,7 @@ li,.pitch{text-wrap:pretty}
 body{font:9.6pt/1.42 'Be Vietnam Pro',sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact;overflow:hidden;position:relative;
 background:
  radial-gradient(ellipse 70% 40% at 0% 0%,rgba(42,60,245,.3),transparent 70%),
- radial-gradient(ellipse 55% 35% at 100% 55%,rgba(252,0,150,.06),transparent 70%),
- radial-gradient(ellipse 60% 30% at 30% 100%,rgba(144,228,228,.12),transparent 70%),
+ radial-gradient(ellipse 60% 30% at 30% 100%,rgba(144,228,228,.07),transparent 70%),
  var(--bg)}
 body::before,body::after{content:"";position:absolute;left:0;right:0;pointer-events:none;z-index:0;
  background:radial-gradient(1.2px 1.2px at 24px 9px,#fff 60%,transparent 62%) 0 0/190px 34px,
@@ -115,31 +114,31 @@ body::before,body::after{content:"";position:absolute;left:0;right:0;pointer-eve
  radial-gradient(1.4px 1.4px at 150px 5px,#fff 60%,transparent 62%) 0 0/190px 34px,
  radial-gradient(.9px .9px at 60px 28px,#ffd 60%,transparent 62%) 0 0/230px 34px}
 body::before{top:0;height:9mm}
-body::after{bottom:0;height:9mm;transform:scaleX(-1)}
+body::before{opacity:.55}body::after{display:none}
 .px{display:inline-block;shape-rendering:crispEdges;vertical-align:middle}
 .page{position:relative;z-index:1;display:grid;grid-template-columns:60mm 1fr;height:296mm;overflow:hidden}
-aside{padding:12mm 5.5mm 10mm 9mm;display:flex;flex-direction:column;gap:8.4mm;border-right:1px dashed rgba(144,228,228,.25);background:rgba(11,13,38,.55)}
+aside{padding:12mm 5.5mm 10mm 9mm;display:flex;flex-direction:column;gap:8.4mm;border-right:1px solid rgba(144,228,228,.12);background:rgba(11,13,38,.45)}
 main{padding:12mm 10mm 8mm 7.5mm;display:flex;flex-direction:column;gap:6.6mm;position:relative}
 .photo{position:relative;width:42mm;margin-left:1mm}
 .photo .frame{width:42mm;height:46mm;overflow:hidden;background:var(--mint);padding:.6mm;clip-path:polygon(0 1.6mm,1.6mm 1.6mm,1.6mm 0,calc(100% - 1.6mm) 0,calc(100% - 1.6mm) 1.6mm,100% 1.6mm,100% calc(100% - 1.6mm),calc(100% - 1.6mm) calc(100% - 1.6mm),calc(100% - 1.6mm) 100%,1.6mm 100%,1.6mm calc(100% - 1.6mm),0 calc(100% - 1.6mm))}
 .photo .frame img{clip-path:inherit}
 .photo img{width:100%;height:100%;object-fit:cover;object-position:60% 40%}
-.photo .cat{position:absolute;left:-5mm;bottom:-4mm;width:15mm;height:11.5mm}
+.photo .cat{position:absolute;left:-4mm;bottom:-3.5mm;width:11mm;height:8.5mm}
 .photo .say{position:absolute;left:8mm;bottom:5.5mm;font:6.5pt/1 'Press Start 2P',monospace;color:var(--dark);background:#fff;padding:1.4mm 1.8mm;box-shadow:0 -.6mm 0 #fff,0 .6mm 0 #fff,-.6mm 0 0 #fff,.6mm 0 0 #fff,0 0 0 1.2mm var(--dark)}
 h2{display:flex;align-items:center;gap:2mm;font-size:9.3pt;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--mint);margin-bottom:1.7mm}
 h2 .cur{flex:none;width:1.9mm;height:2.6mm;background:var(--pink);clip-path:polygon(0 0,0 100%,100% 50%)}
-h2::after{content:"";flex:1;height:2px;margin-left:1mm;background:repeating-linear-gradient(90deg,rgba(144,228,228,.45) 0 3px,transparent 3px 6px)}
+h2::after{content:"";flex:1;height:1px;margin-left:1.5mm;background:rgba(144,228,228,.18)}
 aside h2::after{display:none}
 .contact a{display:flex;align-items:center;gap:1.8mm;color:var(--ink);text-decoration:none;font-size:8.7pt;margin-bottom:1.2mm}
-.contact i{flex:none;width:1.6mm;height:1.6mm;background:var(--mint);display:inline-block}
+.contact a i{flex:none;width:1.6mm;height:1.6mm;background:var(--mint);display:inline-block}
 .contact a.site{color:var(--mint);font-weight:600}
 .contact a.pbtn{display:inline-flex;width:auto;align-items:center;gap:1.8mm;margin:2.2mm 0 0;padding:1.5mm 3.6mm 1.4mm 3mm;color:var(--dark);text-decoration:none;font-weight:800;font-size:8.6pt;letter-spacing:.02em;background:var(--mint);box-shadow:inset 0 -.7mm 0 #3c9a9a;clip-path:polygon(0 .8mm,.8mm .8mm,.8mm 0,calc(100% - .8mm) 0,calc(100% - .8mm) .8mm,100% .8mm,100% calc(100% - .8mm),calc(100% - .8mm) calc(100% - .8mm),calc(100% - .8mm) 100%,.8mm 100%,.8mm calc(100% - .8mm),0 calc(100% - .8mm))}
 .pbtn span{font:5.4pt/1 'Press Start 2P',monospace}
 .ach{display:flex;flex-direction:column;gap:2.4mm}
 .ach div{display:grid;grid-template-columns:14mm 1fr;align-items:center;gap:1.8mm;font-size:8.3pt;line-height:1.25;color:#dde0f2}
 .ach strong{font:8pt/1 'Press Start 2P',monospace;color:var(--sun);letter-spacing:-.2px}
-.inv{display:grid;grid-template-columns:1fr 1fr;gap:1.6mm}
-.inv span{border:1px solid rgba(144,228,228,.35);background:#0d0f26;padding:1mm 1.8mm;font-size:7.8pt;box-shadow:inset 0 -.6mm 0 rgba(144,228,228,.12)}
+.inv{display:grid;grid-template-columns:1fr 1fr;gap:1.4mm 2mm}
+.inv span{display:flex;align-items:center;gap:1.6mm;font-size:8.2pt;color:#dde0f2}.inv span::before{content:"";flex:none;width:1.3mm;height:1.3mm;background:var(--mint);opacity:.7}
 .head{display:flex;justify-content:space-between;align-items:flex-start;gap:4mm}
 .hi{font:6.6pt/1 'Press Start 2P',monospace;color:var(--sun);margin-bottom:2.2mm;letter-spacing:.5px}
 h1{font-size:28pt;line-height:1;font-weight:800;letter-spacing:-.01em;text-transform:uppercase}
@@ -174,7 +173,7 @@ li{position:relative;padding-left:4mm;margin-bottom:1.3mm;color:#dde0f2;font-siz
 li::before{content:"";position:absolute;left:0;top:1.8mm;width:1.6mm;height:1.6mm;background:var(--mint)}
 li b{color:#fff}
 .edu b{display:block;font-size:9.4pt;color:#fff}.edu time{display:block;font:6pt/1 'Press Start 2P',monospace;color:var(--sun);margin:1mm 0 1.2mm}.edu p{font-size:8.3pt;color:#dde0f2;line-height:1.35}.edu p.c{color:var(--mute);font-size:7.9pt;margin-top:.8mm}
-.foot{margin-top:auto;display:flex;align-items:center;gap:3mm;color:var(--mute);font-size:7.6pt;border-top:1px dashed rgba(144,228,228,.25);padding-top:2mm}
+.foot{margin-top:auto;display:flex;align-items:center;gap:3mm;color:var(--mute);font-size:7.6pt;border-top:1px solid rgba(144,228,228,.14);padding-top:2mm}
 .foot b{font:6pt/1 'Press Start 2P',monospace;color:var(--sun)}
 .foot a{color:var(--mint);font-weight:600;text-decoration:none}
 `
@@ -186,7 +185,7 @@ function render(t) {
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&family=Press+Start+2P&display=block">
 <style>${CSS}</style></head><body><div class="page">
 <aside>
-  <div class="photo"><div class="frame"><img src="${photo}" alt=""></div><span class="say">HI!</span>${px('cat', 'cat')}</div>
+  <div class="photo"><div class="frame"><img src="${photo}" alt=""></div>${px('cat', 'cat')}</div>
   <section class="contact">${H('contact')}
     <a href="mailto:${EMAIL}"><i></i>${EMAIL}</a>
     <a href="tel:${PHONE.replace(/ /g, '')}"><i></i>${PHONE}</a>
@@ -201,7 +200,7 @@ function render(t) {
     <p class="hi">PLAYER 1 · READY</p>
     <h1>Lưu Tín <em>Nghĩa</em></h1>
     <span class="role">${t.role}</span>
-  </div><div class="deco">${px('rocket', 'rocket')}</div></div>
+  </div></div>
   <p class="pitch">${rich(t.pitch)}</p>
   <section>${H('flow')}<div class="flow">${t.flow.map(([i, s, l]) => `<div><b>${i}</b><em>${s}</em><span>${esc(l)}</span></div>`).join('')}</div></section>
 
