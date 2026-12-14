@@ -128,7 +128,7 @@ body::after{bottom:0;height:9mm;transform:scaleX(-1)}
 .px{display:inline-block;shape-rendering:crispEdges;vertical-align:middle}
 .page{position:relative;z-index:1;display:grid;grid-template-columns:60mm 1fr;height:296mm;overflow:hidden}
 aside{padding:12mm 5.5mm 9mm 9mm;display:flex;flex-direction:column;gap:5.2mm;border-right:1px dashed rgba(144,228,228,.25);background:rgba(11,13,38,.55)}
-main{padding:12mm 10mm 8mm 7.5mm;display:flex;flex-direction:column;gap:4.2mm;position:relative}
+main{padding:12mm 10mm 8mm 7.5mm;display:flex;flex-direction:column;gap:6.6mm;position:relative}
 .photo{position:relative;width:42mm;margin-left:1mm}
 .photo .frame{width:42mm;height:46mm;border-radius:5mm;overflow:hidden;border:.6mm solid var(--mint);box-shadow:0 0 0 1.6mm rgba(144,228,228,.13)}
 .photo img{width:100%;height:100%;object-fit:cover;object-position:60% 40%}
@@ -157,7 +157,7 @@ aside h2::after{display:none}
 h1{font-size:28pt;line-height:1;font-weight:800;letter-spacing:-.01em;text-transform:uppercase}
 h1 em{font-style:normal;color:var(--mint)}
 .role{display:inline-block;margin-top:2.2mm;background:var(--pink);color:var(--dark);font-weight:800;font-size:8.3pt;padding:1mm 2.6mm;box-shadow:0 .8mm 0 #9e005e}
-.pitch{margin-top:2.8mm;color:#d9dcf0;font-size:9.4pt;line-height:1.45}
+.pitch{margin-top:3.4mm;color:#d9dcf0;font-size:9.8pt;line-height:1.55}
 .pitch b{color:var(--mint)}
 .deco{display:flex;flex-direction:column;align-items:flex-end;gap:2mm;padding-top:1mm}
 .deco .rocket{width:7mm;height:11mm;transform:rotate(35deg)}
@@ -167,22 +167,22 @@ h1 em{font-style:normal;color:var(--mint)}
 .flow div{position:relative}
 .flow b{position:relative;display:grid;place-items:center;width:5.2mm;height:5.2mm;background:#0b0d22;border:.45mm solid var(--mint);font:5.6pt/1 'Press Start 2P',monospace;color:var(--mint);box-shadow:.6mm .6mm 0 rgba(144,228,228,.25)}
 .flow div:last-child b{border-color:var(--pink);color:var(--pink);box-shadow:.6mm .6mm 0 rgba(252,0,150,.3)}
-.flow em{display:block;font-style:normal;font-weight:700;font-size:8.6pt;margin-top:1.6mm;color:#fff}
-.flow span{display:block;font-size:7.4pt;color:var(--mute);margin-top:.5mm;line-height:1.3}
+.flow em{display:block;font-style:normal;font-weight:700;font-size:9.2pt;margin-top:2mm;color:#fff}
+.flow span{display:block;font-size:7.9pt;color:var(--mute);margin-top:.7mm;line-height:1.35}
 .why{display:grid;grid-template-columns:repeat(3,1fr);gap:2.6mm}
 .why div{border-left:.7mm solid var(--pink);padding:.4mm 0 .4mm 2.4mm}
 .why b{display:flex;align-items:center;gap:1.5mm;font-size:8.9pt;color:#fff;line-height:1.25}
 .why b .px{flex:none;width:4mm;height:3.4mm}
 .why p{font-size:8.1pt;color:var(--mute);margin-top:.8mm;line-height:1.35}
-.job{margin-bottom:2.6mm}
+.job{margin-bottom:4.6mm}
 .job:last-child{margin-bottom:0}
 .jh{display:flex;justify-content:space-between;align-items:baseline;gap:3mm}
 .jh b{font-size:10.1pt;color:#fff}
 .jh time{flex:none;font:6.2pt/1 'Press Start 2P',monospace;color:var(--sun);letter-spacing:.2px}
 .jr{color:var(--pink);font-weight:600;font-size:9pt;margin-top:.3mm}
 .js{color:var(--mute);font-size:7.9pt}
-ul{list-style:none;margin-top:1mm}
-li{position:relative;padding-left:4mm;margin-bottom:.8mm;color:#dde0f2;font-size:8.95pt;line-height:1.38}
+ul{list-style:none;margin-top:1.6mm}
+li{position:relative;padding-left:4mm;margin-bottom:1.3mm;color:#dde0f2;font-size:9.4pt;line-height:1.48}
 li::before{content:"";position:absolute;left:0;top:1.8mm;width:1.6mm;height:1.6mm;background:var(--mint)}
 li b{color:#fff}
 .edu b{display:block;font-size:9.4pt;color:#fff}.edu time{display:block;font:6pt/1 'Press Start 2P',monospace;color:var(--sun);margin:1mm 0 1.2mm}.edu p{font-size:8.3pt;color:#dde0f2;line-height:1.35}.edu p.c{color:var(--mute);font-size:7.9pt;margin-top:.8mm}
@@ -216,7 +216,7 @@ function render(t) {
   </div><div class="deco">${px('rocket', 'rocket')}${px('twinkle', 'tw')}</div></div>
   <p class="pitch">${rich(t.pitch)}</p>
   <section>${H('flow', 'pad')}<div class="flow">${t.flow.map(([i, s, l]) => `<div><b>${i}</b><em>${s}</em><span>${esc(l)}</span></div>`).join('')}</div></section>
-  <section>${H('why', 'rocket')}<div class="why">${t.why.map(([ic, b, p]) => `<div><b>${px(ic)}${esc(b)}</b><p>${esc(p)}</p></div>`).join('')}</div></section>
+
   <section>${H('work', 'camera')}${t.work.map(job).join('')}</section>
   <section>${H('extra', 'heart')}${t.extra.map(job).join('')}</section>
   <div class="foot">${px('heart', 'heart')}<span>${esc(t.foot)} <a href="https://${SITE}">${SITE}</a></span></div>
