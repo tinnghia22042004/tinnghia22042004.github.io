@@ -1,11 +1,11 @@
 // Dựng CV tiếng Việt và tiếng Anh (A4, 1 trang) theo theme galaxy + pixel 8-bit của portfolio.
-// Chạy: node cv/build.mjs   → cv/cv-vi.html, cv/cv-en.html, public/Luu-Tin-Nghia-CV.pdf, public/Luu-Tin-Nghia-CV-EN.pdf
-// Cần Playwright và qrcode (đã có sẵn trong môi trường; máy khác: npm i -D playwright && npx playwright install chromium).
+// Chạy: node cv/build.mjs   → cv/cv-vi.html, cv/cv-en.html, public/Luu-Tin-Nghia-CV.pdf, public/Luu-Tin-Nghia-CV-EN.pdf,
+//                              public/cv/cv-vi.jpg, public/cv/cv-en.jpg (ảnh cho trang /cv/)
+// Cần Playwright (đã có sẵn trong môi trường; máy khác: npm i -D playwright && npx playwright install chromium).
 import { readFileSync, writeFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import { createRequire } from 'node:module'
 const require = createRequire(import.meta.url)
-const QRCode = require('qrcode')
 
 const here = (p) => fileURLToPath(new URL(p, import.meta.url))
 const S = JSON.parse(readFileSync(here('./sprites.json'), 'utf8'))
@@ -19,23 +19,14 @@ const SITE = 'tinnghia22042004.github.io'
 const EMAIL = 'tinnghia.work@gmail.com'
 const PHONE = '0964 317 356'
 
-const QR_URL = `https://${SITE}/#du-an`
-const qrSvg = () => {
-  const m = QRCode.create(QR_URL, { errorCorrectionLevel: 'M' }).modules
-  const n = m.size, q = 2
-  let d = ''
-  for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) if (m.get(x, y)) d += `M${x + q} ${y + q}h1v1h-1z`
-  return `<svg class="qr" viewBox="0 0 ${n + q * 2} ${n + q * 2}" shape-rendering="crispEdges" aria-label="QR ${SITE}"><rect width="100%" height="100%" fill="#fff"/><path d="${d}" fill="#07070f"/></svg>`
-}
-
 const T = {
   vi: {
     lang: 'vi', file: 'Luu-Tin-Nghia-CV.pdf', title: 'CV Lưu Tín Nghĩa',
     role: 'Content Creator · Social Media & Video',
     pitch: 'Tôi làm content **trọn vòng**: tự viết kịch bản, tự quay, tự dựng và theo dõi kênh sau khi đăng. Hai năm ở agency và sự kiện giúp tôi quen nhịp làm cho nhiều thương hiệu cùng lúc mà vẫn giữ đúng ý tưởng ban đầu.',
-    h: { contact: 'Liên hệ', scan: 'Xem tác phẩm', ach: 'Thành tích mở khoá', tools: 'Công cụ', flow: 'Cách tôi làm một video', why: 'Vì sao chọn tôi', work: 'Kinh nghiệm làm việc', edu: 'Học vấn', extra: 'Hoạt động ngoại khoá' },
+    h: { contact: 'Liên hệ', scan: 'Xem tác phẩm', ach: 'Thành tích', tools: 'Hành trang', flow: 'Cách tôi làm một video', why: 'Vì sao chọn tôi', work: 'Kinh nghiệm làm việc', edu: 'Học vấn', extra: 'Hoạt động ngoại khoá' },
     portfolio: 'Portfolio',
-    scan: ['Quét để xem', '46 video, ảnh và thiết kế thật'],
+    btn: 'Xem portfolio',
     flow: [['1', 'Ý tưởng', 'Đọc brief, tìm insight người xem'], ['2', 'Kịch bản', 'Hook, lời thoại, shot list'], ['3', 'Quay', 'Ánh sáng, khung hình, âm thanh'], ['4', 'Dựng', 'Nhịp, phụ đề, công cụ AI'], ['5', 'Đăng & đo', 'Đọc số liệu, chỉnh video sau']],
     why: [
       ['camera', 'Không rơi ý giữa các khâu', 'Kịch bản, quay, dựng do một người làm, nên bản cuối giữ đúng tinh thần bản nháp.'],
@@ -70,9 +61,9 @@ const T = {
     lang: 'en', file: 'Luu-Tin-Nghia-CV-EN.pdf', title: 'CV Luu Tin Nghia',
     role: 'Content Creator · Social Media & Video',
     pitch: 'I make content **end to end**: I write the script, shoot, edit and track the channel after posting. Two years in an agency and on live events taught me to handle many brands at once without losing the original idea.',
-    h: { contact: 'Contact', scan: 'See the work', ach: 'Achievements unlocked', tools: 'Tools', flow: 'How I make a video', why: 'Why hire me', work: 'Work experience', edu: 'Education', extra: 'Extracurricular activities' },
+    h: { contact: 'Contact', scan: 'See the work', ach: 'Achievements', tools: 'Inventory', flow: 'How I make a video', why: 'Why hire me', work: 'Work experience', edu: 'Education', extra: 'Extracurricular activities' },
     portfolio: 'Portfolio',
-    scan: ['Scan to watch', '46 real videos, photos and designs'],
+    btn: 'View portfolio',
     flow: [['1', 'Idea', 'Read the brief, find the insight'], ['2', 'Script', 'Hook, lines and shot list'], ['3', 'Shoot', 'Light, framing and sound'], ['4', 'Edit', 'Pacing, captions, AI tools'], ['5', 'Post & learn', 'Read the data, refine the next']],
     why: [
       ['camera', 'No idea lost between steps', 'Script, shoot and edit by one person, so the final cut stays true to the draft.'],
@@ -111,7 +102,7 @@ const CSS = `
 :root{--bg:#06070f;--ink:#f3f4ff;--mute:#aab0cc;--line:rgba(144,228,228,.2);--mint:#90e4e4;--pink:#fc0096;--sun:#fcc600;--dark:#07070f}
 html{background:#06070f}
 html,body{width:210mm;height:296mm}
-li,.pitch,.why p,.scan p{text-wrap:pretty}
+li,.pitch{text-wrap:pretty}
 body{font:9.6pt/1.42 'Be Vietnam Pro',sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact;overflow:hidden;position:relative;
 background:
  radial-gradient(ellipse 70% 40% at 0% 0%,rgba(42,60,245,.42),transparent 70%),
@@ -127,31 +118,30 @@ body::before{top:0;height:9mm}
 body::after{bottom:0;height:9mm;transform:scaleX(-1)}
 .px{display:inline-block;shape-rendering:crispEdges;vertical-align:middle}
 .page{position:relative;z-index:1;display:grid;grid-template-columns:60mm 1fr;height:296mm;overflow:hidden}
-aside{padding:12mm 5.5mm 9mm 9mm;display:flex;flex-direction:column;gap:5.2mm;border-right:1px dashed rgba(144,228,228,.25);background:rgba(11,13,38,.55)}
+aside{padding:12mm 5.5mm 10mm 9mm;display:flex;flex-direction:column;gap:8.4mm;border-right:1px dashed rgba(144,228,228,.25);background:rgba(11,13,38,.55)}
 main{padding:12mm 10mm 8mm 7.5mm;display:flex;flex-direction:column;gap:6.6mm;position:relative}
 .photo{position:relative;width:42mm;margin-left:1mm}
-.photo .frame{width:42mm;height:46mm;border-radius:5mm;overflow:hidden;border:.6mm solid var(--mint);box-shadow:0 0 0 1.6mm rgba(144,228,228,.13)}
+.photo .frame{width:42mm;height:46mm;overflow:hidden;background:var(--mint);padding:.6mm;clip-path:polygon(0 1.6mm,1.6mm 1.6mm,1.6mm 0,calc(100% - 1.6mm) 0,calc(100% - 1.6mm) 1.6mm,100% 1.6mm,100% calc(100% - 1.6mm),calc(100% - 1.6mm) calc(100% - 1.6mm),calc(100% - 1.6mm) 100%,1.6mm 100%,1.6mm calc(100% - 1.6mm),0 calc(100% - 1.6mm))}
+.photo .frame img{clip-path:inherit}
 .photo img{width:100%;height:100%;object-fit:cover;object-position:60% 40%}
 .photo .cat{position:absolute;left:-5mm;bottom:-4mm;width:15mm;height:11.5mm}
 .photo .say{position:absolute;left:8mm;bottom:5.5mm;font:6.5pt/1 'Press Start 2P',monospace;color:var(--dark);background:#fff;padding:1.4mm 1.8mm;box-shadow:0 -.6mm 0 #fff,0 .6mm 0 #fff,-.6mm 0 0 #fff,.6mm 0 0 #fff,0 0 0 1.2mm var(--dark)}
 h2{display:flex;align-items:center;gap:2mm;font-size:9.3pt;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--mint);margin-bottom:1.7mm}
-h2 .px{width:5mm;height:4.2mm}
+h2 .cur{flex:none;width:1.9mm;height:2.6mm;background:var(--pink);clip-path:polygon(0 0,0 100%,100% 50%)}
 h2::after{content:"";flex:1;height:2px;margin-left:1mm;background:repeating-linear-gradient(90deg,rgba(144,228,228,.45) 0 3px,transparent 3px 6px)}
 aside h2::after{display:none}
 .contact a{display:flex;align-items:center;gap:1.8mm;color:var(--ink);text-decoration:none;font-size:8.7pt;margin-bottom:1.2mm}
 .contact i{flex:none;width:2.2mm;height:2.2mm;background:var(--pink);display:inline-block}
 .contact a.site{color:var(--mint);font-weight:600}
-.scan{display:grid;grid-template-columns:22mm 1fr;gap:2.6mm;align-items:center;padding:2.4mm;border:.5mm solid var(--sun);background:rgba(252,198,0,.06);box-shadow:1mm 1mm 0 rgba(252,198,0,.35)}
-.scan a{display:block;line-height:0}.qr{width:22mm;height:22mm;display:block}
-.scan b{display:block;font-weight:800;font-size:9pt;line-height:1.2;text-transform:uppercase;color:var(--sun);margin-bottom:1mm}
-.scan p{font-size:8pt;line-height:1.35;color:#dde0f2}
-.ach{display:flex;flex-direction:column;gap:1.5mm}
+.contact a.pbtn{display:inline-flex;width:auto;align-items:center;gap:1.8mm;margin:2.2mm 0 0;padding:1.5mm 3.6mm 1.4mm 3mm;color:var(--dark);text-decoration:none;font-weight:800;font-size:8.6pt;letter-spacing:.02em;background:var(--mint);box-shadow:inset 0 -.7mm 0 #3c9a9a;clip-path:polygon(0 .8mm,.8mm .8mm,.8mm 0,calc(100% - .8mm) 0,calc(100% - .8mm) .8mm,100% .8mm,100% calc(100% - .8mm),calc(100% - .8mm) calc(100% - .8mm),calc(100% - .8mm) 100%,.8mm 100%,.8mm calc(100% - .8mm),0 calc(100% - .8mm))}
+.pbtn span{font:5.4pt/1 'Press Start 2P',monospace}
+.ach{display:flex;flex-direction:column;gap:2.4mm}
 .ach div{display:grid;grid-template-columns:12mm 1fr;align-items:center;gap:1.8mm;font-size:8.3pt;line-height:1.25;color:#dde0f2}
 .ach strong{font:7pt/1 'Press Start 2P',monospace;color:var(--dark);background:var(--mint);text-align:center;padding:1.3mm 0;box-shadow:0 .7mm 0 #3c9a9a}
 .ach div:nth-child(4) strong{background:var(--pink);color:#fff;box-shadow:0 .7mm 0 #9e005e}
 .ach div:nth-child(5) strong{background:var(--sun);box-shadow:0 .7mm 0 #9a7a00}
-.chips{display:flex;flex-wrap:wrap;gap:1.3mm}
-.chips span{border:1px solid rgba(144,228,228,.4);background:#11132b;padding:.6mm 1.9mm;font-size:7.7pt;border-radius:1.2mm}
+.inv{display:grid;grid-template-columns:1fr 1fr;gap:1.6mm}
+.inv span{border:1px solid rgba(144,228,228,.35);background:#0d0f26;padding:1mm 1.8mm;font-size:7.8pt;box-shadow:inset 0 -.6mm 0 rgba(144,228,228,.12)}
 .head{display:flex;justify-content:space-between;align-items:flex-start;gap:4mm}
 .hi{font:6.6pt/1 'Press Start 2P',monospace;color:var(--sun);margin-bottom:2.2mm;letter-spacing:.5px}
 h1{font-size:28pt;line-height:1;font-weight:800;letter-spacing:-.01em;text-transform:uppercase}
@@ -186,40 +176,40 @@ li{position:relative;padding-left:4mm;margin-bottom:1.3mm;color:#dde0f2;font-siz
 li::before{content:"";position:absolute;left:0;top:1.8mm;width:1.6mm;height:1.6mm;background:var(--mint)}
 li b{color:#fff}
 .edu b{display:block;font-size:9.4pt;color:#fff}.edu time{display:block;font:6pt/1 'Press Start 2P',monospace;color:var(--sun);margin:1mm 0 1.2mm}.edu p{font-size:8.3pt;color:#dde0f2;line-height:1.35}.edu p.c{color:var(--mute);font-size:7.9pt;margin-top:.8mm}
-.foot{margin-top:auto;display:flex;align-items:center;gap:2mm;color:var(--mute);font-size:7.6pt}
-.foot .heart{width:3.2mm;height:2.6mm}.foot a{color:var(--mint);font-weight:600;text-decoration:none}
+.foot{margin-top:auto;display:flex;align-items:center;gap:3mm;color:var(--mute);font-size:7.6pt;border-top:1px dashed rgba(144,228,228,.25);padding-top:2mm}
+.foot b{font:6pt/1 'Press Start 2P',monospace;color:var(--sun)}
+.foot a{color:var(--mint);font-weight:600;text-decoration:none}
 `
 
 function render(t) {
-  const H = (k, icon) => `<h2>${px(icon)}${t.h[k]}</h2>`
+  const H = (k) => `<h2><i class="cur"></i>${t.h[k]}</h2>`
   const job = (j) => `<div class="job"><div class="jh"><b>${esc(j.org)}</b><time>${j.time}</time></div><div class="jr">${esc(j.role)}</div>${j.sub ? `<div class="js">${esc(j.sub)}</div>` : ''}<ul>${j.items.map((i) => `<li>${rich(i)}</li>`).join('')}</ul></div>`
   return `<!doctype html><html lang="${t.lang}"><head><meta charset="utf-8"><title>${t.title}</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&family=Press+Start+2P&display=block">
 <style>${CSS}</style></head><body><div class="page">
 <aside>
   <div class="photo"><div class="frame"><img src="${photo}" alt=""></div><span class="say">HI!</span>${px('cat', 'cat')}</div>
-  <section class="contact">${H('contact', 'bubble')}
+  <section class="contact">${H('contact')}
     <a href="mailto:${EMAIL}"><i></i>${EMAIL}</a>
     <a href="tel:${PHONE.replace(/ /g, '')}"><i></i>${PHONE}</a>
-    <a class="site" href="https://${SITE}"><i></i>${SITE}</a>
+    <a class="pbtn" href="https://${SITE}"><span>▶</span>${t.btn}</a>
   </section>
-  <section>${H('scan', 'ufo')}<div class="scan"><a href="${QR_URL}">${qrSvg()}</a><div><b>${t.scan[0]}</b><p>${esc(t.scan[1])}</p></div></div></section>
-  <section>${H('ach', 'coin')}<div class="ach">${t.ach.map(([n, l]) => `<div><strong>${n}</strong><span>${esc(l)}</span></div>`).join('')}</div></section>
-  <section class="edu">${H('edu', 'pad')}<b>${t.edu.org}</b><time>${t.edu.time}</time>${t.edu.line.split(' · ').map((l) => `<p>${esc(l)}</p>`).join('')}${t.edu.certs.split(': ')[1].split(' · ').map((l) => `<p class="c">${esc(l)}</p>`).join('')}</section>
-  <section>${H('tools', 'clapper')}<div class="chips">${t.tools.map((x) => `<span>${x}</span>`).join('')}</div></section>
+  <section>${H('ach')}<div class="ach">${t.ach.map(([n, l]) => `<div><strong>${n}</strong><span>${esc(l)}</span></div>`).join('')}</div></section>
+  <section class="edu">${H('edu')}<b>${t.edu.org}</b><time>${t.edu.time}</time>${t.edu.line.split(' · ').map((l) => `<p>${esc(l)}</p>`).join('')}${t.edu.certs.split(': ')[1].split(' · ').map((l) => `<p class="c">${esc(l)}</p>`).join('')}</section>
+  <section>${H('tools')}<div class="inv">${t.tools.map((x) => `<span>${x}</span>`).join('')}</div></section>
 </aside>
 <main>
   <div class="head"><div>
     <p class="hi">PLAYER 1 · READY</p>
     <h1>Lưu Tín <em>Nghĩa</em></h1>
     <span class="role">${t.role}</span>
-  </div><div class="deco">${px('rocket', 'rocket')}${px('twinkle', 'tw')}</div></div>
+  </div><div class="deco">${px('rocket', 'rocket')}</div></div>
   <p class="pitch">${rich(t.pitch)}</p>
-  <section>${H('flow', 'pad')}<div class="flow">${t.flow.map(([i, s, l]) => `<div><b>${i}</b><em>${s}</em><span>${esc(l)}</span></div>`).join('')}</div></section>
+  <section>${H('flow')}<div class="flow">${t.flow.map(([i, s, l]) => `<div><b>${i}</b><em>${s}</em><span>${esc(l)}</span></div>`).join('')}</div></section>
 
-  <section>${H('work', 'camera')}${t.work.map(job).join('')}</section>
-  <section>${H('extra', 'heart')}${t.extra.map(job).join('')}</section>
-  <div class="foot">${px('heart', 'heart')}<span>${esc(t.foot)} <a href="https://${SITE}">${SITE}</a></span></div>
+  <section>${H('work')}${t.work.map(job).join('')}</section>
+  <section>${H('extra')}${t.extra.map(job).join('')}</section>
+  <div class="foot"><span>${esc(t.foot)} <a href="https://${SITE}">${SITE}</a></span></div>
 </main>
 </div></body></html>`
 }
@@ -250,6 +240,14 @@ for (const t of Object.values(T)) {
   if (pages !== 1) { ok = false; console.log(`${t.lang}: PDF có ${pages} trang`) }
   await page.screenshot({ path: here(`../.preview/cv-${t.lang}.png`) })
   console.log(`${t.lang}: public/${t.file}`, over, 'trang:', pages)
+}
+// Ảnh xem trước cho trang /cv/ của portfolio (nét trên màn hình retina).
+const ctx = await browser.newContext({ viewport: { width: 794, height: 1123 }, deviceScaleFactor: 2 })
+const shot = await ctx.newPage()
+for (const t of Object.values(T)) {
+  await shot.setContent(render(t), { waitUntil: 'networkidle' })
+  await shot.evaluate(() => document.fonts.ready)
+  await shot.screenshot({ path: here(`../public/cv/cv-${t.lang}.jpg`), type: 'jpeg', quality: 82 })
 }
 await browser.close()
 if (!ok) process.exitCode = 1
