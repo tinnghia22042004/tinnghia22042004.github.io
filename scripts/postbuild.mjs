@@ -1,5 +1,4 @@
-// Strips files the Sites uploader refuses (hidden files and source maps)
-// from the build output, so `deploy.json` can point straight at dist/.
+// Xoá file ẩn và source map khỏi dist/ trước khi đưa lên GitHub Pages.
 import { readdirSync, rmSync, statSync } from 'node:fs'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'

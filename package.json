@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite --host 0.0.0.0",
-    "build": "vite build && node scripts/postbuild.mjs",
+    "build": "node scripts/build-en.mjs && vite build && node scripts/postbuild.mjs",
     "preview": "vite preview",
     "cv": "node cv/build.mjs",
     "en": "node scripts/build-en.mjs"

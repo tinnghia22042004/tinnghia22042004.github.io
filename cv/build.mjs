@@ -1,6 +1,6 @@
 // Dựng CV tiếng Việt và tiếng Anh (A4, 1 trang) theo theme galaxy + pixel 8-bit của portfolio.
 // Chạy: node cv/build.mjs   → cv/cv-vi.html, cv/cv-en.html, public/Luu-Tin-Nghia-CV.pdf, public/Luu-Tin-Nghia-CV-EN.pdf,
-//                              public/cv/cv-vi.jpg, public/cv/cv-en.jpg (ảnh cho trang /cv/)
+//                              public/cv/cv-vi(-800).webp, public/cv/cv-en(-800).webp (ảnh cho trang /cv/)
 // Cần Playwright (đã có sẵn trong môi trường; máy khác: npm i -D playwright && npx playwright install chromium).
 import { readFileSync, writeFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
@@ -388,7 +388,17 @@ const links = {}
 for (const t of Object.values(T)) {
   await shot.setContent(render(t), { waitUntil: 'networkidle' })
   await shot.evaluate(() => document.fonts.ready)
-  await shot.screenshot({ path: here(`../public/cv/cv-${t.lang}.jpg`), type: 'jpeg', quality: 82 })
+  // Ảnh WebP 2 cỡ: 1588px cho màn hình lớn, 800px cho điện thoại. Chromium tự mã hoá WebP qua canvas.
+  const png = (await shot.screenshot({ type: 'png' })).toString('base64')
+  for (const [w, suf] of [[1588, ''], [800, '-800']]) {
+    const b64 = await shot.evaluate(async ({ png, w }) => {
+      const img = new Image(); img.src = 'data:image/png;base64,' + png; await img.decode()
+      const c = document.createElement('canvas'); c.width = w; c.height = Math.round(img.height * w / img.width)
+      const g = c.getContext('2d'); g.imageSmoothingQuality = 'high'; g.drawImage(img, 0, 0, c.width, c.height)
+      return c.toDataURL('image/webp', 0.8).split(',')[1]
+    }, { png, w })
+    writeFileSync(here(`../public/cv/cv-${t.lang}${suf}.webp`), Buffer.from(b64, 'base64'))
+  }
   // Vị trí các link trong CV (theo %), để trang /cv/ phủ vùng bấm lên ảnh.
   links[t.lang] = await shot.evaluate(() => [...document.querySelectorAll('a[href]')].map((a) => {
     const r = a.getBoundingClientRect(), W = innerWidth, H = innerHeight
