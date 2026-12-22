@@ -28,7 +28,7 @@ const T = {
     h: { contact: 'Liên hệ', scan: 'Xem tác phẩm', ach: 'Thành tích', tools: 'Kỹ năng & công cụ', flow: 'Quy trình sản xuất', why: 'Vì sao chọn tôi', work: 'Kinh nghiệm làm việc', edu: 'Học vấn', extra: 'Hoạt động ngoại khoá' },
     portfolio: 'Portfolio',
     btn: 'Xem portfolio',
-    flow: [['1', 'Ý tưởng', 'Đọc brief, tìm insight người xem'], ['2', 'Kịch bản', 'Hook, lời thoại, shot list'], ['3', 'Quay', 'Ánh sáng, khung hình, âm thanh'], ['4', 'Dựng', 'Nhịp, phụ đề, công cụ AI'], ['5', 'Đo lường', 'Đọc số liệu, chỉnh video sau']],
+    flow: [['1', 'Ý tưởng', 'Đọc brief, tìm insight người xem'], ['2', 'Kịch bản', 'Hook, lời thoại, shot list'], ['3', 'Quay', 'Ánh sáng, khung hình, âm thanh'], ['4', 'Dựng', 'Nhịp, phụ đề, công cụ AI'], ['5', 'Xuất bản & phân tích', 'Đọc số liệu']],
     why: [
       ['camera', 'Không rơi ý giữa các khâu', 'Kịch bản, quay, dựng do một người làm, nên bản cuối giữ đúng tinh thần bản nháp.'],
       ['coin', 'Làm vì kết quả', 'Vận hành kênh thật cho SINGO, ShopCare và CEO Phan Thành; có video vượt 100.000 lượt xem.'],
@@ -88,7 +88,7 @@ const T = {
     h: { contact: 'Contact', scan: 'See the work', ach: 'Achievements', tools: 'Skills & tools', flow: 'Production workflow', why: 'Why hire me', work: 'Work experience', edu: 'Education', extra: 'Extracurricular activities' },
     portfolio: 'Portfolio',
     btn: 'View portfolio',
-    flow: [['1', 'Idea', 'Read the brief, find the insight'], ['2', 'Script', 'Hook, lines and shot list'], ['3', 'Shoot', 'Light, framing and sound'], ['4', 'Edit', 'Pacing, captions, AI tools'], ['5', 'Measure', 'Read the data, refine the next']],
+    flow: [['1', 'Idea', 'Read the brief, find the insight'], ['2', 'Script', 'Hook, lines and shot list'], ['3', 'Shoot', 'Light, framing and sound'], ['4', 'Edit', 'Pacing, captions, AI tools'], ['5', 'Publish & analyze', 'Track the data']],
     why: [
       ['camera', 'No idea lost between steps', 'Script, shoot and edit by one person, so the final cut stays true to the draft.'],
       ['coin', 'Built for results', 'Ran real channels for SINGO, ShopCare and a CEO; two videos passed 100K views.'],
@@ -206,7 +206,7 @@ h1 em{font-style:normal;color:var(--mint)}
 .flow div{position:relative}
 .flow b{position:relative;display:grid;place-items:center;width:5.2mm;height:5.2mm;background:#0b0d22;border:.45mm solid var(--mint);font:5.6pt/1 'Press Start 2P',monospace;color:var(--mint);box-shadow:.6mm .6mm 0 rgba(144,228,228,.25)}
 .flow div:last-child b{background:var(--mint);color:var(--dark)}
-.flow em{display:flex;align-items:center;gap:1.3mm;font-style:normal;font-weight:700;font-size:9.2pt;margin-top:2mm;color:#fff}
+.flow em{display:flex;align-items:center;gap:1.3mm;font-style:normal;font-weight:700;font-size:9.2pt;line-height:1.25;margin-top:1.5mm;color:#fff}
 .flow em svg{width:2.9mm;height:2.4mm;flex:none;shape-rendering:crispEdges}
 .flow span{display:block;font-size:7.9pt;color:var(--mute);margin-top:.7mm;line-height:1.35}
 .why{display:grid;grid-template-columns:repeat(3,1fr);gap:2.6mm}
