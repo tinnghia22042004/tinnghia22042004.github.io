@@ -1,0 +1,846 @@
+[
+[
+"<html lang=\"vi\">",
+"<html lang=\"en\">"
+],
+[
+"<link rel=\"canonical\" href=\"https://tinnghia22042004.github.io/\">",
+"<link rel=\"canonical\" href=\"https://tinnghia22042004.github.io/en/\">"
+],
+[
+"<meta property=\"og:locale\" content=\"vi_VN\">",
+"<meta property=\"og:locale\" content=\"en_US\">\n<meta property=\"og:url\" content=\"https://tinnghia22042004.github.io/en/\">"
+],
+[
+"<a href=\"/\" lang=\"vi\" hreflang=\"vi\" aria-current=\"page\">VI</a><a href=\"/en/\" lang=\"en\" hreflang=\"en\">EN</a>",
+"<a href=\"/\" lang=\"vi\" hreflang=\"vi\">VI</a><a href=\"/en/\" lang=\"en\" hreflang=\"en\" aria-current=\"page\">EN</a>"
+],
+[
+"aria-label=\"Ngôn ngữ\"",
+"aria-label=\"Language\""
+],
+[
+"<a class=\"btn fill\" href=\"/cv/\">Xem CV tiếng Việt</a><a class=\"btn\" href=\"/cv/#en\" hreflang=\"en\">CV tiếng Anh</a>",
+"<a class=\"btn fill\" href=\"/cv/#en\">View CV</a><a class=\"btn\" href=\"/cv/\" hreflang=\"vi\">Vietnamese CV</a>"
+],
+[
+"<a class=\"btn\" href=\"/cv/#en\" hreflang=\"en\">CV tiếng Anh</a>",
+"<a class=\"btn\" href=\"/cv/\" hreflang=\"vi\">Vietnamese CV</a>"
+],
+[
+"<a class=\"btn\" href=\"/cv/\">Xem CV</a>",
+"<a class=\"btn\" href=\"/cv/#en\">View CV</a>"
+],
+[
+"toLocaleString('vi-VN')",
+"toLocaleString('en-US')"
+],
+[
+">341.000</strong>",
+">341,000</strong>"
+],
+[
+"'Xem tất cả '+t.dataset.total+' video'",
+"'View all '+t.dataset.total+' videos'"
+],
+[
+"Xem tất cả ${g.r.length} video",
+"View all ${g.r.length} videos"
+],
+[
+"Agency digital marketing: TikTok Shop, MCN, Shopee Affiliate",
+"Digital marketing agency: TikTok Shop, MCN, Shopee Affiliate"
+],
+[
+"\"addressLocality\":\"TP. Hồ Chí Minh\"",
+"\"addressLocality\":\"Ho Chi Minh City\""
+],
+[
+"\"alumniOf\":\"Trường Đại học Văn Lang\"",
+"\"alumniOf\":\"Van Lang University\""
+],
+[
+"\"knowsAbout\":[\"Viết kịch bản video ngắn\",\"Quay và dựng video\",\"TikTok Shop\",\"Shopee Video\",\"Content marketing\",\"PR và bài viết chuẩn SEO\",\"Quản lý social media\",\"Sản xuất sự kiện\",\"Nhiếp ảnh\",",
+"\"knowsAbout\":[\"Short-form video scriptwriting\",\"Video production\",\"Video editing\",\"TikTok Shop\",\"Shopee Video\",\"Content marketing\",\"PR and SEO copywriting\",\"Social media management\",\"Event production\",\"Photography\","
+],
+[
+"Lưu Tín Nghĩa · Content Creator, Social Media & Video</title>",
+"Lưu Tín Nghĩa · Content Creator | Social Media & Video Production</title>"
+],
+[
+"content=\"Lưu Tín Nghĩa · Content Creator, Social Media & Video\"",
+"content=\"Lưu Tín Nghĩa · Content Creator | Social Media & Video Production\""
+],
+[
+"Lưu Tín Nghĩa: content creator 1,5 năm kinh nghiệm, viết kịch bản, quay dựng video ngắn TikTok Shop, PR và truyền thông sự kiện tại TP. Hồ Chí Minh.",
+"Lưu Tín Nghĩa, Content Creator with 1.5 years of experience in scriptwriting, short-form video production and editing for TikTok Shop, social media management, PR and event production in Ho Chi Minh City."
+],
+[
+"130+ video quay, dựng cho 15+ thương hiệu, 240+ kịch bản, video cao nhất 341.000 lượt xem. Xem các dự án video TikTok Shop, PR và sự kiện.",
+"130+ videos shot and edited for 15+ brands, 240+ scripts, top video at 341,000 views. See my TikTok Shop video, PR and event projects."
+],
+[
+"Bỏ qua, xem dự án",
+"Skip to projects"
+],
+[
+"Dự án",
+"Projects"
+],
+[
+"Sự kiện",
+"Events"
+],
+[
+"Thiết kế",
+"Design"
+],
+[
+"Kỹ năng",
+"Skills"
+],
+[
+"Liên hệ",
+"Contact"
+],
+[
+"Xin chào, tôi là",
+"Hi, I’m"
+],
+[
+"PR · Social media · Sản xuất nội dung",
+"PR · Social Media · Content Production"
+],
+[
+"1,5 năm làm content và PR: viết kịch bản, quay dựng video ngắn, vận hành kênh TikTok cho agency, nhãn hàng và sự kiện. Dù ở vị trí nào, tôi vẫn luôn nỗ lực hết mình để vừa học hỏi trau dồi cho bản thân, vừa hoàn thành công việc ở hiệu suất tốt nhất.",
+"1.5 years in content and PR: scriptwriting, short-form video production and editing, and TikTok channel management for an agency, brands and events. In every role, I give my best to keep learning and to deliver work at the highest standard."
+],
+[
+"Đang tìm việc · TP. Hồ Chí Minh",
+"Open to work · Ho Chi Minh City"
+],
+[
+"Kinh nghiệm làm việc",
+"Work Experience"
+],
+[
+"Kinh nghiệm",
+"Experience"
+],
+[
+"Thực tập sinh Personal Branding · 05/2025 – 07/2025",
+"Personal Branding Intern · 05/2025 – 07/2025"
+],
+[
+"Thực tập sinh Personal Branding",
+"Personal Branding Intern"
+],
+[
+"Phó ban Sản xuất · 06/2024 – 09/2024",
+"Vice Head of Production · 06/2024 – 09/2024"
+],
+[
+"Phó ban Sản xuất",
+"Vice Head of Production"
+],
+[
+"Trại Xuân Nguyễn Hữu Cầu",
+"Nguyễn Hữu Cầu Spring Camp"
+],
+[
+"Phó ban Audiovisual 2023 · Nhiếp ảnh 2019 – 2021",
+"Vice Head of Audiovisual 2023 · Photographer 2019 – 2021"
+],
+[
+"Học vấn",
+"Education"
+],
+[
+"Trường Đại học Văn Lang",
+"Van Lang University"
+],
+[
+"Cử nhân Quan hệ công chúng · GPA 3,53/4,0 · Học bổng Tài năng 50% toàn khoá",
+"Bachelor of Public Relations · GPA 3.53/4.0 · 50% Talent Scholarship (full program)"
+],
+[
+"Xem dự án",
+"View projects"
+],
+[
+"Lưu Tín Nghĩa tại văn phòng TikTok",
+"Lưu Tín Nghĩa at the TikTok office"
+],
+[
+"Bấm thử xem",
+"Click me"
+],
+[
+"Con số chính",
+"Key Numbers"
+],
+[
+"video tự quay, dựng cho 15+ thương hiệu",
+"videos shot and edited for 15+ brands"
+],
+[
+"kịch bản video và social đa nền tảng",
+"video and social media scripts across platforms"
+],
+[
+"lượt xem ở video cao nhất kênh ShopCare",
+"views on the top ShopCare video"
+],
+[
+"bài PR chuẩn SEO cho hồ sơ tích xanh",
+"SEO PR articles for brand verification profiles"
+],
+[
+"Dự án nổi bật",
+"Featured Projects"
+],
+[
+"Mỗi dự án ghi rõ bối cảnh, phần việc của tôi và kết quả. Bấm vào video để xem.",
+"Each project shows the context, my role and the results. Click a video to watch it."
+],
+[
+"Lĩnh vực",
+"Industry"
+],
+[
+"Vai trò",
+"Role"
+],
+[
+"Kịch bản, quay, dựng, thiết kế khung hình, lên lịch đăng, viết PR",
+"Scriptwriting, filming, video editing, frame design, content scheduling, PR writing"
+],
+[
+"Bối cảnh",
+"Context"
+],
+[
+"Đội media của SINGO làm ba mảng: video giáo dục cho người bán TikTok Shop trên kênh @singo.vn, video thương mại cho các shop khách hàng, và nội dung cho kênh ShopCare, ứng dụng mua sắm của GoStream.",
+"SINGO’s media team covers three areas: educational videos for TikTok Shop sellers on the @singo.vn channel, commercial videos for client shops, and content for ShopCare, GoStream’s shopping app."
+],
+[
+"Việc tôi làm",
+"What I did"
+],
+[
+"Vận hành kênh:",
+"Channel management:"
+],
+[
+"triển khai nội dung kênh SINGO và ShopCare; video cao nhất kênh SINGO đạt 104.000 lượt xem, kênh ShopCare đạt 341.000 lượt xem.",
+"ran content for the SINGO and ShopCare channels; top videos reached 104,000 views (SINGO) and 341,000 views (ShopCare)."
+],
+[
+"Sản xuất video và AI:",
+"Video production & AI:"
+],
+[
+"trực tiếp quay, dựng 130+ video TikTok, Shopee cho 15+ thương hiệu; ứng dụng AI hậu kỳ cho 12+ video thương mại.",
+"filmed and edited 130+ TikTok and Shopee videos for 15+ brands; applied AI in post-production for 12+ commercial videos."
+],
+[
+"Kịch bản và PR:",
+"Scriptwriting & PR:"
+],
+[
+"viết 240+ kịch bản đa nền tảng và 49 bài PR chuẩn SEO cho hồ sơ xác minh tích xanh của doanh nghiệp.",
+"wrote 240+ multi-platform scripts and 49 SEO PR articles for corporate brand verification (blue tick) profiles."
+],
+[
+"Điều phối và thiết kế:",
+"Coordination & design:"
+],
+[
+"quản lý tiến độ, duyệt nội dung với khách hàng trên Notion; thiết kế key visual và phụ trách kỹ thuật sự kiện Mega Live 12/12.",
+"managed timelines and client content approvals on Notion; designed key visuals and ran the technical setup for the 12.12 Mega Live event."
+],
+[
+"Kết quả",
+"Results"
+],
+[
+"lượt xem ở video cao nhất kênh SINGO",
+"views on the top SINGO video"
+],
+[
+"thương hiệu có video do tôi quay, dựng",
+"brands with videos I shot and edited"
+],
+[
+"Personal Branding cho CEO Phan Thành",
+"Personal Branding for CEO Phan Thành"
+],
+[
+"Đơn vị",
+"Company"
+],
+[
+"Công ty Tư vấn Thiết kế & Xây dựng Phan Thành",
+"Phan Thành Design & Construction Consulting"
+],
+[
+"Ý tưởng, định hướng nội dung, quay, dựng, điều phối đội",
+"Concept, content direction, filming, editing, team coordination"
+],
+[
+"Công ty muốn CEO Phan Thành Chí được biết đến như một tiếng nói về thiết kế nội thất, không chỉ là tên một công ty.",
+"The company wanted CEO Phan Thành Chí to be known as a voice in interior design, not just the name behind a company."
+],
+[
+"Nghiên cứu tệp khán giả, xây dựng proposal personal branding cho CEO.",
+"Researched the target audience and built a personal branding proposal for the CEO."
+],
+[
+"Dựng slide thuyết trình cho buổi BNI.",
+"Designed the pitch deck for a BNI presentation."
+],
+[
+"Lên ý tưởng, quay và dựng video TikTok cho kênh của CEO.",
+"Planned, filmed and edited TikTok videos for the CEO’s channel."
+],
+[
+"Giữ tiến độ cho đội trong suốt dự án.",
+"Kept the team on schedule throughout the project."
+],
+[
+"video TikTok trong 1 tháng",
+"TikTok videos in 1 month"
+],
+[
+"lượt xem trong 1 tháng",
+"views in 1 month"
+],
+[
+"CEO Phan Thành Chí trình bày tại buổi giới thiệu",
+"CEO Phan Thành Chí presenting at an introduction session"
+],
+[
+"CEO Phan Thành Chí thuyết trình",
+"CEO Phan Thành Chí presenting"
+],
+[
+"Kênh TikTok của CEO",
+"The CEO’s TikTok channel"
+],
+[
+"Lưu ý khi chọn vật liệu nội thất",
+"Tips for choosing interior materials"
+],
+[
+"Một video TikTok tôi quay, dựng cho kênh CEO",
+"A TikTok video I filmed and edited for the CEO’s channel"
+],
+[
+"Sự kiện và hoạt động",
+"Events & Activities"
+],
+[
+"Nơi tôi học dẫn đội, lập kế hoạch sản xuất và làm truyền thông cho sự kiện thật.",
+"Where I learned to lead teams, plan production and run communications for real events."
+],
+[
+"Chương trình nghệ thuật gây quỹ vì nạn nhân chất độc da cam/dioxin.",
+"A charity arts program raising funds for Agent Orange/Dioxin victims."
+],
+[
+"Dẫn đội 10 người, lập kế hoạch và ý tưởng sản xuất media.",
+"Led a team of 10; planned the media production and creative concepts."
+],
+[
+"Sản xuất 10+ video, hậu kỳ khoảng 200 ảnh cho toàn chương trình.",
+"Produced 10+ videos and edited about 200 photos for the whole program."
+],
+[
+"Ghi hình chương trình đi bộ đồng hành tại Đầm Sen ngày 04/08/2024.",
+"Filmed the charity walk at Đầm Sen on 4 Aug 2024."
+],
+[
+"Chương trình nhận thư cảm ơn của Hội Nạn nhân chất độc da cam/dioxin TP.HCM.",
+"The program received a letter of thanks from the HCMC Association of Agent Orange/Dioxin Victims."
+],
+[
+"Thư cảm ơn của Hội Nạn nhân chất độc da cam/dioxin TP.HCM",
+"Letter of thanks from the HCMC Association of Agent Orange/Dioxin Victims"
+],
+[
+"Toàn đội chương trình Khúc Hát Bình Minh trên sân khấu",
+"The Khúc Hát Bình Minh team on stage"
+],
+[
+"Nghệ sĩ biểu diễn trong chương trình Khúc Hát Bình Minh",
+"An artist performing at Khúc Hát Bình Minh"
+],
+[
+"Trang Facebook chương trình ↗",
+"Program Facebook page ↗"
+],
+[
+"Video dự thi #newnormal",
+"Contest entry video #newnormal"
+],
+[
+"Ý tưởng và sản xuất · 2024",
+"Concept & production · 2024"
+],
+[
+"Thử Thách Kim Cương · New Normal",
+"Diamond Challenge · New Normal"
+],
+[
+"Cuộc thi theo đội; bài dự thi là chiến dịch thời trang New Normal với hashtag #newnormal.",
+"A team competition; our entry was the New Normal fashion campaign with the hashtag #newnormal."
+],
+[
+"Cùng đội phát triển ý tưởng album ảnh và video quảng bá sản phẩm.",
+"Developed the photo album concept and product promo videos with the team."
+],
+[
+"Lo hậu cần tại chỗ trong ngày thi.",
+"Handled on-site logistics on competition day."
+],
+[
+"Đạt giải Đội tiềm năng; 600+ lượt tương tác, 15.000 lượt xem.",
+"Won the Potential Team award; 600+ engagements and 15,000 views."
+],
+[
+"Poster chiến dịch New Normal",
+"New Normal campaign poster"
+],
+[
+"Bộ ảnh sản phẩm New Normal",
+"New Normal product photo set"
+],
+[
+"Chiến dịch New Normal",
+"New Normal campaign"
+],
+[
+"3 mùa trại · Nhiếp ảnh 2019 – 2021 · Phó ban Audiovisual 2023",
+"3 seasons · Photographer 2019 – 2021 · Vice Head of Audiovisual 2023"
+],
+[
+"Trại Xuân THPT Nguyễn Hữu Cầu",
+"Nguyễn Hữu Cầu High School Spring Camp"
+],
+[
+"Hội trại xuân truyền thống tổ chức hằng năm, mỗi mùa chuẩn bị 3 – 4 tháng.",
+"An annual traditional spring camp; each season takes 3 – 4 months of preparation."
+],
+[
+"Khắc Xuân · Phó ban Audiovisual.",
+"Khắc Xuân · Vice Head of Audiovisual."
+],
+[
+"Điều phối ánh sáng, màn LED, âm thanh; viết kịch bản kỹ thuật; tổng hợp file hình, tiếng để phát trực tiếp; quản lý đội 10 người. Thiết kế 2 visual nghệ sĩ, trong đó có visual cho ca sĩ Yuno BigBoi.",
+"Coordinated lighting, LED screens and sound; wrote the technical run of show; compiled video and audio files for the livestream; managed a team of 10. Designed 2 artist visuals, including one for singer Yuno BigBoi."
+],
+[
+"18 độ Xuân · Nhiếp ảnh.",
+"18 độ Xuân · Photographer."
+],
+[
+"Mùa trại có sự góp mặt của HIEUTHUHAI và GERDNANG.",
+"This season featured HIEUTHUHAI and GERDNANG."
+],
+[
+"Về Nhà · Nhiếp ảnh.",
+"Về Nhà · Photographer."
+],
+[
+"Mùa trại diễn ra dịp Tết 2020.",
+"The season took place around Lunar New Year (Tết) 2020."
+],
+[
+"Đội audiovisual Khắc Xuân 2023",
+"Khắc Xuân 2023 audiovisual team"
+],
+[
+"Đội kỹ thuật Khắc Xuân điều phối âm thanh, ánh sáng",
+"Khắc Xuân technical team running sound and lighting"
+],
+[
+"Xem video 1 trên Facebook ↗",
+"Watch video 1 on Facebook ↗"
+],
+[
+"Xem video 2 trên Facebook ↗",
+"Watch video 2 on Facebook ↗"
+],
+[
+"Trang chính thức (10K người theo dõi) ↗",
+"Official page (10K followers) ↗"
+],
+[
+"Trợ lý chụp ảnh · 2019",
+"Photography Assistant · 2019"
+],
+[
+"Chấm Phẩy · CLB SPREAD",
+"Chấm Phẩy · SPREAD Club"
+],
+[
+"Bộ 17 ảnh “Thư tương tư gửi một thời tuổi trẻ” cho CLB Truyền thông & Báo chí trường Nguyễn Hữu Cầu. Album đạt 620 lượt cảm xúc, 52 bình luận, 123 lượt chia sẻ.",
+"A 17-photo series, “Love letters to our youth”, for the Media & Journalism Club of Nguyễn Hữu Cầu High School. The album reached 620 reactions, 52 comments and 123 shares."
+],
+[
+"Xem album trên Facebook ↗",
+"View album on Facebook ↗"
+],
+[
+"Bài đăng album Chấm Phẩy trên Facebook",
+"Chấm Phẩy album post on Facebook"
+],
+[
+"Ảnh trong bộ Chấm Phẩy",
+"A photo from the Chấm Phẩy series"
+],
+[
+"Bộ ảnh Chấm Phẩy",
+"Chấm Phẩy photo series"
+],
+[
+"Thiết kế và nhiếp ảnh cá nhân",
+"Personal Design & Photography"
+],
+[
+"Làm ngoài giờ, không thuộc dự án khách hàng. Bộ poster Highlands Coffee là bài tập ý tưởng tự làm, không phải sản phẩm của thương hiệu.",
+"Personal work outside client projects. The Highlands Coffee posters are a self-initiated concept exercise, not official brand work."
+],
+[
+"Poster ý tưởng Highlands Coffee: Nạp phin đen, nạp pin năng lượng",
+"Highlands Coffee concept poster: black phin coffee to recharge your energy"
+],
+[
+"Poster ý tưởng Highlands Coffee: Đậm vị phin đen",
+"Highlands Coffee concept poster: bold black phin coffee"
+],
+[
+"Poster ý tưởng Highlands Coffee: Nạp phin đen diệt deadline",
+"Highlands Coffee concept poster: black phin coffee to beat deadlines"
+],
+[
+"Ảnh chân dung cặp đôi",
+"Couple portrait"
+],
+[
+"Ảnh chân dung nền xanh",
+"Portrait on a blue background"
+],
+[
+"Ảnh thời trang với hoa hồng",
+"Fashion photo with roses"
+],
+[
+"Ảnh sản phẩm nước hoa",
+"Perfume product photo"
+],
+[
+"Ảnh chân dung",
+"Portrait"
+],
+[
+"Ảnh beauty",
+"Beauty photo"
+],
+[
+"Vận hành kênh",
+"Channel Management"
+],
+[
+"Triển khai nội dung kênh, lịch đăng, theo dõi lượt xem.",
+"Content rollout, posting schedules and view analytics."
+],
+[
+"Kịch bản video ngắn, bài PR chuẩn SEO, nghiên cứu khán giả và đối thủ.",
+"Short-form video scriptwriting, SEO copywriting and PR articles, audience and competitor research."
+],
+[
+"Lên kế hoạch",
+"Planning"
+],
+[
+"Đề xuất chiến dịch, lịch đăng bài, đưa tin sự kiện.",
+"Campaign proposals, content calendars and event coverage."
+],
+[
+"Làm việc với khách",
+"Client Management"
+],
+[
+"Duyệt nội dung, nhận và xử lý phản hồi của nhãn hàng.",
+"Content approvals; gathering and handling brand feedback."
+],
+[
+"Sản xuất video",
+"Video Production"
+],
+[
+"Quay, dựng, motion graphics, hậu kỳ có ứng dụng AI.",
+"Filming, editing, motion graphics and AI-assisted post-production."
+],
+[
+"Công cụ AI",
+"AI Tools"
+],
+[
+"Công cụ",
+"Tools"
+],
+[
+"Chứng chỉ",
+"Certifications"
+],
+[
+"Tiếng Anh VSTEP B2 (2024)",
+"English VSTEP B2 (2024)"
+],
+[
+"Cảm ơn bạn đã dành thời gian xem portfolio của tôi.",
+"Thank you for taking the time to view my portfolio."
+],
+[
+"Nếu cần người viết kịch bản, quay dựng video hay làm nội dung, tôi rất vui được trao đổi thêm.",
+"If you need someone to write scripts, film and edit videos or create content, I’d be glad to talk."
+],
+[
+"Sao chép",
+"Copy"
+],
+[
+"TP. Hồ Chí Minh",
+"Ho Chi Minh City"
+],
+[
+"Chân dung Lưu Tín Nghĩa",
+"Portrait of Lưu Tín Nghĩa"
+],
+[
+"Xem video hoặc ảnh",
+"Watch video or view photo"
+],
+[
+"aria-label=\"Đóng\"",
+"aria-label=\"Close\""
+],
+[
+"aria-label=\"Trước\"",
+"aria-label=\"Previous\""
+],
+[
+"aria-label=\"Tiếp theo\"",
+"aria-label=\"Next\""
+],
+[
+"Thu gọn",
+"Show less"
+],
+[
+"Đã chép",
+"Copied"
+],
+[
+"Hãy chép thủ công",
+"Please copy manually"
+],
+[
+"Video giáo dục cho người bán TikTok Shop",
+"Educational Videos for TikTok Shop Sellers"
+],
+[
+"Kênh @singo.vn. Tôi viết kịch bản, quay, dựng và làm khung hình theo nhận diện đỏ và trắng ngà của SINGO, khung dọc 9:16.",
+"The @singo.vn channel. I wrote the scripts, filmed, edited and designed frames in SINGO’s red and ivory brand identity, vertical 9:16."
+],
+[
+"Video cao nhất đạt <b>104.000</b> lượt xem, nhiều video khác đạt 14.000 – 20.000 lượt xem.",
+"Top video reached <b>104,000</b> views; many others reached 14,000 – 20,000 views."
+],
+[
+"Kháng nghị được duyệt",
+"Appeal approved"
+],
+[
+"Tiên phong chạy Ads",
+"Pioneering with Ads"
+],
+[
+"Cập nhật tích xanh",
+"Blue tick verification update"
+],
+[
+"Demo sản phẩm khi live",
+"Live product demo"
+],
+[
+"Cẩm nang người bán",
+"Seller handbook"
+],
+[
+"Xử lý lỗi Ads",
+"Fixing Ads errors"
+],
+[
+"Chỉ số shop hiện tại",
+"Current shop metrics"
+],
+[
+"Chạy Ads thủ công",
+"Running manual Ads"
+],
+[
+"Tham quan phòng live",
+"Live studio tour"
+],
+[
+"Mẹo chiến dịch sản phẩm",
+"Product campaign tips"
+],
+[
+"Thấu hiểu người bán",
+"Understanding sellers"
+],
+[
+"Xác minh doanh nghiệp (VBA)",
+"Business verification (VBA)"
+],
+[
+"Ưu đãi nhóm trong LIVE",
+"Group deals in LIVE"
+],
+[
+"Video thương mại cho nhãn hàng",
+"Commercial Videos for Brands"
+],
+[
+"Giày, dép trẻ em, nước sốt, đồ gia dụng, thực phẩm, mỹ phẩm, thời trang. Mỗi video đặt sản phẩm vào khung hình và giữ một điểm bán hàng rõ ràng.",
+"Kids’ shoes and sandals, sauces, household goods, food, cosmetics and fashion. Each video puts the product in frame and keeps one clear selling point."
+],
+[
+"Sốt Tom Yum",
+"Tom Yum sauce"
+],
+[
+"Đồ ngủ lụa KODY",
+"KODY silk pajamas"
+],
+[
+"Kem nền giữ 8 tiếng",
+"8-hour foundation"
+],
+[
+"Dép tập đi cho bé",
+"Baby first-step sandals"
+],
+[
+"Mẫu giày hot 2026",
+"Hot shoe styles 2026"
+],
+[
+"Thức uống buổi sáng",
+"Morning drink"
+],
+[
+"Ớt rim Xứ Nắng",
+"Xứ Nắng candied chili"
+],
+[
+"Khô chay lá chanh",
+"Vegan jerky with lime leaves"
+],
+[
+"Ngũ cốc lúa mạch",
+"Barley cereal"
+],
+[
+"Bình xịt trang trí nhà",
+"Home decor spray"
+],
+[
+"Quy trình đóng gói",
+"Packing process"
+],
+[
+"Lẩu gà H’Mông",
+"H’Mông chicken hotpot"
+],
+[
+"Xôi cua",
+"Crab sticky rice"
+],
+[
+"Xôi bồ câu",
+"Pigeon sticky rice"
+],
+[
+"Sạc 60% trong 30 phút",
+"60% charge in 30 minutes"
+],
+[
+"Ốp điện thoại hình gấu",
+"Bear phone case"
+],
+[
+"Nội dung cho ứng dụng ShopCare",
+"Content for the ShopCare App"
+],
+[
+"Quay cùng creator Thanh T tại phòng live của SINGO. Ứng dụng xuất hiện tự nhiên, khoảng một phần năm thời lượng, không quảng cáo trực tiếp; lời kêu gọi hành động nằm ở phần bình luận.",
+"Filmed with creator Thanh T in SINGO’s live studio. The app appears naturally for about one fifth of the runtime with no hard sell; the call to action sits in the comments."
+],
+[
+"Video cao nhất đạt <b>341.000</b> lượt xem, nhiều video khác đạt 15.000 – 31.000 lượt xem.",
+"Top video reached <b>341,000</b> views; many others reached 15,000 – 31,000 views."
+],
+[
+"Câu chuyện 100 triệu doanh thu",
+"The 100-million-VND revenue story"
+],
+[
+"Hỏi đáp trên live",
+"Live Q&A"
+],
+[
+"Tự làm một mình",
+"Doing it all solo"
+],
+[
+"Mua một chạm",
+"One-tap purchase"
+],
+[
+"Kiếm thêm hay tiết kiệm?",
+"Earn more or save more?"
+],
+[
+"Tự ghim sản phẩm khi live",
+"Self-pinning products during live"
+],
+[
+"Ghim đúng sản phẩm",
+"Pinning the right product"
+],
+[
+"Hướng dẫn tự ghim",
+"How to self-pin"
+],
+[
+"Mẹo vận hành cho người bán",
+"Operations tips for sellers"
+],
+[
+"<strong>104.000</strong>",
+"<strong>104,000</strong>"
+],
+[
+"<strong>15.000+</strong>",
+"<strong>15,000+</strong>"
+],
+[
+"<h3>Content</h3>",
+"<h3>Content Creation</h3>"
+]
+]

@@ -7,7 +7,8 @@
     "dev": "vite --host 0.0.0.0",
     "build": "vite build && node scripts/postbuild.mjs",
     "preview": "vite preview",
-    "cv": "node cv/build.mjs"
+    "cv": "node cv/build.mjs",
+    "en": "node scripts/build-en.mjs"
   },
   "devDependencies": {
     "vite": "^8.3.0"
