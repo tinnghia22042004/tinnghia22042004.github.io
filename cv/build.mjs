@@ -24,11 +24,11 @@ const T = {
   vi: {
     lang: 'vi', file: 'Luu-Tin-Nghia-CV.pdf', title: 'CV Lưu Tín Nghĩa',
     role: 'Content Creator · Social Media & Video',
-    pitch: 'Content Creator **1,5 năm kinh nghiệm** ở agency digital marketing, cùng nhiều dự án sự kiện. Trực tiếp viết kịch bản, quay, dựng **130+ video** TikTok, Shopee cho 15+ thương hiệu; video cao nhất đạt **341.000 lượt xem**.',
+    pitch: 'Tôi là **Lưu Tín Nghĩa**, một người kỷ luật, nhiệt huyết và luôn chủ động học hỏi. Sau **1,5 năm** làm content ở agency và sự kiện, tôi mong muốn được trải nghiệm, thực chiến nhiều hơn trong sáng tạo nội dung và sản xuất video.',
     h: { contact: 'Liên hệ', scan: 'Xem tác phẩm', ach: 'Thành tích', tools: 'Kỹ năng & công cụ', flow: 'Quy trình sản xuất', why: 'Vì sao chọn tôi', work: 'Kinh nghiệm làm việc', edu: 'Học vấn', extra: 'Hoạt động ngoại khoá' },
     portfolio: 'Portfolio',
     btn: 'Xem portfolio',
-    flow: [['1', 'Ý tưởng', 'Đọc brief, tìm insight người xem'], ['2', 'Kịch bản', 'Hook, lời thoại, shot list'], ['3', 'Quay', 'Ánh sáng, khung hình, âm thanh'], ['4', 'Dựng', 'Nhịp, phụ đề, công cụ AI'], ['5', 'Đăng & đo', 'Đọc số liệu, chỉnh video sau']],
+    flow: [['1', 'Ý tưởng', 'Đọc brief, tìm insight người xem'], ['2', 'Kịch bản', 'Hook, lời thoại, shot list'], ['3', 'Quay', 'Ánh sáng, khung hình, âm thanh'], ['4', 'Dựng', 'Nhịp, phụ đề, công cụ AI'], ['5', 'Đo lường', 'Đọc số liệu, chỉnh video sau']],
     why: [
       ['camera', 'Không rơi ý giữa các khâu', 'Kịch bản, quay, dựng do một người làm, nên bản cuối giữ đúng tinh thần bản nháp.'],
       ['coin', 'Làm vì kết quả', 'Vận hành kênh thật cho SINGO, ShopCare và CEO Phan Thành; có video vượt 100.000 lượt xem.'],
@@ -84,11 +84,11 @@ const T = {
   en: {
     lang: 'en', file: 'Luu-Tin-Nghia-CV-EN.pdf', title: 'CV Luu Tin Nghia',
     role: 'Content Creator · Social Media & Video',
-    pitch: 'Content Creator with **1.5 years** in a digital marketing agency, plus several live event projects. Scripted, filmed and edited **130+ videos** for TikTok and Shopee across 15+ brands; top video reached **341,000 views**.',
+    pitch: 'I’m **Lưu Tín Nghĩa**, a disciplined, passionate creator who is always eager to learn. After **1.5 years** in agency and event content, I want more hands-on experience in content creation and video production.',
     h: { contact: 'Contact', scan: 'See the work', ach: 'Achievements', tools: 'Skills & tools', flow: 'Production workflow', why: 'Why hire me', work: 'Work experience', edu: 'Education', extra: 'Extracurricular activities' },
     portfolio: 'Portfolio',
     btn: 'View portfolio',
-    flow: [['1', 'Idea', 'Read the brief, find the insight'], ['2', 'Script', 'Hook, lines and shot list'], ['3', 'Shoot', 'Light, framing and sound'], ['4', 'Edit', 'Pacing, captions, AI tools'], ['5', 'Post & learn', 'Read the data, refine the next']],
+    flow: [['1', 'Idea', 'Read the brief, find the insight'], ['2', 'Script', 'Hook, lines and shot list'], ['3', 'Shoot', 'Light, framing and sound'], ['4', 'Edit', 'Pacing, captions, AI tools'], ['5', 'Measure', 'Read the data, refine the next']],
     why: [
       ['camera', 'No idea lost between steps', 'Script, shoot and edit by one person, so the final cut stays true to the draft.'],
       ['coin', 'Built for results', 'Ran real channels for SINGO, ShopCare and a CEO; two videos passed 100K views.'],
@@ -206,7 +206,8 @@ h1 em{font-style:normal;color:var(--mint)}
 .flow div{position:relative}
 .flow b{position:relative;display:grid;place-items:center;width:5.2mm;height:5.2mm;background:#0b0d22;border:.45mm solid var(--mint);font:5.6pt/1 'Press Start 2P',monospace;color:var(--mint);box-shadow:.6mm .6mm 0 rgba(144,228,228,.25)}
 .flow div:last-child b{background:var(--mint);color:var(--dark)}
-.flow em{display:block;font-style:normal;font-weight:700;font-size:9.2pt;margin-top:2mm;color:#fff}
+.flow em{display:flex;align-items:center;gap:1.3mm;font-style:normal;font-weight:700;font-size:9.2pt;margin-top:2mm;color:#fff}
+.flow em svg{width:2.9mm;height:2.4mm;flex:none;shape-rendering:crispEdges}
 .flow span{display:block;font-size:7.9pt;color:var(--mute);margin-top:.7mm;line-height:1.35}
 .why{display:grid;grid-template-columns:repeat(3,1fr);gap:2.6mm}
 .why div{border-left:.7mm solid var(--pink);padding:.4mm 0 .4mm 2.4mm}
@@ -232,6 +233,7 @@ li b{color:#fff}
 
 function render(t) {
   const H = (k) => `<h2><i class="cur"></i>${t.h[k]}</h2>`
+  const TICK = '<svg viewBox="0 0 6 5" aria-hidden="true"><path fill="#fcc600" d="M5 0h1v1H5zM4 1h1v1H4zM3 2h1v1H3zM0 2h1v1H0zM1 3h1v1H1zM2 3h1v1H2zM2 4h1v1H2z"/></svg>'
   const job = (j) => `<div class="job"><div class="jh"><b>${esc(j.org)}</b><time>${j.time}</time></div><div class="jr">${esc(j.role)}</div>${j.sub ? `<div class="js">${esc(j.sub)}</div>` : ''}<ul>${j.items.map((i) => `<li>${rich(i)}</li>`).join('')}</ul></div>`
   return `<!doctype html><html lang="${t.lang}"><head><meta charset="utf-8"><title>${t.title}</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&family=Press+Start+2P&display=block">
@@ -256,7 +258,7 @@ function render(t) {
     <span class="role">${t.role}</span>
   </div></div>
   <p class="pitch">${rich(t.pitch)}</p>
-  <section>${H('flow')}<div class="flow">${t.flow.map(([i, s, l]) => `<div><b>${i}</b><em>${s}</em><span>${esc(l)}</span></div>`).join('')}</div></section>
+  <section>${H('flow')}<div class="flow">${t.flow.map(([i, s, l]) => `<div><b>${i}</b><em>${TICK}${s}</em><span>${esc(l)}</span></div>`).join('')}</div></section>
 
   <section>${H('work')}${t.work.map(job).join('')}</section>
   <section>${H('extra')}${t.extra.map(job).join('')}</section>
@@ -273,7 +275,7 @@ body{font:10.8pt/1.3 Tinos,'Times New Roman',serif;color:#000;padding:13mm 18mm 
 header{text-align:center;margin-bottom:3mm}
 h1{font-size:20pt;font-weight:700;line-height:1.1}
 .ct{font-size:10.5pt;margin-top:1.2mm}.ct a{color:inherit;text-decoration:none}
-h2{font-size:11.5pt;font-weight:700;text-align:center;margin:3.6mm 0 1.4mm;padding-bottom:.6mm;border-bottom:.6pt solid #000}
+h2{font-size:11.5pt;font-weight:700;text-align:left;margin:3.6mm 0 1.4mm;padding-bottom:.6mm;border-bottom:.6pt solid #000}
 .row{display:flex;justify-content:space-between;gap:4mm}.row b{font-weight:700}
 .row i{font-style:italic}
 .job{margin-bottom:2.4mm}
