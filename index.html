@@ -711,9 +711,9 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserve
 }
 }
 
-function fit(){document.querySelectorAll('.grid').forEach(g=>{const k=[...g.children].filter(e=>e.offsetParent!==null);g.querySelectorAll('.feat').forEach(e=>e.classList.remove('feat'));const c=getComputedStyle(g).gridTemplateColumns.split(' ').length,n=k.length;if(c>1&&n>c&&n%c===1&&(n+3)%c!==1)k[0].classList.add('feat')})}
+function fit(){document.querySelectorAll('.grid').forEach(g=>{const k=[...g.children].filter(e=>getComputedStyle(e).display!=='none'),c=getComputedStyle(g).gridTemplateColumns.split(' ').length,n=k.length,want=c>1&&n>c&&n%c===1&&(n+3)%c!==1;[...g.children].forEach((e,i)=>{const f=want&&e===k[0];if(e.classList.contains('feat')!==f)e.classList.toggle('feat',f)})})}
 function glue(root){root.querySelectorAll('h1,h2,h3,h4,p,li,figcaption,span,time,small,dd').forEach(el=>{const w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT);let last=null,n;while(n=w.nextNode())if(n.textContent.trim())last=n;if(!last||last.parentElement.closest('a.btn,.btn,nav'))return;const t=last.textContent,m=t.match(/ (\S{1,16}\s*)$/);if(m&&t.trim().includes(' '))last.textContent=t.slice(0,m.index)+'\u00a0'+m[1]})}
-glue(document);fit();addEventListener('resize',fit);
+glue(document);fit();addEventListener('resize',fit);if(window.ResizeObserver){const ro=new ResizeObserver(()=>requestAnimationFrame(fit));document.querySelectorAll('.grid').forEach(g=>ro.observe(g))}
 </script>
 </body>
 </html>
