@@ -620,10 +620,6 @@
 "Portrait of Lưu Tín Nghĩa"
 ],
 [
-"Xem video hoặc ảnh",
-"Watch video or view photo"
-],
-[
 "aria-label=\"Đóng\"",
 "aria-label=\"Close\""
 ],
@@ -842,5 +838,9 @@
 [
 "<h3>Content</h3>",
 "<h3>Content Creation</h3>"
+],
+[
+"aria-label=\"Xem ảnh\"",
+"aria-label=\"View photo\""
 ]
 ]
