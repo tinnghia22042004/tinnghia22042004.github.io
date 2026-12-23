@@ -80,10 +80,6 @@
 "130+ videos shot and edited for 15+ brands, 240+ scripts, top video at 341,000 views. See my TikTok Shop video, PR and event projects."
 ],
 [
-"Bỏ qua, xem dự án",
-"Skip to projects"
-],
-[
 "Dự án",
 "Projects"
 ],
@@ -198,10 +194,6 @@
 [
 "Dự án nổi bật",
 "Featured Projects"
-],
-[
-"Mỗi dự án ghi rõ bối cảnh, phần việc của tôi và kết quả. Bấm vào video để xem.",
-"Each project shows the context, my role and the results. Click a video to watch it."
 ],
 [
 "Lĩnh vực",
@@ -334,14 +326,6 @@
 [
 "Một video TikTok tôi quay, dựng cho kênh CEO",
 "A TikTok video I filmed and edited for the CEO’s channel"
-],
-[
-"Sự kiện và hoạt động",
-"Events & Activities"
-],
-[
-"Nơi tôi học dẫn đội, lập kế hoạch sản xuất và làm truyền thông cho sự kiện thật.",
-"Where I learned to lead teams, plan production and run communications for real events."
 ],
 [
 "Chương trình nghệ thuật gây quỹ vì nạn nhân chất độc da cam/dioxin.",
@@ -838,5 +822,21 @@
 [
 "aria-label=\"Xem ảnh\"",
 "aria-label=\"View photo\""
+],
+[
+"Bỏ qua, xem kinh nghiệm",
+"Skip to experience"
+],
+[
+"Công việc tại agency và kỳ thực tập: bối cảnh, phần việc của tôi và kết quả. Bấm vào video để xem.",
+"Agency work and an internship: the context, my role and the results. Click a video to watch it."
+],
+[
+"Các dự án sự kiện nơi tôi học dẫn đội, lập kế hoạch sản xuất và làm truyền thông cho sự kiện thật.",
+"Event projects where I learned to lead teams, plan production and run communications for real events."
+],
+[
+"<span class=\"tag\">Thực tập</span>",
+"<span class=\"tag\">Internship</span>"
 ]
 ]
