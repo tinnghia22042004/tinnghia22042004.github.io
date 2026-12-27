@@ -90,7 +90,7 @@ nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
 nav .me{font-weight:800;text-decoration:none;font-size:17px;margin-right:auto;color:var(--mint);display:flex;align-items:center;gap:8px}
 nav .me svg{width:22px;height:22px}
 nav .links{display:flex;gap:22px;font-size:15px}
-nav .links a{text-decoration:none;opacity:.8}
+nav .links a{text-decoration:none;opacity:.8;white-space:nowrap;flex-shrink:0}
 nav .links a:hover{opacity:1;color:var(--mint)}
 nav .btn{min-height:40px;font-size:14px}
 nav .lang{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px;gap:2px}
@@ -364,7 +364,6 @@ h1,h2,h3,h4,figcaption,span,time,.skills p{text-wrap:balance}p,li{text-wrap:pret
       <a href="#lien-he">Contact</a>
     </div>
     <div class="lang" role="group" aria-label="Language"><a href="/" lang="vi" hreflang="vi">VI</a><a href="/en/" lang="en" hreflang="en" aria-current="page">EN</a></div>
-    <a class="btn" href="/cv/#en">View CV</a>
   </div>
   <div class="xp" aria-hidden="true"><span>EXP</span><i><b id="xpbar"></b></i><em id="xpnum">0%</em></div>
 </nav>
@@ -409,8 +408,6 @@ h1,h2,h3,h4,figcaption,span,time,.skills p{text-wrap:balance}p,li{text-wrap:pret
       </div>
       <div class="cta">
         <a class="btn fill" href="#du-an">View projects</a>
-        <a class="btn" href="/cv/#en">View CV</a>
-        <a class="btn" href="/cv/" hreflang="vi">Vietnamese CV</a>
       </div>
     </div>
     <div class="photo-wrap">
@@ -641,7 +638,6 @@ h1,h2,h3,h4,figcaption,span,time,.skills p{text-wrap:balance}p,li{text-wrap:pret
       <div><a href="https://www.linkedin.com/in/luutinnghia" rel="me">linkedin.com/in/luutinnghia</a></div>
       <div>Ho Chi Minh City</div>
     </div>
-    <div class="cta"><a class="btn fill" href="/cv/#en">View CV</a><a class="btn" href="/cv/" hreflang="vi">Vietnamese CV</a></div>
     </div>
     <figure class="portrait"><img width="600" height="800" decoding="async" src="/images/portrait.webp" alt="Portrait of Lưu Tín Nghĩa" loading="lazy"></figure>
   </div>

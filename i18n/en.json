@@ -20,18 +20,6 @@
 "aria-label=\"Language\""
 ],
 [
-"<a class=\"btn fill\" href=\"/cv/\">Xem CV tiếng Việt</a><a class=\"btn\" href=\"/cv/#en\" hreflang=\"en\">CV tiếng Anh</a>",
-"<a class=\"btn fill\" href=\"/cv/#en\">View CV</a><a class=\"btn\" href=\"/cv/\" hreflang=\"vi\">Vietnamese CV</a>"
-],
-[
-"<a class=\"btn\" href=\"/cv/#en\" hreflang=\"en\">CV tiếng Anh</a>",
-"<a class=\"btn\" href=\"/cv/\" hreflang=\"vi\">Vietnamese CV</a>"
-],
-[
-"<a class=\"btn\" href=\"/cv/\">Xem CV</a>",
-"<a class=\"btn\" href=\"/cv/#en\">View CV</a>"
-],
-[
 "toLocaleString('vi-VN')",
 "toLocaleString('en-US')"
 ],

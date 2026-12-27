@@ -89,7 +89,7 @@ nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
 nav .me{font-weight:800;text-decoration:none;font-size:17px;margin-right:auto;color:var(--mint);display:flex;align-items:center;gap:8px}
 nav .me svg{width:22px;height:22px}
 nav .links{display:flex;gap:22px;font-size:15px}
-nav .links a{text-decoration:none;opacity:.8}
+nav .links a{text-decoration:none;opacity:.8;white-space:nowrap;flex-shrink:0}
 nav .links a:hover{opacity:1;color:var(--mint)}
 nav .btn{min-height:40px;font-size:14px}
 nav .lang{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px;gap:2px}
@@ -363,7 +363,6 @@ h1,h2,h3,h4,figcaption,span,time,.skills p{text-wrap:balance}p,li{text-wrap:pret
       <a href="#lien-he">Liên hệ</a>
     </div>
     <div class="lang" role="group" aria-label="Ngôn ngữ"><a href="/" lang="vi" hreflang="vi" aria-current="page">VI</a><a href="/en/" lang="en" hreflang="en">EN</a></div>
-    <a class="btn" href="/cv/">Xem CV</a>
   </div>
   <div class="xp" aria-hidden="true"><span>EXP</span><i><b id="xpbar"></b></i><em id="xpnum">0%</em></div>
 </nav>
@@ -408,8 +407,6 @@ h1,h2,h3,h4,figcaption,span,time,.skills p{text-wrap:balance}p,li{text-wrap:pret
       </div>
       <div class="cta">
         <a class="btn fill" href="#du-an">Xem dự án</a>
-        <a class="btn" href="/cv/">Xem CV</a>
-        <a class="btn" href="/cv/#en" hreflang="en">CV tiếng Anh</a>
       </div>
     </div>
     <div class="photo-wrap">
@@ -640,7 +637,6 @@ h1,h2,h3,h4,figcaption,span,time,.skills p{text-wrap:balance}p,li{text-wrap:pret
       <div><a href="https://www.linkedin.com/in/luutinnghia" rel="me">linkedin.com/in/luutinnghia</a></div>
       <div>TP. Hồ Chí Minh</div>
     </div>
-    <div class="cta"><a class="btn fill" href="/cv/">Xem CV tiếng Việt</a><a class="btn" href="/cv/#en" hreflang="en">CV tiếng Anh</a></div>
     </div>
     <figure class="portrait"><img width="600" height="800" decoding="async" src="/images/portrait.webp" alt="Chân dung Lưu Tín Nghĩa" loading="lazy"></figure>
   </div>
