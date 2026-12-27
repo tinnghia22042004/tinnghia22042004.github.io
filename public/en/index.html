@@ -613,6 +613,7 @@ h1,h2,h3,h4,figcaption,span,time,.skills p{text-wrap:balance}p,li{text-wrap:pret
         </div>
       </div>
     </div>
+    <div id="aigroups"></div>
   </div>
 </section>
 
@@ -700,11 +701,13 @@ const groups=[
   ['singo-client-le-tuoi','Serum No1'],['singo-drive-gao','Sandani sandals for every outfit'],['singo-client-thuan-chay','Morning drink'],['singo-client-robusta-arabica','Robusta hay Arabica?'],['singo-client-ot-rim','Xứ Nắng candied chili'],['singo-client-kho-chay','Vegan jerky with lime leaves'],['singo-drive-hobby','Two-tier dish rack'],['singo-drive-nam-xanh','Nam Xanh'],['singo-drive-sandani','Packing process'],['singo-reel-tong-hop','H’Mông chicken hotpot'],['singo-reel-xoi-cua','Crab sticky rice'],['singo-reel-xoi-bo-cau','Pigeon sticky rice'],['singo-reel-cap-sac','60% charge in 30 minutes'],['singo-reel-caselove','Bear phone case'],['singo-reel-butterfly','Glamorous Butterfly']]},
  {t:'Content for the ShopCare App',n:'Filmed with creator Thanh T in SINGO’s live studio. The app appears naturally for about one fifth of the runtime with no hard sell; the call to action sits in the comments.',stat:'Top video reached <b>341,000</b> views; many others reached 15,000 – 31,000 views.',show:6,r:[
   ['shopcare-hoa-hong','The 100-million-VND revenue story'],['shopcare-thanh-t','Live Q&A'],['shopcare-fix','Doing it all solo'],['shopcare-live-thuan-tien','One-tap purchase'],
-  ['shopcare-kiem-tiet-kiem','Earn more or save more?'],['shopcare-auto-ghim','Self-pinning products during live'],['shopcare-autoghim-fixx','Pinning the right product'],['shopcare-autoghim-2','How to self-pin'],['shopcare-chi-tu','Operations tips for sellers']]}
+  ['shopcare-kiem-tiet-kiem','Earn more or save more?'],['shopcare-auto-ghim','Self-pinning products during live'],['shopcare-autoghim-fixx','Pinning the right product'],['shopcare-autoghim-2','How to self-pin'],['shopcare-chi-tu','Operations tips for sellers']]},
+ {to:'aigroups',t:'AI animation videos: Ngay Xua Nuoc Nam',n:'A YouTube channel retelling Vietnamese legends through an old village scholar. 2D animated videos produced with AI, split into parts for vertical 9:16.',show:4,r:[
+  ['ai-an-duong-vuong-phan-1','Why did the magic crossbow fail? · Part 1'],['ai-an-duong-vuong-phan-2','Why did the magic crossbow fail? · Part 2'],['ai-le-loi-phan-1','Why return the magic sword? · Part 1'],['ai-le-loi-phan-2','Why return the magic sword? · Part 2']]}
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const card=([f,l],cls='')=>`<button class="reel ${cls}" data-v="${esc(f)}" data-l="${esc(l)}"><img src="${V}${esc(f)}.webp" alt="" width="540" height="960" loading="lazy" decoding="async"><b></b><span>${esc(l)}</span></button>`;
-document.getElementById('groups').innerHTML=groups.map((g,i)=>`<div class="group" id="g${i}"><header><div><h3>${esc(g.t)}</h3><p>${esc(g.n)}</p>${g.stat?`<p class="gstat">${g.stat}</p>`:''}</div></header><div class="grid">${g.r.map((r,j)=>card(r,j>=g.show?'more':'')).join('')}</div>${g.r.length>g.show?`<button class="btn toggle" data-g="g${i}" data-total="${g.r.length}">View all ${g.r.length} videos</button>`:''}</div>`).join('');
+['groups','aigroups'].forEach(id=>{const el=document.getElementById(id);if(el)el.innerHTML=groups.map((g,i)=>(g.to||'groups')!==id?'':`<div class="group" id="g${i}"><header><div><h3>${esc(g.t)}</h3><p>${esc(g.n)}</p>${g.stat?`<p class="gstat">${g.stat}</p>`:''}</div></header><div class="grid">${g.r.map((r,j)=>card(r,j>=g.show?'more':'')).join('')}</div>${g.r.length>g.show?`<button class="btn toggle" data-g="g${i}" data-total="${g.r.length}">View all ${g.r.length} videos</button>`:''}</div>`).join('')});
 
 const pl=document.getElementById('player'),big=document.getElementById('big'),pcap=document.getElementById('pcap');
 let last=null,set=[],idx=0;
