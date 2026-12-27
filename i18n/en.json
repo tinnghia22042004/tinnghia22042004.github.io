@@ -72,10 +72,6 @@
 "Projects"
 ],
 [
-"Sự kiện",
-"Events"
-],
-[
 "Thiết kế",
 "Design"
 ],
@@ -826,5 +822,77 @@
 [
 "<span class=\"tag\">Thực tập</span>",
 "<span class=\"tag\">Internship</span>"
+],
+[
+"<a href=\"#ai\">Ứng dụng AI</a>",
+"<a href=\"#ai\">AI Projects</a>"
+],
+[
+"Ứng dụng AI vào công việc</h2>",
+"AI in My Work</h2>"
+],
+[
+"Hai web học ngoại ngữ tôi tự lên ý tưởng, viết nội dung và xây dựng cùng Claude, đang chạy thật cho người dùng.",
+"Two language-learning web apps I conceived, wrote the content for and built with Claude; both are live for real users."
+],
+[
+"alt=\"Trang chủ web Nihongo Pathway với lộ trình Vỡ lòng đến N2\"",
+"alt=\"Nihongo Pathway home page with the beginner-to-N2 roadmap\""
+],
+[
+"Web học tiếng Nhật · 2026",
+"Japanese learning web app · 2026"
+],
+[
+"Lộ trình học tiếng Nhật từ bảng chữ cái tới N2, bám theo giáo trình Minna no Nihongo.",
+"A Japanese learning path from the alphabet to N2, following the Minna no Nihongo textbook."
+],
+[
+"Lộ trình 5 chặng: Vỡ lòng, N5, N4, N3, N2; bài xếp lớp gợi ý trình độ bắt đầu.",
+"5-stage roadmap: Beginner, N5, N4, N3, N2; a placement test suggests where to start."
+],
+[
+"Flashcard, ôn tập ngắt quãng, tập viết Kanji có chấm thứ tự nét.",
+"Flashcards, spaced repetition and Kanji writing practice with stroke-order scoring."
+],
+[
+"Đề thi thử JLPT N5/N4 đúng cấu trúc đề thật, luyện nghe nhại (shadowing), mini-game.",
+"JLPT N5/N4 mock tests in the real exam format, shadowing practice and mini-games."
+],
+[
+"Mở Nihongo Pathway ↗",
+"Open Nihongo Pathway ↗"
+],
+[
+"alt=\"Cảnh phố Tokyo 3D trong web Gần Thêm Một Bước\"",
+"alt=\"A 3D Tokyo street in the One Step Closer web app\""
+],
+[
+"Web học tiếng Nhật, tiếng Trung qua thế giới 3D · 2026",
+"Japanese and Chinese learning in a 3D world · 2026"
+],
+[
+"Dạo quanh Nhật Bản và Trung Quốc 3D, học bằng cách trò chuyện với người dân: nói khéo thì họ bước lại gần, nói vụng thì họ lùi ra.",
+"Walk around 3D Japan and China and learn by talking to the locals: speak well and they step closer, speak clumsily and they step back."
+],
+[
+"Tiếng Nhật từ con số không tới N4, tiếng Trung từ bốn thanh điệu tới HSK 3.",
+"Japanese from zero to N4, Chinese from the four tones to HSK 3."
+],
+[
+"Chọn nhân vật và trình độ; mỗi chặng là một vùng với các tình huống thật như chào hỏi, mua đồ, hỏi đường.",
+"Pick a character and a level; each stage is a region with real situations such as greeting, shopping and asking for directions."
+],
+[
+"Người nói chuyện giải thích vì sao nên nói như vậy, từ vựng hiện ngay trên đồ vật.",
+"The people you talk to explain why a phrase fits, and vocabulary labels appear on objects."
+],
+[
+"Mở Gần Thêm Một Bước ↗",
+"Open One Step Closer ↗"
+],
+[
+"<h3>Gần Thêm Một Bước</h3>",
+"<h3>One Step Closer</h3>"
 ]
 ]
