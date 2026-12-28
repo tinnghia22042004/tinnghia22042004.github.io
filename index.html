@@ -192,7 +192,7 @@ h2.mini::after{display:none}
 .events{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:34px}
 .ev{background:var(--card);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;border:1px solid var(--line)}
 .ev img{width:100%;aspect-ratio:16/9;object-fit:cover}
-.ev .evcover{aspect-ratio:16/9;border:0;border-radius:0;border-bottom:1px solid var(--line)}.ev .evcover img{height:100%}
+.ev .evshot{aspect-ratio:auto;border:0;border-radius:0;border-bottom:1px solid var(--line)}.ev .evshot img{aspect-ratio:1280/631;height:auto;object-fit:contain}.evcover{aspect-ratio:16/9;border:0;border-radius:0;border-bottom:1px solid var(--line)}.ev .evcover img{height:100%}
 .ev .evcover b{width:56px;height:56px;top:50%;left:50%;right:auto;transform:translate(-50%,-50%)}.ev .evcover b::after{border-left-width:18px;border-top-width:11px;border-bottom-width:11px;margin-left:5px}.ev .evcover span{font-size:14px;padding:40px 16px 12px}
 .ev .in{padding:22px;display:grid;gap:10px}
 .ev .when{font-size:13.5px;color:var(--mute)}
@@ -581,7 +581,7 @@ h1,h2,h3,h4,figcaption,span,time,.skills p{text-wrap:balance}p,li{text-wrap:pret
 <section id="ai">
   <div class="wrap">
     <h2><svg class="px hicon" aria-hidden="true"><use href="#px-rocket"/></svg>Ứng dụng AI vào công việc</h2>
-    <p class="lede">Hai web học ngoại ngữ tôi tự lên ý tưởng, viết nội dung và xây dựng cùng Claude, đang chạy thật cho người dùng.</p>
+    <p class="lede">Hai web học ngoại ngữ và hai công cụ dựng video tôi tự lên ý tưởng và xây dựng cùng Claude, đang dùng thật trong công việc.</p>
     <div class="events">
       <div class="ev">
         <img width="960" height="640" decoding="async" src="/images/ai-nihongo-pathway.webp" alt="Trang chủ web Nihongo Pathway với lộ trình Vỡ lòng đến N2" loading="lazy">
@@ -609,6 +609,32 @@ h1,h2,h3,h4,figcaption,span,time,.skills p{text-wrap:balance}p,li{text-wrap:pret
             <li>Người nói chuyện giải thích vì sao nên nói như vậy, từ vựng hiện ngay trên đồ vật.</li>
           </ul>
           <a class="lnk" href="https://gan-them-mot-buoc.vercel.app/" target="_blank" rel="noopener">Mở Gần Thêm Một Bước ↗</a>
+        </div>
+      </div>
+      <div class="ev">
+        <button class="shot evshot" data-img="/images/ai-xuong-phim.jpg" data-l="Giao diện Xưởng phim Văn Hoá"><img width="1280" height="631" decoding="async" src="/images/ai-xuong-phim.webp" alt="Giao diện Xưởng phim Văn Hoá: danh sách câu, khung xem 9:16, kho nhân vật và timeline" loading="lazy"></button>
+        <div class="in">
+          <span class="when">Công cụ làm phim hoạt hình · 2026</span>
+          <h3>Xưởng phim Văn Hoá</h3>
+          <p>Biến kịch bản thành phim hoạt hình 2D. Đây là công cụ tôi dùng để làm các video Ngày Xưa Nước Nam bên dưới.</p>
+          <ul>
+            <li>Kịch bản chia thành từng câu; mỗi câu chọn nhân vật, đồ vật, bối cảnh, hiệu ứng, góc máy và tiếng động.</li>
+            <li>Lồng giọng đọc, nghe soát và soát lỗi trước khi xuất.</li>
+            <li>Xuất khung 9:16 hoặc 16:9, chuyển thẳng sang Bàn dựng để chỉnh tiếp.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="ev">
+        <button class="shot evshot" data-img="/images/ai-ban-dung.jpg" data-l="Giao diện Bàn dựng"><img width="1280" height="631" decoding="async" src="/images/ai-ban-dung.webp" alt="Giao diện Bàn dựng: thư viện video, khung xem 9:16 và timeline nhiều lớp" loading="lazy"></button>
+        <div class="in">
+          <span class="when">Công cụ dựng video · 2026</span>
+          <h3>Bàn dựng</h3>
+          <p>App dựng video người thật nói trước máy, chạy ngay trên máy tính.</p>
+          <ul>
+            <li>Tự nghe lời thoại để làm phụ đề và gợi ý điểm cắt.</li>
+            <li>Timeline nhiều lớp: nhạc, tiếng động, logo, phụ đề, minh hoạ.</li>
+            <li>Lưu sẵn màu, logo của từng thương hiệu; xuất video 9:16 cho TikTok, Reels.</li>
+          </ul>
         </div>
       </div>
     </div>

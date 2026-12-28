@@ -193,7 +193,7 @@ h2.mini::after{display:none}
 .events{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:34px}
 .ev{background:var(--card);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;border:1px solid var(--line)}
 .ev img{width:100%;aspect-ratio:16/9;object-fit:cover}
-.ev .evcover{aspect-ratio:16/9;border:0;border-radius:0;border-bottom:1px solid var(--line)}.ev .evcover img{height:100%}
+.ev .evshot{aspect-ratio:auto;border:0;border-radius:0;border-bottom:1px solid var(--line)}.ev .evshot img{aspect-ratio:1280/631;height:auto;object-fit:contain}.evcover{aspect-ratio:16/9;border:0;border-radius:0;border-bottom:1px solid var(--line)}.ev .evcover img{height:100%}
 .ev .evcover b{width:56px;height:56px;top:50%;left:50%;right:auto;transform:translate(-50%,-50%)}.ev .evcover b::after{border-left-width:18px;border-top-width:11px;border-bottom-width:11px;margin-left:5px}.ev .evcover span{font-size:14px;padding:40px 16px 12px}
 .ev .in{padding:22px;display:grid;gap:10px}
 .ev .when{font-size:13.5px;color:var(--mute)}
@@ -582,7 +582,7 @@ h1,h2,h3,h4,figcaption,span,time,.skills p{text-wrap:balance}p,li{text-wrap:pret
 <section id="ai">
   <div class="wrap">
     <h2><svg class="px hicon" aria-hidden="true"><use href="#px-rocket"/></svg>AI in My Work</h2>
-    <p class="lede">Two language-learning web apps I conceived, wrote the content for and built with Claude; both are live for real users.</p>
+    <p class="lede">Two language-learning web apps and two video production tools I conceived and built with Claude, all in real use.</p>
     <div class="events">
       <div class="ev">
         <img width="960" height="640" decoding="async" src="/images/ai-nihongo-pathway.webp" alt="Nihongo Pathway home page with the beginner-to-N2 roadmap" loading="lazy">
@@ -610,6 +610,32 @@ h1,h2,h3,h4,figcaption,span,time,.skills p{text-wrap:balance}p,li{text-wrap:pret
             <li>The people you talk to explain why a phrase fits, and vocabulary labels appear on objects.</li>
           </ul>
           <a class="lnk" href="https://gan-them-mot-buoc.vercel.app/" target="_blank" rel="noopener">Open One Step Closer ↗</a>
+        </div>
+      </div>
+      <div class="ev">
+        <button class="shot evshot" data-img="/images/ai-xuong-phim.jpg" data-l="Xuong Phim Van Hoa interface"><img width="1280" height="631" decoding="async" src="/images/ai-xuong-phim.webp" alt="Xuong Phim Van Hoa interface: script lines, 9:16 preview, character library and timeline" loading="lazy"></button>
+        <div class="in">
+          <span class="when">Animation production tool · 2026</span>
+          <h3>Animation Studio (Xuong Phim Van Hoa)</h3>
+          <p>Turns a script into a 2D animated film. I use it to make the Ngay Xua Nuoc Nam videos below.</p>
+          <ul>
+            <li>The script is split into lines; each line gets characters, props, a background, effects, camera moves and sound effects.</li>
+            <li>Voice-over, listening review and error checks before export.</li>
+            <li>Exports in 9:16 or 16:9 and hands off straight to the editing app.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="ev">
+        <button class="shot evshot" data-img="/images/ai-ban-dung.jpg" data-l="Editing app interface"><img width="1280" height="631" decoding="async" src="/images/ai-ban-dung.webp" alt="Editing app interface: media library, 9:16 preview and multi-track timeline" loading="lazy"></button>
+        <div class="in">
+          <span class="when">Video editing tool · 2026</span>
+          <h3>Editing Desk (Ban Dung)</h3>
+          <p>A desktop app for editing talking-head videos.</p>
+          <ul>
+            <li>Transcribes speech to build subtitles and suggest cut points.</li>
+            <li>Multi-track timeline: music, sound effects, logo, subtitles, illustrations.</li>
+            <li>Stores each brand's colours and logo; exports 9:16 video for TikTok and Reels.</li>
+          </ul>
         </div>
       </div>
     </div>

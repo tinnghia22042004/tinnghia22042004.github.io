@@ -832,10 +832,6 @@
 "AI in My Work</h2>"
 ],
 [
-"Hai web học ngoại ngữ tôi tự lên ý tưởng, viết nội dung và xây dựng cùng Claude, đang chạy thật cho người dùng.",
-"Two language-learning web apps I conceived, wrote the content for and built with Claude; both are live for real users."
-],
-[
 "alt=\"Trang chủ web Nihongo Pathway với lộ trình Vỡ lòng đến N2\"",
 "alt=\"Nihongo Pathway home page with the beginner-to-N2 roadmap\""
 ],
@@ -918,5 +914,73 @@
 [
 "Gươm thần vì sao phải trả? · Phần 2",
 "Why return the magic sword? · Part 2"
+],
+[
+"Hai web học ngoại ngữ và hai công cụ dựng video tôi tự lên ý tưởng và xây dựng cùng Claude, đang dùng thật trong công việc.",
+"Two language-learning web apps and two video production tools I conceived and built with Claude, all in real use."
+],
+[
+"Giao diện Xưởng phim Văn Hoá: danh sách câu, khung xem 9:16, kho nhân vật và timeline",
+"Xuong Phim Van Hoa interface: script lines, 9:16 preview, character library and timeline"
+],
+[
+"data-l=\"Giao diện Xưởng phim Văn Hoá\"",
+"data-l=\"Xuong Phim Van Hoa interface\""
+],
+[
+"Công cụ làm phim hoạt hình · 2026",
+"Animation production tool · 2026"
+],
+[
+"<h3>Xưởng phim Văn Hoá</h3>",
+"<h3>Animation Studio (Xuong Phim Van Hoa)</h3>"
+],
+[
+"Biến kịch bản thành phim hoạt hình 2D. Đây là công cụ tôi dùng để làm các video Ngày Xưa Nước Nam bên dưới.",
+"Turns a script into a 2D animated film. I use it to make the Ngay Xua Nuoc Nam videos below."
+],
+[
+"Kịch bản chia thành từng câu; mỗi câu chọn nhân vật, đồ vật, bối cảnh, hiệu ứng, góc máy và tiếng động.",
+"The script is split into lines; each line gets characters, props, a background, effects, camera moves and sound effects."
+],
+[
+"Lồng giọng đọc, nghe soát và soát lỗi trước khi xuất.",
+"Voice-over, listening review and error checks before export."
+],
+[
+"Xuất khung 9:16 hoặc 16:9, chuyển thẳng sang Bàn dựng để chỉnh tiếp.",
+"Exports in 9:16 or 16:9 and hands off straight to the editing app."
+],
+[
+"Giao diện Bàn dựng: thư viện video, khung xem 9:16 và timeline nhiều lớp",
+"Editing app interface: media library, 9:16 preview and multi-track timeline"
+],
+[
+"data-l=\"Giao diện Bàn dựng\"",
+"data-l=\"Editing app interface\""
+],
+[
+"Công cụ dựng video · 2026",
+"Video editing tool · 2026"
+],
+[
+"<h3>Bàn dựng</h3>",
+"<h3>Editing Desk (Ban Dung)</h3>"
+],
+[
+"App dựng video người thật nói trước máy, chạy ngay trên máy tính.",
+"A desktop app for editing talking-head videos."
+],
+[
+"Tự nghe lời thoại để làm phụ đề và gợi ý điểm cắt.",
+"Transcribes speech to build subtitles and suggest cut points."
+],
+[
+"Timeline nhiều lớp: nhạc, tiếng động, logo, phụ đề, minh hoạ.",
+"Multi-track timeline: music, sound effects, logo, subtitles, illustrations."
+],
+[
+"Lưu sẵn màu, logo của từng thương hiệu; xuất video 9:16 cho TikTok, Reels.",
+"Stores each brand's colours and logo; exports 9:16 video for TikTok and Reels."
 ]
 ]
