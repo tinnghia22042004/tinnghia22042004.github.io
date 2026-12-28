@@ -193,7 +193,7 @@ h2.mini::after{display:none}
 .events{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:34px}
 .ev{background:var(--card);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;border:1px solid var(--line)}
 .ev img{width:100%;aspect-ratio:16/9;object-fit:cover}
-.ev .evshot{aspect-ratio:auto;border:0;border-radius:0;border-bottom:1px solid var(--line)}.ev .evshot img{aspect-ratio:1280/631;height:auto;object-fit:contain}.evcover{aspect-ratio:16/9;border:0;border-radius:0;border-bottom:1px solid var(--line)}.ev .evcover img{height:100%}
+.ev .evshot{aspect-ratio:auto;border:0;border-radius:0;border-bottom:1px solid var(--line)}.ev .evshot img{aspect-ratio:1280/631;height:auto;object-fit:contain}.ev .note{margin-top:10px;color:var(--mute);font-size:14px;font-style:italic}.evcover{aspect-ratio:16/9;border:0;border-radius:0;border-bottom:1px solid var(--line)}.ev .evcover img{height:100%}
 .ev .evcover b{width:56px;height:56px;top:50%;left:50%;right:auto;transform:translate(-50%,-50%)}.ev .evcover b::after{border-left-width:18px;border-top-width:11px;border-bottom-width:11px;margin-left:5px}.ev .evcover span{font-size:14px;padding:40px 16px 12px}
 .ev .in{padding:22px;display:grid;gap:10px}
 .ev .when{font-size:13.5px;color:var(--mute)}
@@ -597,6 +597,7 @@ h1,h2,h3,h4,figcaption,span,time,.skills p{text-wrap:balance}p,li{text-wrap:pret
     <p class="lede">Hai web học ngoại ngữ và hai công cụ dựng video tôi tự lên ý tưởng và xây dựng cùng Claude, đang dùng thật trong công việc.</p>
     <div class="events">
       <div class="ev">
+        <!-- Nihongo Pathway demo slot: swap this img for a reel evcover button like the One Step Closer card -->
         <img width="960" height="640" decoding="async" src="/images/ai-nihongo-pathway.webp" alt="Trang chủ web Nihongo Pathway với lộ trình Vỡ lòng đến N2" loading="lazy">
         <div class="in">
           <span class="when">Web học tiếng Nhật · 2026</span>
@@ -611,7 +612,7 @@ h1,h2,h3,h4,figcaption,span,time,.skills p{text-wrap:balance}p,li{text-wrap:pret
         </div>
       </div>
       <div class="ev">
-        <img width="960" height="640" decoding="async" src="/images/ai-gan-them-mot-buoc.webp" alt="Cảnh phố Tokyo 3D trong web Gần Thêm Một Bước" loading="lazy">
+        <button class="reel evcover" data-src="/images/video/gan-them-mot-buoc-demo.mp4" data-l="Video demo Gần Thêm Một Bước"><img width="960" height="540" decoding="async" src="/images/video/gan-them-mot-buoc-demo.webp" alt="" loading="lazy"><b></b><span>Video demo</span></button>
         <div class="in">
           <span class="when">Web học tiếng Nhật, tiếng Trung qua thế giới 3D · 2026</span>
           <h3>Gần Thêm Một Bước</h3>
@@ -621,6 +622,7 @@ h1,h2,h3,h4,figcaption,span,time,.skills p{text-wrap:balance}p,li{text-wrap:pret
             <li>Chọn nhân vật và trình độ; mỗi chặng là một vùng với các tình huống thật như chào hỏi, mua đồ, hỏi đường.</li>
             <li>Người nói chuyện giải thích vì sao nên nói như vậy, từ vựng hiện ngay trên đồ vật.</li>
           </ul>
+          <p class="note">Video demo phía trên được dựng bằng AI.</p>
           <a class="lnk" href="https://gan-them-mot-buoc.vercel.app/" target="_blank" rel="noopener">Mở Gần Thêm Một Bước ↗</a>
         </div>
       </div>

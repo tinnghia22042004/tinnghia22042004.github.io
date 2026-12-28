@@ -194,7 +194,7 @@ h2.mini::after{display:none}
 .events{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:34px}
 .ev{background:var(--card);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;border:1px solid var(--line)}
 .ev img{width:100%;aspect-ratio:16/9;object-fit:cover}
-.ev .evshot{aspect-ratio:auto;border:0;border-radius:0;border-bottom:1px solid var(--line)}.ev .evshot img{aspect-ratio:1280/631;height:auto;object-fit:contain}.evcover{aspect-ratio:16/9;border:0;border-radius:0;border-bottom:1px solid var(--line)}.ev .evcover img{height:100%}
+.ev .evshot{aspect-ratio:auto;border:0;border-radius:0;border-bottom:1px solid var(--line)}.ev .evshot img{aspect-ratio:1280/631;height:auto;object-fit:contain}.ev .note{margin-top:10px;color:var(--mute);font-size:14px;font-style:italic}.evcover{aspect-ratio:16/9;border:0;border-radius:0;border-bottom:1px solid var(--line)}.ev .evcover img{height:100%}
 .ev .evcover b{width:56px;height:56px;top:50%;left:50%;right:auto;transform:translate(-50%,-50%)}.ev .evcover b::after{border-left-width:18px;border-top-width:11px;border-bottom-width:11px;margin-left:5px}.ev .evcover span{font-size:14px;padding:40px 16px 12px}
 .ev .in{padding:22px;display:grid;gap:10px}
 .ev .when{font-size:13.5px;color:var(--mute)}
@@ -598,6 +598,7 @@ h1,h2,h3,h4,figcaption,span,time,.skills p{text-wrap:balance}p,li{text-wrap:pret
     <p class="lede">Two language-learning web apps and two video production tools I conceived and built with Claude, all in real use.</p>
     <div class="events">
       <div class="ev">
+        <!-- Nihongo Pathway demo slot: swap this img for a reel evcover button like the One Step Closer card -->
         <img width="960" height="640" decoding="async" src="/images/ai-nihongo-pathway.webp" alt="Nihongo Pathway home page with the beginner-to-N2 roadmap" loading="lazy">
         <div class="in">
           <span class="when">Japanese learning web app · 2026</span>
@@ -612,7 +613,7 @@ h1,h2,h3,h4,figcaption,span,time,.skills p{text-wrap:balance}p,li{text-wrap:pret
         </div>
       </div>
       <div class="ev">
-        <img width="960" height="640" decoding="async" src="/images/ai-gan-them-mot-buoc.webp" alt="A 3D Tokyo street in the One Step Closer web app" loading="lazy">
+        <button class="reel evcover" data-src="/images/video/gan-them-mot-buoc-demo.mp4" data-l="One Step Closer demo video"><img width="960" height="540" decoding="async" src="/images/video/gan-them-mot-buoc-demo.webp" alt="" loading="lazy"><b></b><span>Video demo</span></button>
         <div class="in">
           <span class="when">Japanese and Chinese learning in a 3D world · 2026</span>
           <h3>One Step Closer</h3>
@@ -622,6 +623,7 @@ h1,h2,h3,h4,figcaption,span,time,.skills p{text-wrap:balance}p,li{text-wrap:pret
             <li>Pick a character and a level; each stage is a region with real situations such as greeting, shopping and asking for directions.</li>
             <li>The people you talk to explain why a phrase fits, and vocabulary labels appear on objects.</li>
           </ul>
+          <p class="note">The demo video above was made with AI.</p>
           <a class="lnk" href="https://gan-them-mot-buoc.vercel.app/" target="_blank" rel="noopener">Open One Step Closer ↗</a>
         </div>
       </div>
