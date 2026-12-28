@@ -54,9 +54,9 @@ const T = {
     extra: [
       { org: 'Khúc Hát Bình Minh', role: 'Phó ban Sản xuất', time: '06/2024 – 09/2024', items: [
         'Chương trình gây quỹ vì nạn nhân chất độc da cam/dioxin: dẫn đội 10 người, sản xuất 10+ video, hậu kỳ khoảng 200 ảnh; nhận thư cảm ơn của Hội Nạn nhân chất độc da cam/dioxin TP.HCM.' ] },
-      { org: 'Trại Xuân THPT Nguyễn Hữu Cầu', role: 'Phó ban Audiovisual (Khắc Xuân 2023) · Nhiếp ảnh 2019 – 2021', time: '2019 – 2023', items: [
+      { org: 'Trại Xuân THPT Nguyễn Hữu Cầu', role: 'Phó ban Audiovisual (Khắc Xuân 2023) · Nhiếp ảnh 2020 – 2021', time: '2020 – 2023', items: [
         '**Khắc Xuân 2023:** điều phối ánh sáng, hình ảnh, âm thanh; lập kịch bản kỹ thuật; quản lý team 10 người; thiết kế visual cho ca sĩ Yuno BigBoi.',
-        '**Nhiếp ảnh Về Nhà (2019 – 2020), 18 độ Xuân (2021);** mùa 2021 có HIEUTHUHAI và GERDNANG.' ] },
+        '**Nhiếp ảnh Về Nhà (2020), 18 độ Xuân (2021);** mùa 2021 có HIEUTHUHAI và GERDNANG.' ] },
     ],
     ats: { file: 'Luu-Tin-Nghia-CV-ATS.pdf', sumh: 'Tóm tắt', edu: 'Học vấn', exp: 'Kinh nghiệm làm việc', lead: 'Hoạt động & vai trò lãnh đạo', skills: 'Kỹ năng',
       degree: 'Cử nhân Quan hệ công chúng', gpa: 'GPA: 3,53/4,0. Học bổng Tài năng 50% toàn khoá.',
@@ -78,7 +78,7 @@ const T = {
         ['Dẫn đội 10 người; sản xuất 10+ video và hậu kỳ khoảng 200 ảnh cho chương trình nghệ thuật gây quỹ vì nạn nhân chất độc da cam/dioxin.',
          'Ghi hình buổi đi bộ đồng hành tại Đầm Sen (04/08/2024); chương trình nhận thư cảm ơn của Hội Nạn nhân chất độc da cam/dioxin TP.HCM.'],
         ['Khắc Xuân 2023: điều phối ánh sáng, hình ảnh, âm thanh; lập kịch bản kỹ thuật; quản lý đội 10 người; thiết kế visual cho ca sĩ Yuno BigBoi.',
-         'Nhiếp ảnh cho Về Nhà (2019 – 2020) và 18 độ Xuân (2021); mùa 2021 có HIEUTHUHAI và GERDNANG.']] },
+         'Nhiếp ảnh cho Về Nhà (2020) và 18 độ Xuân (2021); mùa 2021 có HIEUTHUHAI và GERDNANG.']] },
     foot: 'CV này là bản tóm tắt. Video, ảnh và thiết kế đầy đủ ở',
   },
   en: {
@@ -114,9 +114,9 @@ const T = {
     extra: [
       { org: 'Khúc Hát Bình Minh', role: 'Vice Head of Production', time: 'Jun 2024 – Sep 2024', items: [
         'Charity program for Agent Orange/Dioxin victims: led a team of 10, produced 10+ videos, edited about 200 photos; received a letter of thanks from the HCMC victims association.' ] },
-      { org: 'Nguyễn Hữu Cầu High School Spring Camp', role: 'Vice Head of Audiovisual (2023) · Photographer (2019 – 2021)', time: '2019 – 2023', items: [
+      { org: 'Nguyễn Hữu Cầu High School Spring Camp', role: 'Vice Head of Audiovisual (2023) · Photographer (2020 – 2021)', time: '2020 – 2023', items: [
         '**Khắc Xuân 2023:** coordinated lighting, visuals and sound; wrote the technical run of show; led a team of 10; designed a visual for singer Yuno BigBoi.',
-        '**Photographer for Về Nhà (2019 – 2020) and 18 độ Xuân (2021);** 2021 featured HIEUTHUHAI and GERDNANG.' ] },
+        '**Photographer for Về Nhà (2020) and 18 độ Xuân (2021);** 2021 featured HIEUTHUHAI and GERDNANG.' ] },
     ],
     ats: { file: 'Luu-Tin-Nghia-CV-EN-ATS.pdf', sumh: 'Summary', edu: 'Education', exp: 'Experience', lead: 'Leadership & Activities', skills: 'Skills',
       degree: 'Bachelor of Public Relations', gpa: 'GPA: 3.53/4.0. 50% Talent Scholarship for the full program.',
@@ -138,7 +138,7 @@ const T = {
         ['Led a team of 10; produced 10+ videos and edited about 200 photos for a charity arts program for Agent Orange/Dioxin victims.',
          'Filmed the Đầm Sen charity walk (4 Aug 2024); the program received a letter of thanks from the HCMC Association of Agent Orange/Dioxin Victims.'],
         ['Khắc Xuân 2023: coordinated lighting, visuals and sound; wrote the technical run of show; led a team of 10; designed a visual for singer Yuno BigBoi.',
-         'Photographer for Về Nhà (2019 – 2020) and 18 độ Xuân (2021); the 2021 season featured HIEUTHUHAI and GERDNANG.']] },
+         'Photographer for Về Nhà (2020) and 18 độ Xuân (2021); the 2021 season featured HIEUTHUHAI and GERDNANG.']] },
     foot: 'This CV is the summary. Full videos, photos and designs at',
   },
 }
