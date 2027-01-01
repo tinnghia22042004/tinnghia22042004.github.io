@@ -47,17 +47,13 @@ body::before{background:
  radial-gradient(ellipse 60% 45% at 12% 8%,rgba(42,60,245,.30),transparent 70%),
  radial-gradient(ellipse 50% 40% at 92% 38%,rgba(252,0,150,.13),transparent 70%),
  radial-gradient(ellipse 55% 40% at 30% 95%,rgba(144,228,228,.10),transparent 70%),
- linear-gradient(rgba(144,228,228,.15) 1px,transparent 1px),
- linear-gradient(90deg,rgba(144,228,228,.15) 1px,transparent 1px),
- linear-gradient(rgba(144,228,228,.07) 1px,transparent 1px),
- linear-gradient(90deg,rgba(144,228,228,.07) 1px,transparent 1px),
  radial-gradient(1.3px 1.3px at 23px 41px,#fff 60%,transparent 62%),
  radial-gradient(1px 1px at 151px 87px,#cfe 60%,transparent 62%),
  radial-gradient(1.6px 1.6px at 97px 189px,#fff 60%,transparent 62%),
  radial-gradient(1px 1px at 203px 143px,#fff 60%,transparent 62%),
  radial-gradient(1.2px 1.2px at 61px 231px,#ffd 60%,transparent 62%),
  var(--bg);
- background-size:100% 100%,100% 100%,100% 100%,120px 120px,120px 120px,24px 24px,24px 24px,240px 260px,240px 260px,240px 260px,240px 260px,240px 260px,auto}
+ background-size:100% 100%,100% 100%,100% 100%,240px 260px,240px 260px,240px 260px,240px 260px,240px 260px,auto}
 body::after{background:
  radial-gradient(1.8px 1.8px at 70px 60px,#fff 60%,transparent 62%),
  radial-gradient(1.4px 1.4px at 260px 210px,var(--mint) 60%,transparent 62%),
@@ -323,10 +319,15 @@ footer .hearts{display:flex;gap:6px;margin-right:auto}
 .player .nav[hidden]{display:none}
 @media(max-width:600px){.player .nav{top:auto;bottom:14px;transform:none;width:44px;height:44px}.player .nav:active{transform:translateY(3px)}}
 .player .x{position:absolute;top:14px;right:14px;width:46px;height:46px;border-radius:50%;border:0;background:var(--mint);color:var(--dark);font-size:24px;cursor:pointer}
+.bgfx{position:fixed;inset:0;z-index:-1;pointer-events:none}
+.bgfx.dots{background:radial-gradient(circle,rgba(144,228,228,.35) 1.2px,transparent 1.6px) 0 0/28px 28px;-webkit-mask:linear-gradient(to bottom,#000 55%,transparent 80%);mask:linear-gradient(to bottom,#000 55%,transparent 80%)}
+.bgfx.floor{top:auto;height:60vh;background:linear-gradient(rgba(252,0,150,.5) 2px,transparent 2px) 0 0/100% 48px,linear-gradient(90deg,rgba(144,228,228,.45) 2px,transparent 2px) 50% 0/72px 100%;transform:perspective(500px) rotateX(58deg);transform-origin:50% 100%;-webkit-mask:linear-gradient(to top,#000 20%,transparent 95%);mask:linear-gradient(to top,#000 20%,transparent 95%)}
+@media(max-width:760px){.bgfx.dots{-webkit-mask:linear-gradient(to bottom,#000 65%,transparent 85%);mask:linear-gradient(to bottom,#000 65%,transparent 85%)}.bgfx.floor{height:38vh;opacity:.55}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reel img{transition:none}body::after,.spark,.tw,.buddy .cat,.ufo,.ncoin,.thx,.hero .rocket{animation:none}.hero .fly{display:none}}
 h1,h2,h3,h4,figcaption,span,time,.skills p{text-wrap:balance}p,li{text-wrap:pretty}@media(max-width:1100px){.skills{grid-template-columns:repeat(6,1fr)}.skills>div{grid-column:span 2}.skills>div:nth-last-child(-n+2):nth-child(3n+1),.skills>div:nth-last-child(-n+2):nth-child(3n+1)~div{grid-column:span 3}}@media(max-width:620px){.skills{grid-template-columns:1fr}.skills>div,.skills>div:nth-last-child(-n+2):nth-child(3n+1),.skills>div:nth-last-child(-n+2):nth-child(3n+1)~div{grid-column:auto}.stills:has(>:nth-child(3):last-child){grid-template-columns:1fr}.cta>*{flex:1 1 auto;justify-content:center}}.shots .reel span{font-size:11px;padding:20px 5px 6px;letter-spacing:-.1px}.grid .feat{grid-column:span 2;grid-row:span 2;aspect-ratio:auto;height:100%}</style>
 </head>
 <body>
+<div class="bgfx dots" aria-hidden="true"></div><div class="bgfx floor" aria-hidden="true"></div>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" shape-rendering="crispEdges">
   <symbol id="px-heart" viewBox="0 0 11 9"><rect x="1" y="0" width="3" height="1" fill="#07070f"/><rect x="7" y="0" width="3" height="1" fill="#07070f"/><rect x="0" y="1" width="1" height="1" fill="#07070f"/><rect x="1" y="1" width="2" height="1" fill="#ff7cc4"/><rect x="3" y="1" width="1" height="1" fill="#fc0096"/><rect x="4" y="1" width="1" height="1" fill="#07070f"/><rect x="6" y="1" width="1" height="1" fill="#07070f"/><rect x="7" y="1" width="3" height="1" fill="#fc0096"/><rect x="10" y="1" width="1" height="1" fill="#07070f"/><rect x="0" y="2" width="1" height="1" fill="#07070f"/><rect x="1" y="2" width="1" height="1" fill="#ff7cc4"/><rect x="2" y="2" width="8" height="1" fill="#fc0096"/><rect x="10" y="2" width="1" height="1" fill="#07070f"/><rect x="0" y="3" width="1" height="1" fill="#07070f"/><rect x="1" y="3" width="9" height="1" fill="#fc0096"/><rect x="10" y="3" width="1" height="1" fill="#07070f"/><rect x="1" y="4" width="1" height="1" fill="#07070f"/><rect x="2" y="4" width="7" height="1" fill="#fc0096"/><rect x="9" y="4" width="1" height="1" fill="#07070f"/><rect x="2" y="5" width="1" height="1" fill="#07070f"/><rect x="3" y="5" width="5" height="1" fill="#fc0096"/><rect x="8" y="5" width="1" height="1" fill="#07070f"/><rect x="3" y="6" width="1" height="1" fill="#07070f"/><rect x="4" y="6" width="3" height="1" fill="#fc0096"/><rect x="7" y="6" width="1" height="1" fill="#07070f"/><rect x="4" y="7" width="1" height="1" fill="#07070f"/><rect x="5" y="7" width="1" height="1" fill="#fc0096"/><rect x="6" y="7" width="1" height="1" fill="#07070f"/><rect x="5" y="8" width="1" height="1" fill="#07070f"/></symbol>
   <symbol id="px-twinkle" viewBox="0 0 9 9"><rect x="4" y="0" width="1" height="1" fill="#07070f"/><rect x="4" y="1" width="1" height="1" fill="#fcc600"/><rect x="4" y="2" width="1" height="1" fill="#fcc600"/><rect x="3" y="3" width="1" height="1" fill="#fcc600"/><rect x="4" y="3" width="1" height="1" fill="#ffe680"/><rect x="5" y="3" width="1" height="1" fill="#fcc600"/><rect x="0" y="4" width="1" height="1" fill="#07070f"/><rect x="1" y="4" width="2" height="1" fill="#fcc600"/><rect x="3" y="4" width="1" height="1" fill="#ffe680"/><rect x="4" y="4" width="1" height="1" fill="#ffffff"/><rect x="5" y="4" width="1" height="1" fill="#ffe680"/><rect x="6" y="4" width="2" height="1" fill="#fcc600"/><rect x="8" y="4" width="1" height="1" fill="#07070f"/><rect x="3" y="5" width="1" height="1" fill="#fcc600"/><rect x="4" y="5" width="1" height="1" fill="#ffe680"/><rect x="5" y="5" width="1" height="1" fill="#fcc600"/><rect x="4" y="6" width="1" height="1" fill="#fcc600"/><rect x="4" y="7" width="1" height="1" fill="#fcc600"/><rect x="4" y="8" width="1" height="1" fill="#07070f"/></symbol>
